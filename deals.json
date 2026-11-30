@@ -1,24 +1,24 @@
 {
-"updated": "2026-11-29T23:03:00+00:00",
-"edition": 40,
+"updated": "2026-11-30T04:07:00+00:00",
+"edition": 41,
 "campaigns": [
 {
 "name": "Amazon · Semana Black Friday",
 "note": "del 19 al 30-nov (23:59), más de 1 millón de ofertas",
 "until": "2026-11-30T23:59",
-"urgent": false
+"urgent": true
 },
 {
 "name": "Chollómetro · lo más votado",
 "note": "los chollos con más temperatura, cada día",
 "until": "2026-11-30",
-"urgent": false
+"urgent": true
 },
 {
 "name": "Amazon · Juguetes",
 "note": "hasta -40 % en LEGO y juegos Hasbro",
 "until": "2026-11-30",
-"urgent": false
+"urgent": true
 },
 {
 "name": "Decathlon · Black Friday",
@@ -27,28 +27,16 @@
 "urgent": false
 },
 {
-"name": "Carrefour · Folleto Black Friday",
-"note": "-30 % juguetes y bicis · -25 % ropa hasta el 22",
-"until": "2026-11-29",
-"urgent": true
-},
-{
-"name": "PcComponentes · Black Friday",
-"note": "campaña larga",
-"until": "2026-11-29",
-"urgent": true
-},
-{
 "name": "AliExpress · Black Friday",
 "note": "cupones XATAKAES hasta el 3-dic; usa envío desde España",
 "until": "2026-11-30",
-"urgent": false
+"urgent": true
 },
 {
 "name": "El Corte Inglés · Black Week",
 "note": "día fuerte: viernes 27",
 "until": "2026-11-30",
-"urgent": false
+"urgent": true
 },
 {
 "name": "Miravia · Cupones Black Friday",
@@ -60,7 +48,7 @@
 "name": "TP-Link · Black Friday",
 "until": "2026-11-30",
 "note": "hasta -40 % en mesh y routers WiFi 7",
-"urgent": false
+"urgent": true
 },
 {
 "name": "Carrefour · Folleto 3x2",
@@ -75,12 +63,6 @@
 "urgent": false
 },
 {
-"name": "Mandatelo · Black Friday",
-"until": "2026-11-29",
-"note": "-20 a -30 % en tecnología y hogar, envío a todas las islas",
-"urgent": true
-},
-{
 "name": "MediaMarkt Canarias · Black Friday",
 "until": "2026-12-01T09:00",
 "note": "ofertas hasta el 1 de diciembre a las 9 h",
@@ -90,19 +72,19 @@
 "name": "Druni Canarias · Black Friday",
 "until": "2026-11-30",
 "note": "Black Week con estuches de perfume hasta -60 %",
-"urgent": false
+"urgent": true
 },
 {
 "name": "Primor · Black Friday",
 "until": "2026-11-30",
 "note": "perfumes y cosmética hasta -55 %",
-"urgent": false
+"urgent": true
 },
 {
 "name": "Leroy Merlin · Black Friday",
 "until": "2026-11-30",
 "note": "herramientas y bricolaje rebajados",
-"urgent": false
+"urgent": true
 },
 {
 "name": "MediaMarkt Canarias · Cyber Monday",
@@ -126,7 +108,7 @@
 "sub": "Otros",
 "wasSrc": "precio anterior en Nikki",
 "prevDay": 14.95,
-"seen": "2026-11-29T23:03:52+00:00"
+"seen": "2026-11-30T04:07:48+00:00"
 },
 {
 "id": "mmc-26916668",
@@ -140,7 +122,7 @@
 "img": "https://cdn.shopify.com/s/files/1/0285/3702/8668/products/fee_786_587_png_0053b65b-5825-4885-b900-a1eed66bd6de.png",
 "others": {},
 "wasSrc": "precio anterior en MediaMarkt Canarias",
-"seen": "2026-11-29T23:03:52+00:00",
+"seen": "2026-11-30T04:07:48+00:00",
 "added": "2026-11-20",
 "prevDay": 36.9
 },
@@ -158,7 +140,7 @@
 "others": {},
 "min": false,
 "prevDay": 14.95,
-"seen": "2026-11-29T23:03:52+00:00"
+"seen": "2026-11-30T04:07:48+00:00"
 },
 {
 "id": "mmc-64475452",
@@ -172,7 +154,7 @@
 "img": "https://cdn.shopify.com/s/files/1/0285/3702/8668/products/fee_786_587_png_944a86f0-d106-4a65-9040-4c8a6280ef85.png",
 "others": {},
 "wasSrc": "precio anterior en MediaMarkt Canarias",
-"seen": "2026-11-29T23:03:52+00:00",
+"seen": "2026-11-30T04:07:48+00:00",
 "added": "2026-11-20",
 "prevDay": 27.99
 },
@@ -188,7 +170,7 @@
 "img": "https://cdn.shopify.com/s/files/1/0285/3702/8668/files/fee_786_587_png_9ba2dc1c-16af-481f-92d6-2069c04e3ea4.png",
 "others": {},
 "wasSrc": "precio anterior en MediaMarkt Canarias",
-"seen": "2026-11-29T23:03:52+00:00",
+"seen": "2026-11-30T04:07:48+00:00",
 "added": "2026-11-20"
 },
 {
@@ -203,7 +185,7 @@
 "img": "https://cdn.shopify.com/s/files/1/0285/3702/8668/files/fee_786_587_png_be2a9b1a-4d7f-4dbd-9af3-cc070545df6d.png",
 "others": {},
 "wasSrc": "precio anterior en MediaMarkt Canarias",
-"seen": "2026-11-29T23:03:52+00:00",
+"seen": "2026-11-30T04:07:48+00:00",
 "added": "2026-11-20"
 },
 {
@@ -218,7 +200,7 @@
 "img": "https://cdn.shopify.com/s/files/1/0285/3702/8668/products/fee_786_587_png_89da9472-89cd-41b5-ba86-e0fb00b71496.png",
 "others": {},
 "wasSrc": "precio anterior en MediaMarkt Canarias",
-"seen": "2026-11-29T23:03:52+00:00",
+"seen": "2026-11-30T04:07:48+00:00",
 "added": "2026-11-20"
 },
 {
@@ -233,7 +215,7 @@
 "img": "https://cdn.shopify.com/s/files/1/0285/3702/8668/files/fee_786_587_png_93e3c57c-891b-4004-8cad-313891d76c98.png",
 "others": {},
 "wasSrc": "precio anterior en MediaMarkt Canarias",
-"seen": "2026-11-29T16:10:15+00:00",
+"seen": "2026-11-30T04:07:48+00:00",
 "added": "2026-11-20"
 },
 {
@@ -248,7 +230,7 @@
 "img": "https://cdn.shopify.com/s/files/1/0285/3702/8668/products/fee_786_587_png_d1aa5020-e274-492d-987b-f8e5597fa78f.png",
 "others": {},
 "wasSrc": "precio anterior en MediaMarkt Canarias",
-"seen": "2026-11-29T23:03:52+00:00",
+"seen": "2026-11-30T04:07:48+00:00",
 "added": "2026-11-20"
 },
 {
@@ -263,7 +245,7 @@
 "img": "https://cdn.shopify.com/s/files/1/0285/3702/8668/products/fee_786_587_png_7105bd71-5c16-40d8-9e83-f4166a651d96.png",
 "others": {},
 "wasSrc": "precio anterior en MediaMarkt Canarias",
-"seen": "2026-11-29T16:10:15+00:00",
+"seen": "2026-11-30T04:07:48+00:00",
 "added": "2026-11-20"
 },
 {
@@ -278,7 +260,7 @@
 "img": "https://cdn.shopify.com/s/files/1/0285/3702/8668/files/fee_786_587_png_002db86a-1b82-40a1-a4cd-cb39549a2279.png",
 "others": {},
 "wasSrc": "precio anterior en MediaMarkt Canarias",
-"seen": "2026-11-29T23:03:52+00:00",
+"seen": "2026-11-30T04:07:48+00:00",
 "added": "2026-11-20"
 },
 {
@@ -295,7 +277,7 @@
 "others": {},
 "min": false,
 "prevDay": 39.95,
-"seen": "2026-11-29T23:03:52+00:00"
+"seen": "2026-11-30T04:07:48+00:00"
 },
 {
 "id": "mmc-60155207",
@@ -309,7 +291,7 @@
 "img": "https://cdn.shopify.com/s/files/1/0285/3702/8668/files/fee_786_587_png_413df8fa-9f7f-40e5-adb4-4a8abfc41e7f.png",
 "others": {},
 "wasSrc": "precio anterior en MediaMarkt Canarias",
-"seen": "2026-11-29T23:03:52+00:00",
+"seen": "2026-11-30T04:07:48+00:00",
 "added": "2026-11-20",
 "prevDay": 119.99
 },
@@ -325,24 +307,9 @@
 "img": "https://cdn.shopify.com/s/files/1/0285/3702/8668/files/fee_786_587_png_88348349-0266-4000-97a3-a59cbfda54ce.png",
 "others": {},
 "wasSrc": "precio anterior en MediaMarkt Canarias",
-"seen": "2026-11-29T23:03:52+00:00",
+"seen": "2026-11-30T04:07:48+00:00",
 "added": "2026-11-20",
 "prevDay": 26.99
-},
-{
-"id": "mmc-76709959",
-"name": "Cecotec DryWave Nébula",
-"cat": "Cuidado personal",
-"store": "MediaMarkt Canarias",
-"price": 39.9,
-"was": 97.9,
-"min": false,
-"url": "https://canarias.mediamarkt.es/products/secador-cecotec-drywave-nebula-1300w-3-velocidades-3-temperaturas-plasmatech-difusor-xxl-motor-bldc-12-puas-argan-keratin-oil-champagne",
-"img": "https://cdn.shopify.com/s/files/1/0285/3702/8668/files/fee_786_587_png_b2d71df0-3b0c-4439-a275-80d3276debaf.png",
-"others": {},
-"wasSrc": "precio anterior en MediaMarkt Canarias",
-"seen": "2026-11-29T03:39:22+00:00",
-"added": "2026-11-20"
 },
 {
 "id": "mmc-97774407",
@@ -356,7 +323,7 @@
 "img": "https://cdn.shopify.com/s/files/1/0285/3702/8668/files/fee_786_587_png_04e2e2ac-125e-453c-b944-cb862fa48adc.png",
 "others": {},
 "wasSrc": "precio anterior en MediaMarkt Canarias",
-"seen": "2026-11-29T23:03:52+00:00",
+"seen": "2026-11-30T04:07:48+00:00",
 "added": "2026-11-20",
 "prevDay": 54.99
 },
@@ -372,7 +339,7 @@
 "img": "https://cdn.shopify.com/s/files/1/0285/3702/8668/files/fee_786_587_png_aadc00df-447f-4722-a8d9-8407b9dfece5.png",
 "others": {},
 "wasSrc": "precio anterior en MediaMarkt Canarias",
-"seen": "2026-11-29T23:03:52+00:00",
+"seen": "2026-11-30T04:07:48+00:00",
 "added": "2026-11-20",
 "prevDay": 36.9
 },
@@ -388,7 +355,7 @@
 "img": "https://cdn.shopify.com/s/files/1/0285/3702/8668/files/fee_786_587_png_11b86f92-f95e-4a08-a715-8e4da47f3229.png",
 "others": {},
 "wasSrc": "precio anterior en MediaMarkt Canarias",
-"seen": "2026-11-29T16:10:15+00:00",
+"seen": "2026-11-30T04:07:48+00:00",
 "added": "2026-11-20",
 "prevDay": 36.9
 },
@@ -404,7 +371,7 @@
 "img": "https://cdn.shopify.com/s/files/1/0285/3702/8668/files/fee_786_587_png_73ec416b-4dba-45b5-9127-1116e9a94b73.png",
 "others": {},
 "wasSrc": "precio anterior en MediaMarkt Canarias",
-"seen": "2026-11-29T16:10:15+00:00",
+"seen": "2026-11-30T04:07:48+00:00",
 "added": "2026-11-20"
 },
 {
@@ -421,7 +388,7 @@
 "others": {},
 "min": false,
 "prevDay": 59.95,
-"seen": "2026-11-29T23:03:52+00:00"
+"seen": "2026-11-30T04:07:48+00:00"
 },
 {
 "id": "mmc-74014535",
@@ -435,7 +402,7 @@
 "img": "https://cdn.shopify.com/s/files/1/0285/3702/8668/files/fee_786_587_png_a21580d8-a354-4890-9ded-68316a5d9558.png",
 "others": {},
 "wasSrc": "precio anterior en MediaMarkt Canarias",
-"seen": "2026-11-29T16:10:15+00:00",
+"seen": "2026-11-30T04:07:48+00:00",
 "added": "2026-11-20"
 },
 {
@@ -450,7 +417,7 @@
 "img": "https://cdn.shopify.com/s/files/1/0285/3702/8668/files/fee_786_587_png_05f526a0-6ebc-4c24-9c1a-9bcd29889385.png",
 "others": {},
 "wasSrc": "precio anterior en MediaMarkt Canarias",
-"seen": "2026-11-29T23:03:52+00:00",
+"seen": "2026-11-30T04:07:48+00:00",
 "added": "2026-11-20",
 "prevDay": 179.0
 },
@@ -466,7 +433,7 @@
 "img": "https://cdn.shopify.com/s/files/1/0285/3702/8668/files/fee_786_587_png_a623b3a6-4313-4a21-96e5-b75c2ade61f2.png",
 "others": {},
 "wasSrc": "precio anterior en MediaMarkt Canarias",
-"seen": "2026-11-29T03:39:22+00:00",
+"seen": "2026-11-30T04:07:48+00:00",
 "added": "2026-11-20"
 },
 {
@@ -481,7 +448,7 @@
 "img": "https://cdn.shopify.com/s/files/1/0285/3702/8668/products/fee_786_587_png_caba720c-71f8-4fec-a3eb-2737e817a4f8.png",
 "others": {},
 "wasSrc": "precio anterior en MediaMarkt Canarias",
-"seen": "2026-11-29T23:03:52+00:00",
+"seen": "2026-11-30T04:07:48+00:00",
 "added": "2026-11-20",
 "prevDay": 69.0
 },
@@ -497,7 +464,7 @@
 "img": "https://cdn.shopify.com/s/files/1/0285/3702/8668/files/fee_786_587_png_a27dea42-30b7-481d-82b2-5b0b02f14d31.png",
 "others": {},
 "wasSrc": "precio anterior en MediaMarkt Canarias",
-"seen": "2026-11-29T23:03:52+00:00",
+"seen": "2026-11-30T04:07:48+00:00",
 "added": "2026-11-24"
 },
 {
@@ -512,7 +479,7 @@
 "img": "https://cdn.shopify.com/s/files/1/0285/3702/8668/files/fee_786_587_png_a806fc9f-3b05-489b-bded-13f75be652d4.png",
 "others": {},
 "wasSrc": "precio anterior en MediaMarkt Canarias",
-"seen": "2026-11-29T16:10:15+00:00",
+"seen": "2026-11-30T04:07:48+00:00",
 "added": "2026-11-20"
 },
 {
@@ -526,7 +493,7 @@
 "url": "https://canarias.mediamarkt.es/products/cafetera-superautomatica-cecotec-cremmaet-cube-1350w-19-bares-molinillo-integrado-panel-tactil-thermoblock-sistema-pre-infusion-multicolor",
 "img": "https://canarias.mediamarkt.es/cdn/shop/files/fee_786_587_png_f2fcafca-62c2-4685-8036-7604c7cfd944_large.png?v=1765371688",
 "others": {},
-"seen": "2026-11-29T16:10:15+00:00"
+"seen": "2026-11-30T04:07:48+00:00"
 },
 {
 "id": "prm-hugo-boss-dark-blue-eau",
@@ -539,7 +506,7 @@
 "url": "https://www.primor.eu/es_es/hugo-boss-dark-blue-eau-de-toilette-130376.html",
 "img": "https://cdn2.primor.eu/media/catalog/product/cache/03a279960917fbea0ccab05a2f947fc9/7/3/737052031415_1_cc18.jpg",
 "others": {},
-"seen": "2026-11-29T23:03:52+00:00"
+"seen": "2026-11-30T04:07:48+00:00"
 },
 {
 "id": "mmc-64489020",
@@ -553,7 +520,7 @@
 "img": "https://cdn.shopify.com/s/files/1/0285/3702/8668/products/fee_786_587_png_8eccbf0e-9755-44ce-bec8-79ee5c8b017f.png",
 "others": {},
 "wasSrc": "precio anterior en MediaMarkt Canarias",
-"seen": "2026-11-29T23:03:52+00:00",
+"seen": "2026-11-30T04:07:48+00:00",
 "added": "2026-11-20",
 "prevDay": 45.99
 },
@@ -569,7 +536,7 @@
 "img": "https://cdn.shopify.com/s/files/1/0285/3702/8668/products/fee_786_587_png_0df27767-7f07-4ab0-ba96-759ddb2e7d88.png",
 "others": {},
 "wasSrc": "precio anterior en MediaMarkt Canarias",
-"seen": "2026-11-29T16:10:15+00:00",
+"seen": "2026-11-30T04:07:48+00:00",
 "added": "2026-11-20"
 },
 {
@@ -584,7 +551,7 @@
 "img": "https://cdn.shopify.com/s/files/1/0285/3702/8668/products/fee_786_587_png_c758d6f4-5167-4e3b-b189-3112e2c3c53b.png",
 "others": {},
 "wasSrc": "precio anterior en MediaMarkt Canarias",
-"seen": "2026-11-29T23:03:52+00:00",
+"seen": "2026-11-30T04:07:48+00:00",
 "added": "2026-11-20",
 "prevDay": 69.0
 },
@@ -600,7 +567,7 @@
 "img": "https://cdn.shopify.com/s/files/1/0285/3702/8668/files/fee_786_587_png_6b2b286c-677f-48bc-8a1c-dfd22ab1462a.png",
 "others": {},
 "wasSrc": "precio anterior en MediaMarkt Canarias",
-"seen": "2026-11-29T16:10:15+00:00",
+"seen": "2026-11-30T04:07:48+00:00",
 "added": "2026-11-22"
 },
 {
@@ -615,7 +582,7 @@
 "img": "https://cdn.shopify.com/s/files/1/0285/3702/8668/files/fee_786_587_png_bd101f2d-c497-4c5c-bb04-af6ef7e93daf.png",
 "others": {},
 "wasSrc": "precio anterior en MediaMarkt Canarias",
-"seen": "2026-11-29T16:10:15+00:00",
+"seen": "2026-11-30T04:07:48+00:00",
 "added": "2026-11-20"
 },
 {
@@ -630,7 +597,7 @@
 "img": "https://cdn.shopify.com/s/files/1/0285/3702/8668/files/fee_786_587_png_89272ec8-3ea5-435d-bfbf-8ac56f40e857.png",
 "others": {},
 "wasSrc": "precio anterior en MediaMarkt Canarias",
-"seen": "2026-11-29T23:03:52+00:00",
+"seen": "2026-11-30T04:07:48+00:00",
 "added": "2026-11-20"
 },
 {
@@ -646,7 +613,7 @@
 "others": {},
 "min": false,
 "prevDay": 54.95,
-"seen": "2026-11-29T23:03:52+00:00"
+"seen": "2026-11-30T04:07:48+00:00"
 },
 {
 "id": "mmc-58234951",
@@ -660,7 +627,7 @@
 "img": "https://cdn.shopify.com/s/files/1/0285/3702/8668/products/fee_786_587_png_d5978396-39bc-43f2-a3e9-fedca12b1b8b.png",
 "others": {},
 "wasSrc": "precio anterior en MediaMarkt Canarias",
-"seen": "2026-11-29T23:03:52+00:00",
+"seen": "2026-11-30T04:07:48+00:00",
 "added": "2026-11-20"
 },
 {
@@ -675,7 +642,7 @@
 "img": "https://cdn.shopify.com/s/files/1/0285/3702/8668/files/fee_786_587_png_be801c37-9c22-4a2d-8d75-936f10c7abc3.png",
 "others": {},
 "wasSrc": "precio anterior en MediaMarkt Canarias",
-"seen": "2026-11-29T16:10:15+00:00",
+"seen": "2026-11-30T04:07:48+00:00",
 "added": "2026-11-20",
 "prevDay": 559.0
 },
@@ -693,7 +660,7 @@
 "why": "-47%: monitor de oficina 27\" ergonómico casi a mitad de precio",
 "others": {},
 "prevDay": 89,
-"seen": "2026-11-29T23:03:52+00:00"
+"seen": "2026-11-30T04:07:48+00:00"
 },
 {
 "id": "mmc-13253948",
@@ -707,7 +674,7 @@
 "img": "https://cdn.shopify.com/s/files/1/0285/3702/8668/products/fee_786_587_png_e4f02527-826a-42a5-a965-e446a0197b7c.png",
 "others": {},
 "wasSrc": "precio anterior en MediaMarkt Canarias",
-"seen": "2026-11-29T23:03:52+00:00",
+"seen": "2026-11-30T04:07:48+00:00",
 "added": "2026-11-24"
 },
 {
@@ -722,7 +689,7 @@
 "img": "https://cdn.shopify.com/s/files/1/0285/3702/8668/files/fee_786_587_png_93e62e9e-767a-4d16-b037-985b1c6289af.png",
 "others": {},
 "wasSrc": "precio anterior en MediaMarkt Canarias",
-"seen": "2026-11-29T23:03:52+00:00",
+"seen": "2026-11-30T04:07:48+00:00",
 "added": "2026-11-20"
 },
 {
@@ -737,7 +704,7 @@
 "img": "https://canarias.mediamarkt.es/cdn/shop/files/fee_786_587_png_bbf7f7ca-14b3-4fae-816c-0b1ee1168223_large.png?v=1760015290",
 "others": {},
 "prevDay": 64.99,
-"seen": "2026-11-29T23:03:52+00:00"
+"seen": "2026-11-30T04:07:48+00:00"
 },
 {
 "id": "mmc-12225863",
@@ -751,7 +718,7 @@
 "img": "https://cdn.shopify.com/s/files/1/0285/3702/8668/files/fee_786_587_png_10989701-caac-41d9-8263-d6e474bce343.png",
 "others": {},
 "wasSrc": "precio anterior en MediaMarkt Canarias",
-"seen": "2026-11-29T16:10:15+00:00",
+"seen": "2026-11-30T04:07:48+00:00",
 "added": "2026-11-20"
 },
 {
@@ -766,7 +733,7 @@
 "img": "https://cdn.shopify.com/s/files/1/0285/3702/8668/files/fee_786_587_png_6c6bae09-feab-4ff1-9c0e-d99b984b72f4.png",
 "others": {},
 "wasSrc": "precio anterior en MediaMarkt Canarias",
-"seen": "2026-11-29T23:03:52+00:00",
+"seen": "2026-11-30T04:07:48+00:00",
 "added": "2026-11-26"
 },
 {
@@ -781,7 +748,7 @@
 "img": "https://cdn.shopify.com/s/files/1/0285/3702/8668/files/fee_786_587_png_28d800f4-d1dd-4d9f-a354-ba094f897397.png",
 "others": {},
 "wasSrc": "precio anterior en MediaMarkt Canarias",
-"seen": "2026-11-29T23:03:52+00:00",
+"seen": "2026-11-30T04:07:48+00:00",
 "added": "2026-11-20"
 },
 {
@@ -796,7 +763,7 @@
 "img": "https://cdn.shopify.com/s/files/1/0285/3702/8668/files/fee_786_587_png_1dcd6e94-7630-4e4f-812f-afc16c36d678.png",
 "others": {},
 "wasSrc": "precio anterior en MediaMarkt Canarias",
-"seen": "2026-11-29T23:03:52+00:00",
+"seen": "2026-11-30T04:07:48+00:00",
 "added": "2026-11-27",
 "prevDay": 39.99
 },
@@ -812,7 +779,7 @@
 "img": "https://cdn.shopify.com/s/files/1/0285/3702/8668/products/fee_786_587_png_7a67e1b1-166b-4e27-ae0f-51ece3fbfbb8.png",
 "others": {},
 "wasSrc": "precio anterior en MediaMarkt Canarias",
-"seen": "2026-11-29T23:03:52+00:00",
+"seen": "2026-11-30T04:07:48+00:00",
 "added": "2026-11-20"
 },
 {
@@ -827,7 +794,7 @@
 "img": "https://cdn.shopify.com/s/files/1/0285/3702/8668/files/fee_786_587_png_027de021-375d-416a-a282-cfd72c760eeb.png",
 "others": {},
 "wasSrc": "precio anterior en MediaMarkt Canarias",
-"seen": "2026-11-29T23:03:52+00:00",
+"seen": "2026-11-30T04:07:48+00:00",
 "added": "2026-11-20"
 },
 {
@@ -842,7 +809,7 @@
 "img": "https://cdn.shopify.com/s/files/1/0285/3702/8668/files/fee_786_587_png_553b2d21-1ff1-4ad5-ab96-44b2804b6502.png",
 "others": {},
 "wasSrc": "precio anterior en MediaMarkt Canarias",
-"seen": "2026-11-29T16:10:15+00:00",
+"seen": "2026-11-30T04:07:48+00:00",
 "added": "2026-11-22"
 },
 {
@@ -857,7 +824,7 @@
 "img": "https://cdn.shopify.com/s/files/1/0285/3702/8668/files/fee_786_587_png_0a9cc714-343c-4899-bc52-886465fef566.png",
 "others": {},
 "wasSrc": "precio anterior en MediaMarkt Canarias",
-"seen": "2026-11-29T23:03:52+00:00",
+"seen": "2026-11-30T04:07:48+00:00",
 "added": "2026-11-20",
 "prevDay": 99.99
 },
@@ -873,7 +840,7 @@
 "img": "https://cdn.shopify.com/s/files/1/0285/3702/8668/files/fee_786_587_png_dc159fe5-36d3-4d04-b7b8-7763fb0cbc4f.png",
 "others": {},
 "wasSrc": "precio anterior en MediaMarkt Canarias",
-"seen": "2026-11-29T16:10:15+00:00",
+"seen": "2026-11-30T04:07:48+00:00",
 "added": "2026-11-20"
 },
 {
@@ -888,7 +855,7 @@
 "img": "https://cdn.shopify.com/s/files/1/0285/3702/8668/files/fee_786_587_png_ddb90e81-2f4e-47af-a788-2e363f34f415.png",
 "others": {},
 "wasSrc": "precio anterior en MediaMarkt Canarias",
-"seen": "2026-11-29T16:10:15+00:00",
+"seen": "2026-11-30T04:07:48+00:00",
 "added": "2026-11-20"
 },
 {
@@ -903,7 +870,7 @@
 "img": "https://cdn.shopify.com/s/files/1/0285/3702/8668/files/fee_786_587_png_022de3b5-5bfe-4687-a6e1-96ee8513ea2b.png",
 "others": {},
 "wasSrc": "precio anterior en MediaMarkt Canarias",
-"seen": "2026-11-29T23:03:52+00:00",
+"seen": "2026-11-30T04:07:48+00:00",
 "added": "2026-11-20"
 },
 {
@@ -918,7 +885,7 @@
 "img": "https://cdn.shopify.com/s/files/1/0285/3702/8668/files/fee_786_587_png_110aac3a-26f7-4955-97a0-b709ad2669fb.png",
 "others": {},
 "wasSrc": "precio anterior en MediaMarkt Canarias",
-"seen": "2026-11-29T23:03:52+00:00",
+"seen": "2026-11-30T04:07:48+00:00",
 "added": "2026-11-20"
 },
 {
@@ -933,7 +900,7 @@
 "img": "https://cdn.shopify.com/s/files/1/0285/3702/8668/files/fee_786_587_png_a022d814-9200-443f-8aca-88473f25c937.png",
 "others": {},
 "wasSrc": "precio anterior en MediaMarkt Canarias",
-"seen": "2026-11-29T16:10:15+00:00",
+"seen": "2026-11-30T04:07:48+00:00",
 "added": "2026-11-20"
 },
 {
@@ -948,7 +915,7 @@
 "img": "https://cdn.shopify.com/s/files/1/0285/3702/8668/products/fee_786_587_png_c1e0579e-1eeb-4355-98f8-53e6e5daa388.png",
 "others": {},
 "wasSrc": "precio anterior en MediaMarkt Canarias",
-"seen": "2026-11-29T23:03:52+00:00",
+"seen": "2026-11-30T04:07:48+00:00",
 "added": "2026-11-20",
 "prevDay": 75.99
 },
@@ -964,7 +931,7 @@
 "img": "https://cdn.shopify.com/s/files/1/0285/3702/8668/products/fee_786_587_png_a2db6656-8948-4260-88f0-970087c99273.png",
 "others": {},
 "wasSrc": "precio anterior en MediaMarkt Canarias",
-"seen": "2026-11-29T23:03:52+00:00",
+"seen": "2026-11-30T04:07:48+00:00",
 "added": "2026-11-23"
 },
 {
@@ -979,7 +946,7 @@
 "img": "https://cdn.shopify.com/s/files/1/0285/3702/8668/products/fee_786_587_png_48a5a92a-34e9-4d81-9eb6-3acbac0225a3.png",
 "others": {},
 "wasSrc": "precio anterior en MediaMarkt Canarias",
-"seen": "2026-11-29T23:03:52+00:00",
+"seen": "2026-11-30T04:07:48+00:00",
 "added": "2026-11-24"
 },
 {
@@ -994,7 +961,7 @@
 "img": "https://cdn.shopify.com/s/files/1/0285/3702/8668/products/fee_786_587_png_6932bebc-18b2-42b0-9565-c963c40909b3.png",
 "others": {},
 "wasSrc": "precio anterior en MediaMarkt Canarias",
-"seen": "2026-11-29T16:10:15+00:00",
+"seen": "2026-11-30T04:07:48+00:00",
 "added": "2026-11-24"
 },
 {
@@ -1011,7 +978,7 @@
 "why": "75 pulgadas QLED por menos de 560 € con IGIC (-34%)",
 "others": {},
 "prevDay": 559,
-"seen": "2026-11-29T16:10:15+00:00"
+"seen": "2026-11-30T04:07:48+00:00"
 },
 {
 "id": "mmc-85281095",
@@ -1025,7 +992,7 @@
 "img": "https://cdn.shopify.com/s/files/1/0285/3702/8668/files/fee_786_587_png_09e55508-1dc3-47e1-815c-e8d5d4b165ab.png",
 "others": {},
 "wasSrc": "precio anterior en MediaMarkt Canarias",
-"seen": "2026-11-29T16:10:15+00:00",
+"seen": "2026-11-30T04:07:48+00:00",
 "added": "2026-11-24"
 },
 {
@@ -1040,7 +1007,7 @@
 "img": "https://cdn.shopify.com/s/files/1/0285/3702/8668/files/fee_786_587_png_03c6e7f4-fdc5-4df8-bb98-1ac51916f9cd.png",
 "others": {},
 "wasSrc": "precio anterior en MediaMarkt Canarias",
-"seen": "2026-11-29T23:03:52+00:00",
+"seen": "2026-11-30T04:07:48+00:00",
 "added": "2026-11-20",
 "prevDay": 85.0
 },
@@ -1056,7 +1023,7 @@
 "img": "https://cdn.shopify.com/s/files/1/0285/3702/8668/products/fee_786_587_png_c5e697f4-bb8a-4bd7-ba69-69006c19e0f4.png",
 "others": {},
 "wasSrc": "precio anterior en MediaMarkt Canarias",
-"seen": "2026-11-29T23:03:52+00:00",
+"seen": "2026-11-30T04:07:48+00:00",
 "added": "2026-11-20",
 "prevDay": 25.0
 },
@@ -1072,7 +1039,7 @@
 "img": "https://cdn.shopify.com/s/files/1/0285/3702/8668/files/fee_786_587_png_5771e529-0b01-4f63-b03a-bdaad6ebdd0e.png",
 "others": {},
 "wasSrc": "precio anterior en MediaMarkt Canarias",
-"seen": "2026-11-29T23:03:52+00:00",
+"seen": "2026-11-30T04:07:48+00:00",
 "added": "2026-11-24"
 },
 {
@@ -1087,7 +1054,7 @@
 "img": "https://cdn.shopify.com/s/files/1/0285/3702/8668/files/fee_786_587_png_f3c27d03-01b3-461c-9292-dc33fa5515d9.png",
 "others": {},
 "wasSrc": "precio anterior en MediaMarkt Canarias",
-"seen": "2026-11-29T23:03:52+00:00",
+"seen": "2026-11-30T04:07:48+00:00",
 "added": "2026-11-20"
 },
 {
@@ -1102,7 +1069,7 @@
 "img": "https://cdn.shopify.com/s/files/1/0285/3702/8668/files/fee_786_587_png_2e788db9-d4ee-4f1f-b6f6-e69e3907ecca.png",
 "others": {},
 "wasSrc": "precio anterior en MediaMarkt Canarias",
-"seen": "2026-11-29T23:03:52+00:00",
+"seen": "2026-11-30T04:07:48+00:00",
 "added": "2026-11-26"
 },
 {
@@ -1117,7 +1084,7 @@
 "img": "https://cdn.shopify.com/s/files/1/0285/3702/8668/files/fee_786_587_png_8205a92d-b967-4ffe-9c2a-256a8dde089f.png",
 "others": {},
 "wasSrc": "precio anterior en MediaMarkt Canarias",
-"seen": "2026-11-29T23:03:52+00:00",
+"seen": "2026-11-30T04:07:48+00:00",
 "added": "2026-11-20"
 },
 {
@@ -1147,7 +1114,7 @@
 "img": "https://cdn.shopify.com/s/files/1/0285/3702/8668/products/fee_786_587_png_836f3e42-b4e7-490b-b1d1-8a620170a52d.png",
 "others": {},
 "wasSrc": "precio anterior en MediaMarkt Canarias",
-"seen": "2026-11-29T23:03:52+00:00",
+"seen": "2026-11-30T04:07:48+00:00",
 "added": "2026-11-20"
 },
 {
@@ -1164,7 +1131,7 @@
 "others": {},
 "min": false,
 "prevDay": 44.5,
-"seen": "2026-11-29T23:03:52+00:00"
+"seen": "2026-11-30T04:07:48+00:00"
 },
 {
 "id": "mmc-75292487",
@@ -1178,7 +1145,7 @@
 "img": "https://cdn.shopify.com/s/files/1/0285/3702/8668/files/fee_786_587_png_de0d48c2-c0ca-4f74-a8a0-322bdecb7ec8.png",
 "others": {},
 "wasSrc": "precio anterior en MediaMarkt Canarias",
-"seen": "2026-11-29T23:03:52+00:00",
+"seen": "2026-11-30T04:07:48+00:00",
 "added": "2026-11-20"
 },
 {
@@ -1193,7 +1160,7 @@
 "img": "https://cdn.shopify.com/s/files/1/0285/3702/8668/files/fee_786_587_png_1b599480-c859-4ce2-ae5e-77d382d69520.png",
 "others": {},
 "wasSrc": "precio anterior en MediaMarkt Canarias",
-"seen": "2026-11-29T23:03:52+00:00",
+"seen": "2026-11-30T04:07:48+00:00",
 "added": "2026-11-20"
 },
 {
@@ -1208,7 +1175,7 @@
 "img": "https://cdn.shopify.com/s/files/1/0285/3702/8668/files/fee_786_587_png_b27fbc22-4f50-4489-8555-fad252d2ec57.png",
 "others": {},
 "wasSrc": "precio anterior en MediaMarkt Canarias",
-"seen": "2026-11-29T23:03:52+00:00",
+"seen": "2026-11-30T04:07:48+00:00",
 "added": "2026-11-27"
 },
 {
@@ -1223,7 +1190,7 @@
 "img": "https://cdn.shopify.com/s/files/1/0285/3702/8668/files/fee_786_587_png_f8f1822f-7e65-41ce-9c41-3c0d83e769ce.png",
 "others": {},
 "wasSrc": "precio anterior en MediaMarkt Canarias",
-"seen": "2026-11-29T23:03:52+00:00",
+"seen": "2026-11-30T04:07:48+00:00",
 "added": "2026-11-20"
 },
 {
@@ -1238,7 +1205,7 @@
 "img": "https://canarias.mediamarkt.es/cdn/shop/products/fee_786_587_png_7d1dcf1d-899e-47aa-81d8-4f7717a27024_large.png?v=1684421149",
 "others": {},
 "prevDay": 44.99,
-"seen": "2026-11-29T23:03:52+00:00"
+"seen": "2026-11-30T04:07:48+00:00"
 },
 {
 "id": "mmc-80948295",
@@ -1297,7 +1264,7 @@
 "img": "https://canarias.mediamarkt.es/cdn/shop/files/fee_786_587_png_b1d5e24a-b535-4ef7-bcd3-61fbbdc91864_large.png?v=1715247611",
 "others": {},
 "prevDay": 45.99,
-"seen": "2026-11-29T23:03:52+00:00"
+"seen": "2026-11-30T04:07:48+00:00"
 },
 {
 "id": "mmc-40174140",
@@ -1311,7 +1278,7 @@
 "img": "https://cdn.shopify.com/s/files/1/0285/3702/8668/products/fee_786_587_png_f3ed82b2-06a0-400f-a1c5-e415453517ba.png",
 "others": {},
 "wasSrc": "precio anterior en MediaMarkt Canarias",
-"seen": "2026-11-29T23:03:52+00:00",
+"seen": "2026-11-30T04:07:48+00:00",
 "added": "2026-11-20"
 },
 {
@@ -1326,7 +1293,7 @@
 "img": "https://cdn.shopify.com/s/files/1/0285/3702/8668/files/fee_786_587_png_2dae360e-12b4-4794-ab0c-56f54717e799.png",
 "others": {},
 "wasSrc": "precio anterior en MediaMarkt Canarias",
-"seen": "2026-11-29T23:03:52+00:00",
+"seen": "2026-11-30T04:07:48+00:00",
 "added": "2026-11-20"
 },
 {
@@ -1341,7 +1308,7 @@
 "img": "https://cdn.shopify.com/s/files/1/0285/3702/8668/products/fee_786_587_png_cc8fede4-45c4-4994-986a-3acc26acc62d.png",
 "others": {},
 "wasSrc": "precio anterior en MediaMarkt Canarias",
-"seen": "2026-11-29T23:03:52+00:00",
+"seen": "2026-11-30T04:07:48+00:00",
 "added": "2026-11-20"
 },
 {
@@ -1371,7 +1338,7 @@
 "img": "https://cdn.shopify.com/s/files/1/0285/3702/8668/files/fee_786_587_png_3c2e03e5-3422-475b-89f3-02b44fbd2374.png",
 "others": {},
 "wasSrc": "precio anterior en MediaMarkt Canarias",
-"seen": "2026-11-29T03:39:22+00:00",
+"seen": "2026-11-30T04:07:48+00:00",
 "added": "2026-11-20",
 "prevDay": 444.0
 },
@@ -1389,7 +1356,7 @@
 "sub": "Otros",
 "wasSrc": "precio anterior en Nikki",
 "prevDay": 39.95,
-"seen": "2026-11-29T23:03:52+00:00"
+"seen": "2026-11-30T04:07:48+00:00"
 },
 {
 "id": "mmc-05393479",
@@ -1403,7 +1370,7 @@
 "img": "https://cdn.shopify.com/s/files/1/0285/3702/8668/files/fee_786_587_png_169f3baf-4101-42b6-95b4-f1265923c61e.png",
 "others": {},
 "wasSrc": "precio anterior en MediaMarkt Canarias",
-"seen": "2026-11-29T23:03:52+00:00",
+"seen": "2026-11-30T04:07:48+00:00",
 "added": "2026-11-20",
 "prevDay": 89.99
 },
@@ -1419,7 +1386,7 @@
 "img": "https://cdn2.primor.eu/media/catalog/product/cache/03a279960917fbea0ccab05a2f947fc9/d/p/dp1_6ca6.JPG",
 "others": {},
 "why": "Oferta flash de 24 h",
-"seen": "2026-11-29T23:03:52+00:00",
+"seen": "2026-11-30T04:07:48+00:00",
 "prevDay": 25.86
 },
 {
@@ -1434,7 +1401,7 @@
 "img": "https://cdn.shopify.com/s/files/1/0285/3702/8668/files/fee_786_587_png_ec65eadc-678d-4976-a053-b3a7679b3e2b.png",
 "others": {},
 "wasSrc": "precio anterior en MediaMarkt Canarias",
-"seen": "2026-11-29T23:03:52+00:00",
+"seen": "2026-11-30T04:07:48+00:00",
 "added": "2026-11-20"
 },
 {
@@ -1449,7 +1416,7 @@
 "img": "https://cdn.shopify.com/s/files/1/0285/3702/8668/files/fee_786_587_png_797e459c-65b7-4d7b-8a4e-576a41d59c51.png",
 "others": {},
 "wasSrc": "precio anterior en MediaMarkt Canarias",
-"seen": "2026-11-29T23:03:52+00:00",
+"seen": "2026-11-30T04:07:48+00:00",
 "added": "2026-11-24"
 },
 {
@@ -1464,7 +1431,7 @@
 "img": "https://cdn.shopify.com/s/files/1/0285/3702/8668/products/fee_786_587_png_4e0bfd3e-9639-4375-9976-320a63c766de.png",
 "others": {},
 "wasSrc": "precio anterior en MediaMarkt Canarias",
-"seen": "2026-11-29T23:03:52+00:00",
+"seen": "2026-11-30T04:07:48+00:00",
 "added": "2026-11-20"
 },
 {
@@ -1496,7 +1463,7 @@
 "why": "-44%: 180 Hz Rapid IPS por 89 €",
 "others": {},
 "prevDay": 89,
-"seen": "2026-11-29T23:03:52+00:00"
+"seen": "2026-11-30T04:07:48+00:00"
 },
 {
 "id": "mmc-71685191",
@@ -1510,7 +1477,7 @@
 "img": "https://cdn.shopify.com/s/files/1/0285/3702/8668/files/fee_786_587_png_a24548ac-070e-4616-bdd5-96b31506e305.png",
 "others": {},
 "wasSrc": "precio anterior en MediaMarkt Canarias",
-"seen": "2026-11-29T23:03:52+00:00",
+"seen": "2026-11-30T04:07:48+00:00",
 "added": "2026-11-21"
 },
 {
@@ -1525,7 +1492,7 @@
 "img": "https://cdn.shopify.com/s/files/1/0285/3702/8668/files/fee_786_587_png_b9caad8c-4303-4b9b-9623-53da29692f13.png",
 "others": {},
 "wasSrc": "precio anterior en MediaMarkt Canarias",
-"seen": "2026-11-29T23:03:52+00:00",
+"seen": "2026-11-30T04:07:48+00:00",
 "added": "2026-11-27",
 "prevDay": 79.99
 },
@@ -1543,7 +1510,7 @@
 "others": {},
 "min": false,
 "prevDay": 24.95,
-"seen": "2026-11-29T23:03:52+00:00"
+"seen": "2026-11-30T04:07:48+00:00"
 },
 {
 "id": "mmc-36039751",
@@ -1557,7 +1524,7 @@
 "img": "https://cdn.shopify.com/s/files/1/0285/3702/8668/products/fee_786_587_png_73881bc8-0bf3-4ed5-b19b-1aadb95f9d79.png",
 "others": {},
 "wasSrc": "precio anterior en MediaMarkt Canarias",
-"seen": "2026-11-29T23:03:52+00:00",
+"seen": "2026-11-30T04:07:48+00:00",
 "added": "2026-11-27"
 },
 {
@@ -1572,7 +1539,7 @@
 "img": "https://cdn.shopify.com/s/files/1/0285/3702/8668/products/fee_786_587_png_a9aa93a6-e922-45ec-a23f-5b7f3f9e660a.png",
 "others": {},
 "wasSrc": "precio anterior en MediaMarkt Canarias",
-"seen": "2026-11-29T23:03:52+00:00",
+"seen": "2026-11-30T04:07:48+00:00",
 "added": "2026-11-20",
 "prevDay": 219.0
 },
@@ -1620,7 +1587,7 @@
 "img": "https://cdn.shopify.com/s/files/1/0285/3702/8668/products/fee_786_587_png_10f77ff1-5e45-4215-aebd-2da8a8e86af6.png",
 "others": {},
 "wasSrc": "precio anterior en MediaMarkt Canarias",
-"seen": "2026-11-29T23:03:52+00:00",
+"seen": "2026-11-30T04:07:48+00:00",
 "added": "2026-11-27"
 },
 {
@@ -1635,7 +1602,7 @@
 "img": "https://cdn.shopify.com/s/files/1/0285/3702/8668/files/fee_786_587_png_9f455250-7272-4688-9793-fdad87b14f4c.png",
 "others": {},
 "wasSrc": "precio anterior en MediaMarkt Canarias",
-"seen": "2026-11-29T23:03:52+00:00",
+"seen": "2026-11-30T04:07:48+00:00",
 "added": "2026-11-27"
 },
 {
@@ -1650,7 +1617,7 @@
 "img": "https://cdn.shopify.com/s/files/1/0285/3702/8668/files/fee_786_587_png_fb98179a-f9ef-4b25-aa33-c009f70916b7.png",
 "others": {},
 "wasSrc": "precio anterior en MediaMarkt Canarias",
-"seen": "2026-11-29T23:03:52+00:00",
+"seen": "2026-11-30T04:07:48+00:00",
 "added": "2026-11-27"
 },
 {
@@ -1665,7 +1632,7 @@
 "img": "https://cdn.shopify.com/s/files/1/0285/3702/8668/products/fee_786_587_png_21fd05c7-4da9-4158-b8b5-7ff235024f64.png",
 "others": {},
 "wasSrc": "precio anterior en MediaMarkt Canarias",
-"seen": "2026-11-29T23:03:52+00:00",
+"seen": "2026-11-30T04:07:48+00:00",
 "added": "2026-11-27"
 },
 {
@@ -1680,7 +1647,7 @@
 "img": "https://cdn.shopify.com/s/files/1/0285/3702/8668/files/fee_786_587_png_43d959d3-a1db-4034-a358-562a6668a3ba.png",
 "others": {},
 "wasSrc": "precio anterior en MediaMarkt Canarias",
-"seen": "2026-11-29T23:03:52+00:00",
+"seen": "2026-11-30T04:07:48+00:00",
 "added": "2026-11-29"
 },
 {
@@ -1695,7 +1662,7 @@
 "img": "https://cdn.shopify.com/s/files/1/0285/3702/8668/files/fee_786_587_png_c82cb29a-e078-4c89-992d-8c33c914d224.png",
 "others": {},
 "wasSrc": "precio anterior en MediaMarkt Canarias",
-"seen": "2026-11-29T23:03:52+00:00",
+"seen": "2026-11-30T04:07:48+00:00",
 "added": "2026-11-27"
 },
 {
@@ -1710,7 +1677,7 @@
 "img": "https://cdn.shopify.com/s/files/1/0285/3702/8668/products/fee_786_587_png_ed661280-062e-406d-9634-e3b00c21e1fb.png",
 "others": {},
 "wasSrc": "precio anterior en MediaMarkt Canarias",
-"seen": "2026-11-29T23:03:52+00:00",
+"seen": "2026-11-30T04:07:48+00:00",
 "added": "2026-11-27"
 },
 {
@@ -1725,7 +1692,7 @@
 "img": "https://cdn.shopify.com/s/files/1/0285/3702/8668/files/fee_786_587_png_597729f0-e5a1-4607-9af7-60be8bda5058.png",
 "others": {},
 "wasSrc": "precio anterior en MediaMarkt Canarias",
-"seen": "2026-11-29T23:03:52+00:00",
+"seen": "2026-11-30T04:07:48+00:00",
 "added": "2026-11-27"
 },
 {
@@ -1740,7 +1707,7 @@
 "img": "https://cdn.shopify.com/s/files/1/0285/3702/8668/products/fee_786_587_png_43f45bff-3556-4227-877e-c7a858292435.png",
 "others": {},
 "wasSrc": "precio anterior en MediaMarkt Canarias",
-"seen": "2026-11-29T23:03:52+00:00",
+"seen": "2026-11-30T04:07:48+00:00",
 "added": "2026-11-27"
 },
 {
@@ -1755,7 +1722,7 @@
 "img": "https://cdn.shopify.com/s/files/1/0285/3702/8668/files/fee_786_587_png_c4e69763-0809-43f7-b11a-2fe638fee167.png",
 "others": {},
 "wasSrc": "precio anterior en MediaMarkt Canarias",
-"seen": "2026-11-29T23:03:52+00:00",
+"seen": "2026-11-30T04:07:48+00:00",
 "added": "2026-11-27"
 },
 {
@@ -1770,7 +1737,7 @@
 "img": "https://cdn.shopify.com/s/files/1/0285/3702/8668/products/fee_786_587_png_a62ea129-80b1-4466-b683-57e2b7152496.png",
 "others": {},
 "wasSrc": "precio anterior en MediaMarkt Canarias",
-"seen": "2026-11-29T23:03:52+00:00",
+"seen": "2026-11-30T04:07:48+00:00",
 "added": "2026-11-27"
 },
 {
@@ -1785,7 +1752,7 @@
 "img": "https://cdn.shopify.com/s/files/1/0285/3702/8668/files/fee_786_587_png_121f2150-f44a-4150-a7e0-4560f9578a04.png",
 "others": {},
 "wasSrc": "precio anterior en MediaMarkt Canarias",
-"seen": "2026-11-29T23:03:52+00:00",
+"seen": "2026-11-30T04:07:48+00:00",
 "added": "2026-11-27"
 },
 {
@@ -1800,7 +1767,7 @@
 "img": "https://cdn.shopify.com/s/files/1/0285/3702/8668/products/fee_786_587_png_e4a87d99-f3cd-4c79-bd6a-933101d87a7d.png",
 "others": {},
 "wasSrc": "precio anterior en MediaMarkt Canarias",
-"seen": "2026-11-29T03:39:22+00:00",
+"seen": "2026-11-30T04:07:48+00:00",
 "added": "2026-11-27"
 },
 {
@@ -1815,7 +1782,7 @@
 "img": "https://cdn.shopify.com/s/files/1/0285/3702/8668/files/fee_786_587_png_0236d837-693d-4dc4-b7db-28d052d5fd52.png",
 "others": {},
 "wasSrc": "precio anterior en MediaMarkt Canarias",
-"seen": "2026-11-29T23:03:52+00:00",
+"seen": "2026-11-30T04:07:48+00:00",
 "added": "2026-11-29"
 },
 {
@@ -1830,7 +1797,7 @@
 "img": "https://cdn.shopify.com/s/files/1/0285/3702/8668/products/fee_786_587_png_e6c88bf2-e76e-413e-a777-22893c870dd7.png",
 "others": {},
 "wasSrc": "precio anterior en MediaMarkt Canarias",
-"seen": "2026-11-29T23:03:52+00:00",
+"seen": "2026-11-30T04:07:48+00:00",
 "added": "2026-11-27"
 },
 {
@@ -1845,7 +1812,7 @@
 "img": "https://cdn.shopify.com/s/files/1/0285/3702/8668/products/fee_786_587_png_566ab69a-3c29-4f8b-bf3b-e7b6a334b309.png",
 "others": {},
 "wasSrc": "precio anterior en MediaMarkt Canarias",
-"seen": "2026-11-29T23:03:52+00:00",
+"seen": "2026-11-30T04:07:48+00:00",
 "added": "2026-11-27"
 },
 {
@@ -1860,7 +1827,7 @@
 "img": "https://canarias.mediamarkt.es/cdn/shop/files/fee_786_587_png_fd2d28bb-4823-43fa-9f90-043a6dd135fe_large.png?v=1726559545",
 "others": {},
 "prevDay": 209,
-"seen": "2026-11-29T23:03:52+00:00"
+"seen": "2026-11-30T04:07:48+00:00"
 },
 {
 "id": "mmc-93731911",
@@ -1874,7 +1841,7 @@
 "img": "https://cdn.shopify.com/s/files/1/0285/3702/8668/files/fee_786_587_png_f8b051ca-2b28-4dd8-8547-ffb4db007084.png",
 "others": {},
 "wasSrc": "precio anterior en MediaMarkt Canarias",
-"seen": "2026-11-29T23:03:52+00:00",
+"seen": "2026-11-30T04:07:48+00:00",
 "added": "2026-11-27"
 },
 {
@@ -1889,7 +1856,7 @@
 "img": "https://cdn.shopify.com/s/files/1/0285/3702/8668/files/fee_786_587_png_5566bf54-2039-4587-8925-f3b5dec69eab.png",
 "others": {},
 "wasSrc": "precio anterior en MediaMarkt Canarias",
-"seen": "2026-11-29T23:03:52+00:00",
+"seen": "2026-11-30T04:07:48+00:00",
 "added": "2026-11-27"
 },
 {
@@ -1904,7 +1871,7 @@
 "img": "https://cdn.shopify.com/s/files/1/0285/3702/8668/files/fee_786_587_png_bc63f9c6-c9bf-403a-9513-d78886b6e7bd.png",
 "others": {},
 "wasSrc": "precio anterior en MediaMarkt Canarias",
-"seen": "2026-11-29T23:03:52+00:00",
+"seen": "2026-11-30T04:07:48+00:00",
 "added": "2026-11-27"
 },
 {
@@ -1921,7 +1888,7 @@
 "others": {},
 "min": false,
 "prevDay": 48.29,
-"seen": "2026-11-29T23:03:52+00:00"
+"seen": "2026-11-30T04:07:48+00:00"
 },
 {
 "id": "mmc-41452092",
@@ -1935,7 +1902,7 @@
 "img": "https://cdn.shopify.com/s/files/1/0285/3702/8668/products/fee_786_587_png_846b4751-8c45-493e-8db7-d564fb353ffb.png",
 "others": {},
 "wasSrc": "precio anterior en MediaMarkt Canarias",
-"seen": "2026-11-29T23:03:52+00:00",
+"seen": "2026-11-30T04:07:48+00:00",
 "added": "2026-11-27"
 },
 {
@@ -1950,7 +1917,7 @@
 "img": "https://cdn.shopify.com/s/files/1/0285/3702/8668/files/fee_786_587_png_778eb72e-6ce9-4f0d-b421-555b08806792.png",
 "others": {},
 "wasSrc": "precio anterior en MediaMarkt Canarias",
-"seen": "2026-11-29T23:03:52+00:00",
+"seen": "2026-11-30T04:07:48+00:00",
 "added": "2026-11-28"
 },
 {
@@ -1965,7 +1932,7 @@
 "img": "https://cdn.shopify.com/s/files/1/0285/3702/8668/products/fee_786_587_png_f7b72575-0044-4e5d-b1a7-5b34b37d47ef.png",
 "others": {},
 "wasSrc": "precio anterior en MediaMarkt Canarias",
-"seen": "2026-11-29T23:03:52+00:00",
+"seen": "2026-11-30T04:07:48+00:00",
 "added": "2026-11-28"
 },
 {
@@ -1980,7 +1947,7 @@
 "img": "https://cdn.shopify.com/s/files/1/0285/3702/8668/products/fee_786_587_png_c5b42321-bd91-4eb0-92c2-7be94e3db0ee.png",
 "others": {},
 "wasSrc": "precio anterior en MediaMarkt Canarias",
-"seen": "2026-11-29T23:03:52+00:00",
+"seen": "2026-11-30T04:07:48+00:00",
 "added": "2026-11-28"
 },
 {
@@ -1995,7 +1962,7 @@
 "img": "https://cdn.shopify.com/s/files/1/0285/3702/8668/products/fee_786_587_png_3ca472e0-f49e-492c-a492-683ba989fd00.png",
 "others": {},
 "wasSrc": "precio anterior en MediaMarkt Canarias",
-"seen": "2026-11-29T23:03:52+00:00",
+"seen": "2026-11-30T04:07:48+00:00",
 "added": "2026-11-28"
 },
 {
@@ -2010,7 +1977,7 @@
 "img": "https://cdn.shopify.com/s/files/1/0285/3702/8668/files/fee_786_587_png_0f0a42e0-2717-4933-b4df-58352a772c8c.png",
 "others": {},
 "wasSrc": "precio anterior en MediaMarkt Canarias",
-"seen": "2026-11-29T23:03:52+00:00",
+"seen": "2026-11-30T04:07:48+00:00",
 "added": "2026-11-28"
 },
 {
@@ -2027,7 +1994,7 @@
 "why": "-43%: 1440p a 200 Hz por 129 €",
 "others": {},
 "prevDay": 129,
-"seen": "2026-11-29T23:03:52+00:00"
+"seen": "2026-11-30T04:07:48+00:00"
 },
 {
 "id": "mmc-72438855",
@@ -2041,7 +2008,7 @@
 "img": "https://cdn.shopify.com/s/files/1/0285/3702/8668/files/fee_786_587_png_929674ab-ea64-4e13-9b5b-0399a8404681.png",
 "others": {},
 "wasSrc": "precio anterior en MediaMarkt Canarias",
-"seen": "2026-11-29T23:03:52+00:00",
+"seen": "2026-11-30T04:07:48+00:00",
 "added": "2026-11-28"
 },
 {
@@ -2056,7 +2023,7 @@
 "img": "https://cdn.shopify.com/s/files/1/0285/3702/8668/files/fee_786_587_png_a77e89b5-6e7a-4752-a571-50289d0ee1cc.png",
 "others": {},
 "wasSrc": "precio anterior en MediaMarkt Canarias",
-"seen": "2026-11-29T23:03:52+00:00",
+"seen": "2026-11-30T04:07:48+00:00",
 "added": "2026-11-28"
 },
 {
@@ -2115,7 +2082,7 @@
 "img": "https://cdn.shopify.com/s/files/1/0285/3702/8668/files/fee_786_587_png_c835ceac-c13e-4654-bfec-d558ac5d5ab1.png",
 "others": {},
 "wasSrc": "precio anterior en MediaMarkt Canarias",
-"seen": "2026-11-29T23:03:52+00:00",
+"seen": "2026-11-30T04:07:48+00:00",
 "added": "2026-11-29"
 },
 {
@@ -2130,7 +2097,7 @@
 "img": "https://cdn.shopify.com/s/files/1/0285/3702/8668/files/fee_786_587_png_4d7eed2a-61bc-4623-ad2a-bdb2d75462ef.png",
 "others": {},
 "wasSrc": "precio anterior en MediaMarkt Canarias",
-"seen": "2026-11-29T23:03:52+00:00",
+"seen": "2026-11-30T04:07:48+00:00",
 "added": "2026-11-29"
 },
 {
@@ -2162,7 +2129,7 @@
 "others": {},
 "why": "En oferta en Jugueterías Nikki (Canarias), IGIC incluido.",
 "prevDay": 59.95,
-"seen": "2026-11-29T23:03:52+00:00"
+"seen": "2026-11-30T04:07:48+00:00"
 },
 {
 "id": "mmc-legion25-10",
@@ -2207,7 +2174,7 @@
 "others": {},
 "min": false,
 "prevDay": 18.6,
-"seen": "2026-11-29T23:03:52+00:00"
+"seen": "2026-11-30T04:07:48+00:00"
 },
 {
 "id": "prm-estuche-gucci-guilty-pou",
@@ -2221,7 +2188,7 @@
 "img": "https://cdn2.primor.eu/media/catalog/product/cache/03a279960917fbea0ccab05a2f947fc9/3/6/3616307101493_5f9a.jpg",
 "others": {},
 "why": "Precio «desde» (según variante); Oferta flash de 24 h",
-"seen": "2026-11-29T23:03:52+00:00",
+"seen": "2026-11-30T04:07:48+00:00",
 "prevDay": 64.9
 },
 {
@@ -2236,7 +2203,7 @@
 "img": "https://cdn2.primor.eu/media/catalog/product/cache/03a279960917fbea0ccab05a2f947fc9/7/6/7640233340622_E._SAAB_L_Homme_EDP_INTENSE_50ml_BOTELLA_519a.jpg",
 "others": {},
 "why": "Precio «desde» (según variante); Oferta flash de 24 h",
-"seen": "2026-11-29T23:03:52+00:00",
+"seen": "2026-11-30T04:07:48+00:00",
 "prevDay": 38.6
 },
 {
@@ -2251,7 +2218,7 @@
 "img": "https://cdn2.primor.eu/media/catalog/product/cache/03a279960917fbea0ccab05a2f947fc9/P/T/PT01_3616305947277_64b6.jpeg",
 "others": {},
 "why": "Precio «desde» (según variante); Oferta flash de 24 h",
-"seen": "2026-11-29T23:03:52+00:00",
+"seen": "2026-11-30T04:07:48+00:00",
 "prevDay": 39.9
 },
 {
@@ -2835,7 +2802,7 @@
 "why": "QD-OLED 240 Hz por 329 €: precio muy bajo para OLED",
 "others": {},
 "prevDay": 329,
-"seen": "2026-11-29T03:39:22+00:00"
+"seen": "2026-11-30T04:07:48+00:00"
 },
 {
 "id": "prm-carolina-herrera-bad-boy",
@@ -2925,7 +2892,7 @@
 "why": "Monitor gaming 27\" 144 Hz por 89 €",
 "others": {},
 "prevDay": 95.9,
-"seen": "2026-11-29T03:39:22+00:00"
+"seen": "2026-11-30T04:07:48+00:00"
 },
 {
 "id": "prm-urban-decay-set-duo-mini",
@@ -3171,7 +3138,7 @@
 "img": "https://canarias.mediamarkt.es/cdn/shop/files/fee_786_587_png_67b6f7f9-8af3-45a9-8c63-6e42198252cc_large.png?v=1718382971",
 "others": {},
 "prevDay": 27,
-"seen": "2026-11-29T03:39:22+00:00"
+"seen": "2026-11-30T04:07:48+00:00"
 },
 {
 "cat": "Deporte",
@@ -3212,7 +3179,7 @@
 "url": "https://canarias.mediamarkt.es/products/cafetera-superautomatica-krups-coffee-crush-cafe-en-grano-y-molido-15-bares-4-recetas-de-cafe-tactil-compacta-5-niveles-de-molienda-inox",
 "img": "https://canarias.mediamarkt.es/cdn/shop/files/fee_786_587_png_ccc95b74-05be-4e24-bd77-d4b8940192c2_large.png?v=1779278313",
 "others": {},
-"seen": "2026-11-29T03:39:22+00:00"
+"seen": "2026-11-30T04:07:48+00:00"
 },
 {
 "id": "nk-42794",
@@ -3257,7 +3224,7 @@
 "why": "QHD con USB-C para teletrabajo, -15% (+Renove -30 €)",
 "others": {},
 "prevDay": 159,
-"seen": "2026-11-29T03:39:22+00:00"
+"seen": "2026-11-30T04:07:48+00:00"
 },
 {
 "id": "mmc-et2915",
@@ -3271,7 +3238,7 @@
 "img": "https://canarias.mediamarkt.es/cdn/shop/files/fee_786_587_png_1de343e9-8c09-4a6b-8e4d-b0a8aac6e9fd_large.png?v=1790694669",
 "others": {},
 "prevDay": 159,
-"seen": "2026-11-29T03:39:22+00:00"
+"seen": "2026-11-30T04:07:48+00:00"
 },
 {
 "id": "nk-30619",
@@ -3353,22 +3320,6 @@
 "seen": "2026-11-29T23:03:52+00:00"
 },
 {
-"id": "mdt-17922",
-"name": "Sandwichera grill inox 1600W apertura 180º Muvip",
-"cat": "Cocina",
-"store": "Mandatelo",
-"price": 22.32,
-"was": 27.9,
-"wasSrc": "precio tachado 'ANTES' en mandatelo.com/promociones (Black Friday 2026, hasta 29-11)",
-"min": false,
-"url": "https://mandatelo.com/electrodomesticos-sandwicheras-tostadoras-sandwicheras-y-grills/17922-sandwichera-grill-inoxidable-1600w-180-muvip-8436049044644.html",
-"img": "https://mandatelo.com/155174-thickbox_default/sandwichera-grill-inoxidable-1600w-180-muvip.jpg",
-"why": "Grill que se abre a 180º y hace de plancha, -20%",
-"others": {},
-"prevDay": 22.32,
-"seen": "2026-11-29T16:10:15+00:00"
-},
-{
 "id": "cm-2096246",
 "name": "192° - 1 Noche: Cala Joncols 2* en Roses, en Alojamiento y…",
 "cat": "Tecnología",
@@ -3384,22 +3335,6 @@
 "added": "2026-11-29"
 },
 {
-"id": "mdt-8535",
-"name": "Tira LED 12V 5 m RGB WiFi Elbat",
-"cat": "Hogar",
-"store": "Mandatelo",
-"price": 19.92,
-"was": 24.9,
-"wasSrc": "precio tachado 'ANTES' en mandatelo.com/promociones (Black Friday 2026, hasta 29-11)",
-"min": false,
-"url": "https://mandatelo.com/tiras-led/8535-tira-de-led-12v-5-metros-rgb-wifi-elbat-8436049031422.html",
-"img": "https://mandatelo.com/151086-thickbox_default/tira-de-led-12v-5-metros-rgb-wifi-elbat.jpg",
-"why": "LED de colores controlable por app, ideal habitación juvenil",
-"others": {},
-"prevDay": 19.92,
-"seen": "2026-11-29T16:10:15+00:00"
-},
-{
 "id": "nk-42254",
 "name": "Crazy Chic Pulseras con mensaje",
 "cat": "Juguetes",
@@ -3413,7 +3348,7 @@
 "img": "https://www.jugueteriasnikki.es/7812-home_default/crazy-chic-pulseras-con-mensaje.jpg",
 "others": {},
 "prevDay": 11.95,
-"seen": "2026-11-29T16:10:15+00:00"
+"seen": "2026-11-30T04:07:48+00:00"
 },
 {
 "id": "nk-43631",
@@ -3429,7 +3364,7 @@
 "img": "https://www.jugueteriasnikki.es/6400-home_default/descubramos-el-mundo.jpg",
 "others": {},
 "prevDay": 11.95,
-"seen": "2026-11-29T16:10:15+00:00"
+"seen": "2026-11-30T04:07:48+00:00"
 },
 {
 "id": "nk-45376",
@@ -3445,7 +3380,7 @@
 "img": "https://www.jugueteriasnikki.es/8346-home_default/cubo-formas-y-colores.jpg",
 "others": {},
 "prevDay": 11.95,
-"seen": "2026-11-29T16:10:15+00:00"
+"seen": "2026-11-30T04:07:48+00:00"
 },
 {
 "id": "nk-43307",
@@ -3461,7 +3396,7 @@
 "img": "https://www.jugueteriasnikki.es/6170-home_default/caja-magia-50-trucos.jpg",
 "others": {},
 "prevDay": 11.95,
-"seen": "2026-11-29T16:10:15+00:00"
+"seen": "2026-11-30T04:07:48+00:00"
 },
 {
 "id": "nk-42435",
@@ -3478,7 +3413,7 @@
 "age": "+3",
 "wasSrc": "precio anterior en Nikki",
 "prevDay": 11.95,
-"seen": "2026-11-29T16:10:15+00:00"
+"seen": "2026-11-30T04:07:48+00:00"
 },
 {
 "id": "nk-37880",
@@ -3494,7 +3429,7 @@
 "sub": "Otros",
 "wasSrc": "precio anterior en Nikki",
 "prevDay": 11.95,
-"seen": "2026-11-29T16:10:15+00:00"
+"seen": "2026-11-30T04:07:48+00:00"
 },
 {
 "id": "nk-45279",
@@ -3510,7 +3445,7 @@
 "sub": "Otros",
 "wasSrc": "precio anterior en Nikki",
 "prevDay": 11.95,
-"seen": "2026-11-29T16:10:15+00:00"
+"seen": "2026-11-30T04:07:48+00:00"
 },
 {
 "id": "nk-45196",
@@ -3526,7 +3461,7 @@
 "sub": "Juegos de mesa",
 "wasSrc": "precio anterior en Nikki",
 "prevDay": 29.95,
-"seen": "2026-11-29T16:10:15+00:00"
+"seen": "2026-11-30T04:07:48+00:00"
 },
 {
 "id": "nk-43856",
@@ -3542,7 +3477,7 @@
 "img": "https://www.jugueteriasnikki.es/6937-home_default/lego-botanicals-ramo-de-rosas-rosadas.jpg",
 "others": {},
 "prevDay": 59.95,
-"seen": "2026-11-29T16:10:15+00:00"
+"seen": "2026-11-30T04:07:48+00:00"
 },
 {
 "id": "nk-42128",
@@ -3558,7 +3493,7 @@
 "img": "https://www.jugueteriasnikki.es/7756-home_default/edukit-4-en-1-paw-patrol.jpg",
 "others": {},
 "prevDay": 12.95,
-"seen": "2026-11-29T16:10:15+00:00"
+"seen": "2026-11-30T04:07:48+00:00"
 },
 {
 "id": "nk-32972",
@@ -3574,7 +3509,7 @@
 "sub": "Juegos de mesa",
 "wasSrc": "precio anterior en Nikki",
 "prevDay": 19.95,
-"seen": "2026-11-29T16:10:15+00:00"
+"seen": "2026-11-30T04:07:48+00:00"
 },
 {
 "id": "nk-36585",
@@ -3590,7 +3525,7 @@
 "img": "https://www.jugueteriasnikki.es/6818-home_default/lego-duplo-classic-caja-de-ladrillos.jpg",
 "others": {},
 "prevDay": 27.95,
-"seen": "2026-11-29T16:10:15+00:00"
+"seen": "2026-11-30T04:07:48+00:00"
 },
 {
 "id": "nk-43045",
@@ -3607,7 +3542,7 @@
 "others": {},
 "why": "En oferta en Jugueterías Nikki (Canarias), IGIC incluido.",
 "prevDay": 139.95,
-"seen": "2026-11-29T16:10:15+00:00"
+"seen": "2026-11-30T04:07:48+00:00"
 },
 {
 "id": "nk-44577",
@@ -3623,7 +3558,7 @@
 "img": "https://www.jugueteriasnikki.es/6470-home_default/mechanics-nasa-vehiculo-flotante.jpg",
 "others": {},
 "prevDay": 21.95,
-"seen": "2026-11-29T16:10:15+00:00"
+"seen": "2026-11-30T04:07:48+00:00"
 },
 {
 "id": "nk-43308",
@@ -3639,7 +3574,7 @@
 "img": "https://www.jugueteriasnikki.es/6171-home_default/caja-magia-200-trucos.jpg",
 "others": {},
 "prevDay": 21.95,
-"seen": "2026-11-29T16:10:15+00:00"
+"seen": "2026-11-30T04:07:48+00:00"
 },
 {
 "id": "nk-43711",
@@ -3656,7 +3591,7 @@
 "age": "+8",
 "wasSrc": "precio anterior en Nikki",
 "prevDay": 21.95,
-"seen": "2026-11-29T16:10:15+00:00"
+"seen": "2026-11-30T04:07:48+00:00"
 },
 {
 "id": "nk-41553",
@@ -3673,7 +3608,7 @@
 "age": "+5",
 "wasSrc": "precio anterior en Nikki",
 "prevDay": 36.95,
-"seen": "2026-11-29T16:10:15+00:00"
+"seen": "2026-11-30T04:07:48+00:00"
 },
 {
 "id": "nk-41349",
@@ -3690,7 +3625,7 @@
 "age": "+2",
 "wasSrc": "precio anterior en Nikki",
 "prevDay": 36.95,
-"seen": "2026-11-29T16:10:15+00:00"
+"seen": "2026-11-30T04:07:48+00:00"
 },
 {
 "id": "nk-45195",
@@ -3706,7 +3641,7 @@
 "sub": "Otros",
 "wasSrc": "precio anterior en Nikki",
 "prevDay": 36.95,
-"seen": "2026-11-29T16:10:15+00:00"
+"seen": "2026-11-30T04:07:48+00:00"
 },
 {
 "id": "nk-42369",
@@ -3723,7 +3658,7 @@
 "age": "+4",
 "wasSrc": "precio anterior en Nikki",
 "prevDay": 14.95,
-"seen": "2026-11-29T16:10:15+00:00"
+"seen": "2026-11-30T04:07:48+00:00"
 },
 {
 "id": "nk-44602",
@@ -3740,7 +3675,7 @@
 "others": {},
 "why": "En oferta en Jugueterías Nikki (Canarias), IGIC incluido.",
 "prevDay": 149.95,
-"seen": "2026-11-29T16:10:15+00:00"
+"seen": "2026-11-30T04:07:48+00:00"
 },
 {
 "id": "nk-16190",
@@ -3756,7 +3691,7 @@
 "sub": "Otros",
 "wasSrc": "precio anterior en Nikki",
 "prevDay": 22.95,
-"seen": "2026-11-29T16:10:15+00:00"
+"seen": "2026-11-30T04:07:48+00:00"
 },
 {
 "id": "nk-37545",
@@ -3772,7 +3707,7 @@
 "img": "https://www.jugueteriasnikki.es/6458-home_default/crazy-chic-neceser-con-lazo.jpg",
 "others": {},
 "prevDay": 15.95,
-"seen": "2026-11-29T16:10:15+00:00"
+"seen": "2026-11-30T04:07:48+00:00"
 },
 {
 "id": "nk-42988",
@@ -3788,7 +3723,7 @@
 "img": "https://www.jugueteriasnikki.es/6813-home_default/lego-icons-mclaren-mp44-y-ayrton-senna.jpg",
 "others": {},
 "prevDay": 79.95,
-"seen": "2026-11-29T16:10:15+00:00"
+"seen": "2026-11-30T04:07:48+00:00"
 },
 {
 "id": "prm-39738",
@@ -3820,7 +3755,7 @@
 "age": "+6",
 "wasSrc": "precio anterior en Nikki",
 "prevDay": 16.95,
-"seen": "2026-11-29T16:10:15+00:00"
+"seen": "2026-11-30T04:07:48+00:00"
 },
 {
 "id": "nk-37984",
@@ -3836,7 +3771,7 @@
 "img": "https://www.jugueteriasnikki.es/6811-home_default/lego-icons-ramos-de-rosas.jpg",
 "others": {},
 "prevDay": 59.95,
-"seen": "2026-11-29T16:10:15+00:00"
+"seen": "2026-11-30T04:07:48+00:00"
 },
 {
 "id": "nk-37980",
@@ -3852,7 +3787,7 @@
 "img": "https://www.jugueteriasnikki.es/6796-home_default/lego-icons-ramo-de-flores.jpg",
 "others": {},
 "prevDay": 59.95,
-"seen": "2026-11-29T16:10:15+00:00"
+"seen": "2026-11-30T04:07:48+00:00"
 },
 {
 "id": "prm-maybelline-corrector-el",
@@ -3881,7 +3816,7 @@
 "img": "https://www.jugueteriasnikki.es/7816-home_default/ciencia-y-juego-crea-tus-cristales.jpg",
 "others": {},
 "prevDay": 17.95,
-"seen": "2026-11-29T16:10:15+00:00"
+"seen": "2026-11-30T04:07:48+00:00"
 },
 {
 "id": "nk-42109",
@@ -3897,7 +3832,7 @@
 "img": "https://www.jugueteriasnikki.es/7687-home_default/clemmy-baby-vehiculo-con-texturas.jpg",
 "others": {},
 "prevDay": 17.95,
-"seen": "2026-11-29T16:10:15+00:00"
+"seen": "2026-11-30T04:07:48+00:00"
 },
 {
 "id": "nk-42811",
@@ -3913,7 +3848,7 @@
 "img": "https://www.jugueteriasnikki.es/6254-home_default/baby-minnie-peluche-texturas.jpg",
 "others": {},
 "prevDay": 17.95,
-"seen": "2026-11-29T16:10:15+00:00"
+"seen": "2026-11-30T04:07:48+00:00"
 },
 {
 "id": "nk-37537",
@@ -3929,7 +3864,7 @@
 "img": "https://www.jugueteriasnikki.es/6399-home_default/crazy-chic-maquillaje-mariposa.jpg",
 "others": {},
 "prevDay": 26.95,
-"seen": "2026-11-29T16:10:15+00:00"
+"seen": "2026-11-30T04:07:48+00:00"
 },
 {
 "id": "nk-41484",
@@ -3945,7 +3880,7 @@
 "sub": "Otros",
 "wasSrc": "precio anterior en Nikki",
 "prevDay": 44.95,
-"seen": "2026-11-29T16:10:15+00:00"
+"seen": "2026-11-30T04:07:48+00:00"
 },
 {
 "id": "nk-42332",
@@ -3962,7 +3897,7 @@
 "age": "+3",
 "wasSrc": "precio anterior en Nikki",
 "prevDay": 71.95,
-"seen": "2026-11-29T16:10:15+00:00"
+"seen": "2026-11-30T04:07:48+00:00"
 },
 {
 "id": "prm-cerave-skin-renewing-cre",
@@ -3975,7 +3910,7 @@
 "url": "https://www.primor.eu/es_es/cerave-skin-renewing-night-cream-139375.html",
 "img": "https://cdn2.primor.eu/media/catalog/product/cache/03a279960917fbea0ccab05a2f947fc9/3/3/3337875903509_0_23d9.png",
 "others": {},
-"seen": "2026-11-29T16:10:15+00:00"
+"seen": "2026-11-30T04:07:48+00:00"
 },
 {
 "id": "nk-41805",
@@ -3991,7 +3926,7 @@
 "sub": "Juegos de mesa",
 "wasSrc": "precio anterior en Nikki",
 "prevDay": 19.95,
-"seen": "2026-11-29T16:10:15+00:00"
+"seen": "2026-11-30T04:07:48+00:00"
 },
 {
 "id": "nk-43799",
@@ -4007,7 +3942,7 @@
 "img": "https://www.jugueteriasnikki.es/6800-home_default/lego-speed-champions-mercedes-g-y-sl-63.jpg",
 "others": {},
 "prevDay": 49.95,
-"seen": "2026-11-29T16:10:15+00:00"
+"seen": "2026-11-30T04:07:48+00:00"
 },
 {
 "id": "nk-43219",
@@ -4023,7 +3958,7 @@
 "img": "https://www.jugueteriasnikki.es/6776-home_default/lego-duplo-classic-caja-ladrillos-deluxe.jpg",
 "others": {},
 "prevDay": 49.95,
-"seen": "2026-11-29T16:10:15+00:00"
+"seen": "2026-11-30T04:07:48+00:00"
 },
 {
 "id": "nk-43040",
@@ -4039,7 +3974,7 @@
 "img": "https://www.jugueteriasnikki.es/6790-home_default/lego-icons-bonsai.jpg",
 "others": {},
 "prevDay": 49.95,
-"seen": "2026-11-29T16:10:15+00:00"
+"seen": "2026-11-30T04:07:48+00:00"
 },
 {
 "id": "nk-38126",
@@ -4055,7 +3990,7 @@
 "img": "https://www.jugueteriasnikki.es/6782-home_default/lego-classic-caja-de-ladrillos-grandes.jpg",
 "others": {},
 "prevDay": 49.95,
-"seen": "2026-11-29T16:10:15+00:00"
+"seen": "2026-11-30T04:07:48+00:00"
 },
 {
 "id": "nk-42950",
@@ -4071,7 +4006,7 @@
 "img": "https://www.jugueteriasnikki.es/6852-home_default/lego-friends-casa-de-apicultores-y-jardin-de-flores.jpg",
 "others": {},
 "prevDay": 99.95,
-"seen": "2026-11-29T16:10:15+00:00"
+"seen": "2026-11-30T04:07:48+00:00"
 },
 {
 "id": "nk-42598",
@@ -4088,7 +4023,7 @@
 "others": {},
 "why": "En oferta en Jugueterías Nikki (Canarias), IGIC incluido.",
 "prevDay": 209.95,
-"seen": "2026-11-29T16:10:15+00:00"
+"seen": "2026-11-30T04:07:48+00:00"
 },
 {
 "id": "mmc-samsung-galaxy-s26-256-g",
@@ -4115,7 +4050,7 @@
 "url": "https://www.primor.eu/es_es/la-roche-posay-effaclar-duo-m-14372.html",
 "img": "https://cdn2.primor.eu/media/catalog/product/cache/03a279960917fbea0ccab05a2f947fc9/3/3/3337875863377_0780.jpg",
 "others": {},
-"seen": "2026-11-29T16:10:15+00:00"
+"seen": "2026-11-30T04:07:48+00:00"
 },
 {
 "id": "nk-44600",
@@ -4132,7 +4067,7 @@
 "others": {},
 "why": "En oferta en Jugueterías Nikki (Canarias), IGIC incluido.",
 "prevDay": 239.95,
-"seen": "2026-11-29T16:10:15+00:00"
+"seen": "2026-11-30T04:07:48+00:00"
 },
 {
 "id": "nk-40933",
@@ -4149,7 +4084,7 @@
 "others": {},
 "why": "En oferta en Jugueterías Nikki (Canarias), IGIC incluido.",
 "prevDay": 239.95,
-"seen": "2026-11-29T16:10:15+00:00"
+"seen": "2026-11-30T04:07:48+00:00"
 },
 {
 "id": "nk-40430",
@@ -4166,7 +4101,7 @@
 "others": {},
 "why": "En oferta en Jugueterías Nikki (Canarias), IGIC incluido.",
 "prevDay": 239.95,
-"seen": "2026-11-29T16:10:15+00:00"
+"seen": "2026-11-30T04:07:48+00:00"
 },
 {
 "id": "cm-2095283",
@@ -4185,6 +4120,38 @@
 "added": "2026-11-28"
 },
 {
+"id": "mdt-17922",
+"name": "Sandwichera grill inox 1600W apertura 180º Muvip",
+"cat": "Cocina",
+"store": "Mandatelo",
+"price": 27.9,
+"was": null,
+"wasSrc": "precio tachado 'ANTES' en mandatelo.com/promociones (Black Friday 2026, hasta 29-11)",
+"min": false,
+"url": "https://mandatelo.com/electrodomesticos-sandwicheras-tostadoras-sandwicheras-y-grills/17922-sandwichera-grill-inoxidable-1600w-180-muvip-8436049044644.html",
+"img": "https://mandatelo.com/155174-thickbox_default/sandwichera-grill-inoxidable-1600w-180-muvip.jpg",
+"why": "Grill que se abre a 180º y hace de plancha, -20%",
+"others": {},
+"prevDay": 22.32,
+"seen": "2026-11-30T04:07:48+00:00"
+},
+{
+"id": "mdt-8535",
+"name": "Tira LED 12V 5 m RGB WiFi Elbat",
+"cat": "Hogar",
+"store": "Mandatelo",
+"price": 24.9,
+"was": null,
+"wasSrc": "precio tachado 'ANTES' en mandatelo.com/promociones (Black Friday 2026, hasta 29-11)",
+"min": false,
+"url": "https://mandatelo.com/tiras-led/8535-tira-de-led-12v-5-metros-rgb-wifi-elbat-8436049031422.html",
+"img": "https://mandatelo.com/151086-thickbox_default/tira-de-led-12v-5-metros-rgb-wifi-elbat.jpg",
+"why": "LED de colores controlable por app, ideal habitación juvenil",
+"others": {},
+"prevDay": 19.92,
+"seen": "2026-11-30T04:07:48+00:00"
+},
+{
 "id": "mmc-53482567",
 "name": "Sony WH-CH520",
 "cat": "TV y audio",
@@ -4196,7 +4163,7 @@
 "img": "https://cdn.shopify.com/s/files/1/0285/3702/8668/files/fee_786_587_png_a341fee3-c86e-4937-a6a0-469423580dea.png",
 "others": {},
 "wasSrc": "precio anterior en MediaMarkt Canarias",
-"seen": "2026-11-29T03:39:22+00:00",
+"seen": "2026-11-30T04:07:48+00:00",
 "added": "2026-11-20",
 "prevDay": 29.99
 },
@@ -4225,7 +4192,7 @@
 "store": "Decathlon",
 "url": "https://afiliacion.decathlon.es/tracking/clk/lwVEXCs",
 "was": 219.99,
-"seen": "2026-11-29T16:10:15+00:00"
+"seen": "2026-11-30T04:07:48+00:00"
 },
 {
 "cat": "Deporte",
@@ -4239,7 +4206,7 @@
 "store": "Decathlon",
 "url": "https://afiliacion.decathlon.es/tracking/clk/cOHKZ2K",
 "was": 39.99,
-"seen": "2026-11-29T16:10:15+00:00"
+"seen": "2026-11-30T04:07:48+00:00"
 },
 {
 "cat": "Deporte",
@@ -4253,7 +4220,7 @@
 "store": "Decathlon",
 "url": "https://afiliacion.decathlon.es/tracking/clk/3vxB0Ro",
 "was": 99.99,
-"seen": "2026-11-29T16:10:15+00:00"
+"seen": "2026-11-30T04:07:48+00:00"
 },
 {
 "cat": "Deporte",
@@ -4267,7 +4234,7 @@
 "store": "Decathlon",
 "url": "https://afiliacion.decathlon.es/tracking/clk/rCZuJYn",
 "was": 279.99,
-"seen": "2026-11-29T16:10:15+00:00"
+"seen": "2026-11-30T04:07:48+00:00"
 },
 {
 "cat": "Deporte",
@@ -4281,7 +4248,7 @@
 "store": "Decathlon",
 "url": "https://afiliacion.decathlon.es/tracking/clk/ZdsVZAR",
 "was": 79.99,
-"seen": "2026-11-29T16:10:15+00:00"
+"seen": "2026-11-30T04:07:48+00:00"
 },
 {
 "id": "mmc-tu65m73hauxxc",
@@ -4310,7 +4277,7 @@
 "why": "Para casas con varios gatos, con triple desodorización",
 "others": {},
 "prevDay": 220.99,
-"seen": "2026-11-29T16:10:15+00:00"
+"seen": "2026-11-30T04:07:48+00:00"
 },
 {
 "cat": "Juguetes",
@@ -4326,7 +4293,7 @@
 "url": "https://www.chollometro.com/ofertas/playmobil-junior-disney-mickey-y-minnie-casa-en-las-nubes-2067340",
 "was": null,
 "prevDay": 24.99,
-"seen": "2026-11-29T16:10:15+00:00"
+"seen": "2026-11-30T04:07:48+00:00"
 },
 {
 "cat": "Juguetes",
@@ -4342,7 +4309,7 @@
 "url": "https://www.chollometro.com/ofertas/playmobil-collector-cars-ferrari-250-gto-2069121",
 "was": null,
 "prevDay": 13.99,
-"seen": "2026-11-29T16:10:15+00:00"
+"seen": "2026-11-30T04:07:48+00:00"
 },
 {
 "cat": "Juguetes",
@@ -4358,7 +4325,7 @@
 "url": "https://www.chollometro.com/ofertas/set-playmobil-pinguinos-2070459",
 "was": null,
 "prevDay": 13.99,
-"seen": "2026-11-29T16:10:15+00:00"
+"seen": "2026-11-30T04:07:48+00:00"
 },
 {
 "id": "cm-2067343",
@@ -4374,7 +4341,7 @@
 "others": {},
 "src": "Chollómetro",
 "prevDay": 12.49,
-"seen": "2026-11-29T16:10:15+00:00"
+"seen": "2026-11-30T04:07:48+00:00"
 },
 {
 "id": "cm-2072985",
@@ -4390,7 +4357,7 @@
 "min": false,
 "was": null,
 "prevDay": 29.39,
-"seen": "2026-11-29T16:10:15+00:00"
+"seen": "2026-11-30T04:07:48+00:00"
 },
 {
 "id": "cm-2069123",
@@ -4406,7 +4373,7 @@
 "min": false,
 "was": null,
 "prevDay": 12.99,
-"seen": "2026-11-29T16:10:15+00:00"
+"seen": "2026-11-30T04:07:48+00:00"
 },
 {
 "id": "cm-2080468",
@@ -4421,7 +4388,7 @@
 "others": {},
 "sub": "Otros",
 "src": "Chollómetro",
-"seen": "2026-11-29T16:10:15+00:00"
+"seen": "2026-11-30T04:07:48+00:00"
 },
 {
 "id": "cm-2080559",
@@ -4436,7 +4403,7 @@
 "others": {},
 "src": "Chollómetro",
 "sub": "Playmobil",
-"seen": "2026-11-29T16:10:15+00:00",
+"seen": "2026-11-30T04:07:48+00:00",
 "added": "2026-11-20"
 },
 {
@@ -4452,7 +4419,7 @@
 "others": {},
 "src": "Chollómetro",
 "sub": "Playmobil",
-"seen": "2026-11-29T16:10:15+00:00",
+"seen": "2026-11-30T04:07:48+00:00",
 "added": "2026-11-20"
 },
 {
@@ -4470,54 +4437,6 @@
 "sub": "Playmobil",
 "seen": "2026-11-29T23:03:52+00:00",
 "added": "2026-11-21"
-},
-{
-"id": "cm-2089797",
-"name": "208° - Funko Pop Movies: Universal Monsters - Frankenstein",
-"cat": "Juguetes",
-"store": "Amazon",
-"price": 8.0,
-"was": null,
-"min": false,
-"url": "https://www.chollometro.com/ofertas/funko-pop-movies-universal-monsters-frankenstein-2089797",
-"img": "https://static.chollometro.com/threads/raw/JsfWI/2089797_1/re/300x300/qt/55/2089797_1.jpg",
-"others": {},
-"src": "Chollómetro",
-"sub": "Funko",
-"seen": "2026-11-26T02:08:05+00:00",
-"added": "2026-11-26"
-},
-{
-"id": "cm-2090021",
-"name": "201° - Figura Funko Pop! & Buddy Disney: El Jorobado de Not…",
-"cat": "Juguetes",
-"store": "Amazon",
-"price": 8.0,
-"was": null,
-"min": false,
-"url": "https://www.chollometro.com/ofertas/figura-funko-pop-buddy-disney-el-jorobado-de-notre-dame-esmeralda-y-djali-1735-vinilo-2-figuras-2090021",
-"img": "https://static.chollometro.com/threads/raw/TnTkF/2090021_1/re/300x300/qt/55/2090021_1.jpg",
-"others": {},
-"src": "Chollómetro",
-"sub": "Funko",
-"seen": "2026-11-26T02:08:05+00:00",
-"added": "2026-11-26"
-},
-{
-"id": "cm-2090041",
-"name": "197° - Figura Funko Pop! Jumbo: Pokémon – Slowpoke 1088 Exc…",
-"cat": "Juguetes",
-"store": "Amazon",
-"price": 19.0,
-"was": null,
-"min": false,
-"url": "https://www.chollometro.com/ofertas/figura-funko-pop-jumbo-pokemon-slowpoke-1088-exclusive-25-cm-10-pulgadas-vinilo-coleccionable-2090041",
-"img": "https://static.chollometro.com/threads/raw/EwsMj/2090041_1/re/300x300/qt/55/2090041_1.jpg",
-"others": {},
-"src": "Chollómetro",
-"sub": "Funko",
-"seen": "2026-11-26T02:08:05+00:00",
-"added": "2026-11-26"
 },
 {
 "id": "cm-2091512",
@@ -4884,8 +4803,40 @@
 "others": {},
 "src": "Chollómetro",
 "sub": "Playmobil",
-"seen": "2026-11-29T23:03:52+00:00",
+"seen": "2026-11-30T04:07:48+00:00",
 "added": "2026-11-29"
+},
+{
+"id": "cm-2096988",
+"name": "206° - Monster High EXCLUSIVA AMAZON Draculaura Muñeca Club…",
+"cat": "Juguetes",
+"store": "Amazon",
+"price": 26.51,
+"was": null,
+"min": false,
+"url": "https://www.chollometro.com/ofertas/monster-high-exclusiva-amazon-draculaura-muneca-club-fotografia-2096988",
+"img": "https://static.chollometro.com/threads/raw/YwmOY/2096988_1/re/300x300/qt/55/2096988_1.jpg",
+"others": {},
+"src": "Chollómetro",
+"sub": "Otros",
+"seen": "2026-11-30T04:07:48+00:00",
+"added": "2026-11-30"
+},
+{
+"id": "cm-2096455",
+"name": "211° - Juego de mesa Alhambra (ED 2020) Devir",
+"cat": "Juguetes",
+"store": "El Corte Inglés",
+"price": 28.0,
+"was": null,
+"min": false,
+"url": "https://www.chollometro.com/ofertas/juego-de-mesa-alhambra-ed-2020-devir-2096455",
+"img": "https://static.chollometro.com/threads/raw/FMFSf/2096455_1/re/300x300/qt/55/2096455_1.jpg",
+"others": {},
+"src": "Chollómetro",
+"sub": "Juegos de mesa",
+"seen": "2026-11-30T04:07:48+00:00",
+"added": "2026-11-30"
 },
 {
 "cat": "Deporte",
@@ -4930,7 +4881,7 @@
 "others": {},
 "was": null,
 "prevDay": 74.9,
-"seen": "2026-11-29T16:10:15+00:00"
+"seen": "2026-11-30T04:07:48+00:00"
 },
 {
 "id": "kk-niteeye",
@@ -4946,381 +4897,6 @@
 "was": null,
 "prevDay": 99.9,
 "seen": "2026-11-29T23:03:52+00:00"
-},
-{
-"id": "cm-2090165",
-"name": "185° - 1866 Brandy DO Jerez Solera Gran Reserva - 700 ml co…",
-"cat": "Cuidado personal",
-"store": "Amazon",
-"price": 37.99,
-"was": null,
-"min": false,
-"url": "https://www.chollometro.com/ofertas/1866-brandy-do-jerez-solera-gran-reserva-700-ml-con-estuche-2090165",
-"img": "https://static.chollometro.com/threads/raw/2KzZG/2090165_1/re/300x300/qt/55/2090165_1.jpg",
-"others": {},
-"src": "Chollómetro",
-"seen": "2026-11-26T02:08:05+00:00",
-"added": "2026-11-26"
-},
-{
-"id": "cm-2090597",
-"name": "205° - Arcos Cuchillos Chuleteros Monoblock de una pieza, A…",
-"cat": "Cocina",
-"store": "Makro",
-"price": 24.14,
-"was": null,
-"min": false,
-"url": "https://www.chollometro.com/ofertas/arcos-cuchillos-chuleteros-monoblock-de-una-pieza-acero-inoxidable-110-mm-juego-de-12-color-plata-2090597",
-"img": "https://static.chollometro.com/threads/raw/k4941/2090597_1/re/300x300/qt/55/2090597_1.jpg",
-"others": {},
-"src": "Chollómetro",
-"seen": "2026-11-26T02:08:05+00:00",
-"added": "2026-11-26"
-},
-{
-"id": "cm-2090401",
-"name": "186° - Barra de sonido Samsung HWQ800H - 5.1.2 canales, 400…",
-"cat": "TV y audio",
-"store": "Mi Electro",
-"price": 269.0,
-"was": null,
-"min": false,
-"url": "https://www.chollometro.com/ofertas/barra-de-sonido-samsung-hwq800h-512-canales-400-w-2090401",
-"img": "https://static.chollometro.com/threads/raw/IJeJm/2090401_1/re/300x300/qt/55/2090401_1.jpg",
-"others": {},
-"src": "Chollómetro",
-"seen": "2026-11-26T02:08:05+00:00",
-"added": "2026-11-26"
-},
-{
-"id": "cm-2089928",
-"name": "186° - Chaqueta Joma Anorak Explorer III.",
-"cat": "Moda",
-"store": "Wala",
-"price": 23.99,
-"was": null,
-"min": false,
-"url": "https://www.chollometro.com/ofertas/chaqueta-joma-anorak-explorer-iii-2089928",
-"img": "https://static.chollometro.com/threads/raw/695L3/2089928_1/re/300x300/qt/55/2089928_1.jpg",
-"others": {},
-"src": "Chollómetro",
-"seen": "2026-11-26T02:08:05+00:00",
-"added": "2026-11-26"
-},
-{
-"id": "cm-2089664",
-"name": "187° - Applaws Natural Wet Cat Food Pouch, Tuna with Anchov…",
-"cat": "Tecnología",
-"store": "Amazon",
-"price": 10.34,
-"was": null,
-"min": false,
-"url": "https://www.chollometro.com/ofertas/applaws-natural-wet-cat-food-pouch-tuna-with-anchovy-with-seaweed-12-x-70g-2089664",
-"img": "https://static.chollometro.com/threads/raw/XQNFB/2089664_1/re/300x300/qt/55/2089664_1.jpg",
-"others": {},
-"src": "Chollómetro",
-"seen": "2026-11-26T02:08:05+00:00",
-"added": "2026-11-26"
-},
-{
-"id": "cm-2090078",
-"name": "183° - ONLROYAL Jeans ajustados de tiro alto",
-"cat": "Tecnología",
-"store": "Amazon",
-"price": 11.99,
-"was": null,
-"min": false,
-"url": "https://www.chollometro.com/ofertas/only-skinny-fit-jeans-onlroyal-high-rise-skinny-fit-jeans-2090078",
-"img": "https://static.chollometro.com/threads/raw/dfCKd/2090078_1/re/300x300/qt/55/2090078_1.jpg",
-"others": {},
-"src": "Chollómetro",
-"seen": "2026-11-26T02:08:05+00:00",
-"added": "2026-11-26"
-},
-{
-"id": "cm-2090431",
-"name": "183° - Pattex - Sellador temperaturas extremas (2 unidades…",
-"cat": "Tecnología",
-"store": "Amazon",
-"price": 13.75,
-"was": null,
-"min": false,
-"url": "https://www.chollometro.com/ofertas/pattex-sellador-temperaturas-extremas-2-unidades-de-140-gramos-negro-resistente-al-agua-silicona-o-poliuretano-2090431",
-"img": "https://static.chollometro.com/threads/raw/JAG64/2090431_1/re/300x300/qt/55/2090431_1.jpg",
-"others": {},
-"src": "Chollómetro",
-"seen": "2026-11-26T02:08:05+00:00",
-"added": "2026-11-26"
-},
-{
-"id": "cm-2087570",
-"name": "210° - Bolso Michael Kors en color negro",
-"cat": "Moda",
-"store": "Michael Kors",
-"price": 99.0,
-"was": null,
-"min": false,
-"url": "https://www.chollometro.com/ofertas/bolso-michael-kors-en-color-negro-2087570",
-"img": "https://static.chollometro.com/threads/raw/iYQ6E/2087570_1/re/300x300/qt/55/2087570_1.jpg",
-"others": {},
-"src": "Chollómetro",
-"seen": "2026-11-26T02:08:05+00:00",
-"added": "2026-11-26"
-},
-{
-"id": "cm-2090598",
-"name": "275° - Power Bank Ugreen 300W 48000mAh carga rápida portátil",
-"cat": "Tecnología",
-"store": "PcComponentes",
-"price": 69.99,
-"was": null,
-"min": false,
-"url": "https://www.chollometro.com/ofertas/power-bank-ugreen-300w-48000mah-carga-rapida-portatil-2090598",
-"img": "https://static.chollometro.com/threads/raw/XFkb5/2090598_1/re/300x300/qt/55/2090598_1.jpg",
-"others": {},
-"src": "Chollómetro",
-"seen": "2026-11-26T02:08:05+00:00",
-"added": "2026-11-26"
-},
-{
-"id": "cm-2090222",
-"name": "213° - SILENT HILL 2 o F, Saga (Shadow Tactics, Deponia, Ca…",
-"cat": "Tecnología",
-"store": "Steam",
-"price": 19.59,
-"was": null,
-"min": false,
-"url": "https://www.chollometro.com/ofertas/silent-hill-2-o-f-saga-shadow-tactics-deponia-castlevania-contra-ken-folletts-garrys-mod-steam-3dmark-2090222",
-"img": "https://static.chollometro.com/threads/raw/VBhmd/2090222_1/re/300x300/qt/55/2090222_1.jpg",
-"others": {},
-"src": "Chollómetro",
-"seen": "2026-11-26T02:08:05+00:00",
-"added": "2026-11-26"
-},
-{
-"id": "cm-2090491",
-"name": "214° - Quiksilver, Suéter Hombre Sudadera . Varios colores",
-"cat": "Moda",
-"store": "Amazon",
-"price": 17.5,
-"was": null,
-"min": false,
-"url": "https://www.chollometro.com/ofertas/quiksilver-sueter-hombre-sudadera-varios-colores-2090491",
-"img": "https://static.chollometro.com/threads/raw/B36Nj/2090491_1/re/300x300/qt/55/2090491_1.jpg",
-"others": {},
-"src": "Chollómetro",
-"seen": "2026-11-26T02:08:05+00:00",
-"added": "2026-11-26"
-},
-{
-"id": "cm-2090460",
-"name": "203° - ¡MALASIA! Vuelos de IDA y VUELTA + Equipaje Facturad…",
-"cat": "Tecnología",
-"store": "Skyscanner",
-"price": 424.0,
-"was": null,
-"min": false,
-"url": "https://www.chollometro.com/ofertas/malasia-vuelos-de-ida-y-vuelta-equipaje-facturado-gratis-por-solo-424eur-feb-jun-salidas-desde-madrid-2090460",
-"img": "https://static.chollometro.com/threads/raw/fpdyn/2090460_1/re/300x300/qt/55/2090460_1.jpg",
-"others": {},
-"src": "Chollómetro",
-"seen": "2026-11-26T02:08:05+00:00",
-"added": "2026-11-26"
-},
-{
-"id": "cm-2089191",
-"name": "210° - La Salve ¡BLACK FRIDAY! 5 cajas cerveza por 50€ + Pi…",
-"cat": "Tecnología",
-"store": "LA SALVE",
-"price": 50.0,
-"was": null,
-"min": false,
-"url": "https://www.chollometro.com/ofertas/la-salve-black-friday-5-cajas-cerveza-por-50eur-pika-radler-de-botella-gratis-2089191",
-"img": "https://static.chollometro.com/threads/raw/V4SzX/2089191_1/re/300x300/qt/55/2089191_1.jpg",
-"others": {},
-"src": "Chollómetro",
-"seen": "2026-11-26T02:08:05+00:00",
-"added": "2026-11-26"
-},
-{
-"id": "cm-2090552",
-"name": "234° - Tommy Hilfiger Hombre Cartera Johnson con Ranura par…",
-"cat": "Moda",
-"store": "Amazon",
-"price": 30.02,
-"was": null,
-"min": false,
-"url": "https://www.chollometro.com/ofertas/tommy-hilfiger-hombre-cartera-johnson-con-ranura-para-monedas-2090552",
-"img": "https://static.chollometro.com/threads/raw/jh9hC/2090552_1/re/300x300/qt/55/2090552_1.jpg",
-"others": {},
-"src": "Chollómetro",
-"seen": "2026-11-26T02:08:05+00:00",
-"added": "2026-11-26"
-},
-{
-"id": "cm-2090556",
-"name": "210° - Proteína Aislada Beverly ISOLATE CFM Professional 2…",
-"cat": "Tecnología",
-"store": "Amazon",
-"price": 59.45,
-"was": null,
-"min": false,
-"url": "https://www.chollometro.com/ofertas/proteina-aislada-beverly-isolate-cfm-professional-2-kg-sabor-chocolate-cookies-por-5945eur-2090556",
-"img": "https://static.chollometro.com/threads/raw/6Abnc/2090556_1/re/300x300/qt/55/2090556_1.jpg",
-"others": {},
-"src": "Chollómetro",
-"seen": "2026-11-26T02:08:05+00:00",
-"added": "2026-11-26"
-},
-{
-"id": "cm-2088899",
-"name": "213° - Super Bomberman Collection – Xbox Series X",
-"cat": "Gaming",
-"store": "Amazon",
-"price": 28.99,
-"was": null,
-"min": false,
-"url": "https://www.chollometro.com/ofertas/super-bomberman-collection-xbox-series-x-2088899",
-"img": "https://static.chollometro.com/threads/raw/Pa56O/2088899_1/re/300x300/qt/55/2088899_1.jpg",
-"others": {},
-"src": "Chollómetro",
-"seen": "2026-11-26T02:08:05+00:00",
-"added": "2026-11-26"
-},
-{
-"id": "cm-2090088",
-"name": "226° - Nintendo Switch 2 Turbo Boost Racing (Código en la c…",
-"cat": "Gaming",
-"store": "MediaMarkt",
-"price": 17.99,
-"was": null,
-"min": false,
-"url": "https://www.chollometro.com/ofertas/nintendo-switch-2-turbo-boost-racing-codigo-en-la-caja-2-volantes-2090088",
-"img": "https://static.chollometro.com/threads/raw/66fQD/2090088_1/re/300x300/qt/55/2090088_1.jpg",
-"others": {},
-"src": "Chollómetro",
-"seen": "2026-11-26T02:08:05+00:00",
-"added": "2026-11-26"
-},
-{
-"id": "cm-2090294",
-"name": "187° - Seiko Prospex Turtle SRPE93K1 automático Diver’s 200…",
-"cat": "Tecnología",
-"store": "Cicala",
-"price": 359.0,
-"was": null,
-"min": false,
-"url": "https://www.chollometro.com/ofertas/seiko-prospex-turtle-srpe93k1-automatico-divers-200-m-45-mm-2090294",
-"img": "https://static.chollometro.com/threads/raw/WOLUU/2090294_1/re/300x300/qt/55/2090294_1.jpg",
-"others": {},
-"src": "Chollómetro",
-"seen": "2026-11-26T02:08:05+00:00",
-"added": "2026-11-26"
-},
-{
-"id": "cm-2090347",
-"name": "207° - adidas Performance FC BAYERN 2025/2026 THIRD AUTHENT…",
-"cat": "Moda",
-"store": "Zalando",
-"price": 59.95,
-"was": null,
-"min": false,
-"url": "https://www.chollometro.com/ofertas/adidas-performance-fc-bayern-20252026-third-authentic-jersey-camiseta-de-futbol-blackhalo-ivory-2090347",
-"img": "https://static.chollometro.com/threads/raw/bfn4j/2090347_1/re/300x300/qt/55/2090347_1.jpg",
-"others": {},
-"src": "Chollómetro",
-"seen": "2026-11-26T02:08:05+00:00",
-"added": "2026-11-26"
-},
-{
-"id": "cm-2090355",
-"name": "230° - Forro Polar Solognac 500 Hombre Térmico Marrón y Ver…",
-"cat": "Deporte",
-"store": "Decathlon",
-"price": 17.99,
-"was": null,
-"min": false,
-"url": "https://www.chollometro.com/ofertas/forro-polar-solognac-500-hombre-termico-marron-y-verde-2090355",
-"img": "https://static.chollometro.com/threads/raw/YoWJJ/2090355_1/re/300x300/qt/55/2090355_1.jpg",
-"others": {},
-"src": "Chollómetro",
-"seen": "2026-11-26T02:08:05+00:00",
-"added": "2026-11-26"
-},
-{
-"id": "cm-2090391",
-"name": "198° - Dodot Pants desde 0,20 €/pañal – 2.ª unidad al 50 %…",
-"cat": "Hogar",
-"store": "Marvimundo",
-"price": 8.99,
-"was": null,
-"min": false,
-"url": "https://www.chollometro.com/ofertas/dodot-pants-desde-020-eurpanal-2a-unidad-al-50-en-marvimundo-2090391",
-"img": "https://static.chollometro.com/threads/raw/4bX3O/2090391_1/re/300x300/qt/55/2090391_1.jpg",
-"others": {},
-"src": "Chollómetro",
-"seen": "2026-11-26T02:08:05+00:00",
-"added": "2026-11-26"
-},
-{
-"id": "cm-2090463",
-"name": "203° - Tognana Siviglia, paquete de 6 vasos cc 310, vidrio…",
-"cat": "Tecnología",
-"store": "Amazon",
-"price": 13.49,
-"was": null,
-"min": false,
-"url": "https://www.chollometro.com/ofertas/tognana-siviglia-paquete-de-6-vasos-cc-310-vidrio-multicolor-2090463",
-"img": "https://static.chollometro.com/threads/raw/yqnTQ/2090463_1/re/300x300/qt/55/2090463_1.jpg",
-"others": {},
-"src": "Chollómetro",
-"seen": "2026-11-26T02:08:05+00:00",
-"added": "2026-11-26"
-},
-{
-"id": "cm-2090466",
-"name": "220° - Darkflash Cristal Templado ATX 4 Ventiladores ARGB B…",
-"cat": "Hogar",
-"store": "PowerPlanetOnline",
-"price": 53.95,
-"was": null,
-"min": false,
-"url": "https://www.chollometro.com/ofertas/darkflash-cristal-templado-atx-4-ventiladores-argb-blanco-ds900wd-midi-tower-caja-pc-2090466",
-"img": "https://static.chollometro.com/threads/raw/rWaNp/2090466_1/re/300x300/qt/55/2090466_1.jpg",
-"others": {},
-"src": "Chollómetro",
-"seen": "2026-11-26T02:08:05+00:00",
-"added": "2026-11-26"
-},
-{
-"id": "cm-2090467",
-"name": "226° - Colaboración Beyblade X y Star Wars, OBI-WAN Kenobi…",
-"cat": "Tecnología",
-"store": "Amazon",
-"price": 14.49,
-"was": null,
-"min": false,
-"url": "https://www.chollometro.com/ofertas/colaboracion-beyblade-x-y-star-wars-obi-wan-kenobi-4-60p-vs-general-grievous-3-80hn-2090467",
-"img": "https://static.chollometro.com/threads/raw/hnVAp/2090467_1/re/300x300/qt/55/2090467_1.jpg",
-"others": {},
-"src": "Chollómetro",
-"seen": "2026-11-26T02:08:05+00:00",
-"added": "2026-11-26"
-},
-{
-"id": "cm-2090137",
-"name": "227° - LEVI'S - Bóxer (x2) - algodón",
-"cat": "Moda",
-"store": "Privalia",
-"price": 6.99,
-"was": null,
-"min": false,
-"url": "https://www.chollometro.com/ofertas/levis-boxer-x2-algodon-2090137",
-"img": "https://static.chollometro.com/threads/raw/DaWWY/2090137_1/re/300x300/qt/55/2090137_1.jpg",
-"others": {},
-"src": "Chollómetro",
-"seen": "2026-11-26T02:08:05+00:00",
-"added": "2026-11-26"
 },
 {
 "id": "cm-2091034",
@@ -6669,7 +6245,7 @@
 "img": "https://static.chollometro.com/threads/raw/LlULs/2094243_1/re/300x300/qt/55/2094243_1.jpg",
 "others": {},
 "src": "Chollómetro",
-"seen": "2026-11-28T01:52:30+00:00",
+"seen": "2026-11-30T04:07:48+00:00",
 "added": "2026-11-28"
 },
 {
@@ -8831,6 +8407,366 @@
 "src": "Chollómetro",
 "seen": "2026-11-29T23:03:52+00:00",
 "added": "2026-11-29"
+},
+{
+"id": "cm-2096906",
+"name": "199° - Frigorífico Americano Haier Total No Frost - Cube 90…",
+"cat": "Electrodomésticos",
+"store": "El Corte Inglés",
+"price": 662.15,
+"was": null,
+"min": false,
+"url": "https://www.chollometro.com/ofertas/frigorifico-americano-haier-total-no-frost-cube-90-series-5-sh5creh209mp-2096906",
+"img": "https://static.chollometro.com/threads/raw/LR9yg/2096906_1/re/300x300/qt/55/2096906_1.jpg",
+"others": {},
+"src": "Chollómetro",
+"seen": "2026-11-30T04:07:48+00:00",
+"added": "2026-11-30"
+},
+{
+"id": "cm-2096745",
+"name": "191° - UNYKAch MIR B200 - Caja PC Micro-ATX",
+"cat": "Tecnología",
+"store": "LIFE Informática",
+"price": 21.99,
+"was": null,
+"min": false,
+"url": "https://www.chollometro.com/ofertas/unykach-mir-b200-caja-pc-micro-atx-2096745",
+"img": "https://static.chollometro.com/threads/raw/NTvoN/2096745_1/re/300x300/qt/55/2096745_1.jpg",
+"others": {},
+"src": "Chollómetro",
+"seen": "2026-11-30T04:07:48+00:00",
+"added": "2026-11-30"
+},
+{
+"id": "cm-2096761",
+"name": "198° - Juego de funda nórdica Character World Nintendo Supe…",
+"cat": "Gaming",
+"store": "Amazon",
+"price": 21.99,
+"was": null,
+"min": false,
+"url": "https://www.chollometro.com/ofertas/juego-de-funda-nordica-character-world-nintendo-super-para-cama-individual-con-diseno-de-mario-luigi-y-bowser-funda-reversible-negra-2096761",
+"img": "https://static.chollometro.com/threads/raw/GFOVE/2096761_1/re/300x300/qt/55/2096761_1.jpg",
+"others": {},
+"src": "Chollómetro",
+"seen": "2026-11-30T04:07:48+00:00",
+"added": "2026-11-30"
+},
+{
+"id": "cm-2096943",
+"name": "189° - Pinza amperimétrica »PZM 2 B4« / Multímetro de lápiz…",
+"cat": "Tecnología",
+"store": "Lidl",
+"price": 6.97,
+"was": null,
+"min": false,
+"url": "https://www.chollometro.com/ofertas/pinza-amperimetrica-pzm-2-b4-multimetro-de-lapiz-psm-2-b4-2096943",
+"img": "https://static.chollometro.com/threads/raw/zmPLw/2096943_1/re/300x300/qt/55/2096943_1.jpg",
+"others": {},
+"src": "Chollómetro",
+"seen": "2026-11-30T04:07:48+00:00",
+"added": "2026-11-30"
+},
+{
+"id": "cm-2096932",
+"name": "212° - Juego de llaves de vaso con carraca de cabeza articu…",
+"cat": "Tecnología",
+"store": "Lidl",
+"price": 9.99,
+"was": null,
+"min": false,
+"url": "https://www.chollometro.com/ofertas/juego-de-llaves-de-vaso-con-carraca-de-cabeza-articulada-parkside-varios-modelos-2096932",
+"img": "https://static.chollometro.com/threads/raw/ra9Lt/2096932_1/re/300x300/qt/55/2096932_1.jpg",
+"others": {},
+"src": "Chollómetro",
+"seen": "2026-11-30T04:07:48+00:00",
+"added": "2026-11-30"
+},
+{
+"id": "cm-2096984",
+"name": "299° - 10% descuento en TODO por compra +150€ [SÓLO hoy día…",
+"cat": "Tecnología",
+"store": "IKEA",
+"price": 150.0,
+"was": null,
+"min": false,
+"url": "https://www.chollometro.com/cupones/10-descuento-en-todo-por-compra-150eur-solo-hoy-dia-30-2096984",
+"img": "https://static.chollometro.com/merchants/raw/avatar/348_4/re/300x300/qt/60/348_4.jpg",
+"others": {},
+"src": "Chollómetro",
+"seen": "2026-11-30T04:07:48+00:00",
+"added": "2026-11-30"
+},
+{
+"id": "cm-2096826",
+"name": "198° - Columbia Fairbanks Omni-Heat, Botas De Nieve para Ho…",
+"cat": "Moda",
+"store": "Amazon",
+"price": 69.34,
+"was": null,
+"min": false,
+"url": "https://www.chollometro.com/ofertas/columbia-fairbanks-omni-heat-botas-de-nieve-para-hombre-5934eur-con-cupon-de-primera-compra-moda-y-deporte-2096826",
+"img": "https://static.chollometro.com/threads/raw/ZiF7i/2096826_1/re/300x300/qt/55/2096826_1.jpg",
+"others": {},
+"src": "Chollómetro",
+"seen": "2026-11-30T04:07:48+00:00",
+"added": "2026-11-30"
+},
+{
+"id": "cm-2096948",
+"name": "253° - Estación meteorológica",
+"cat": "Tecnología",
+"store": "Lidl",
+"price": 3.99,
+"was": null,
+"min": false,
+"url": "https://www.chollometro.com/ofertas/estacion-meteorologica-2096948",
+"img": "https://static.chollometro.com/threads/raw/SfMGS/2096948_1/re/300x300/qt/55/2096948_1.jpg",
+"others": {},
+"src": "Chollómetro",
+"seen": "2026-11-30T04:07:48+00:00",
+"added": "2026-11-30"
+},
+{
+"id": "cm-2096760",
+"name": "216° - Zalando: recopilación de streetwear, zapatillas y ro…",
+"cat": "Moda",
+"store": "Zalando",
+"price": 6.69,
+"was": null,
+"min": false,
+"url": "https://www.chollometro.com/ofertas/zalando-recopilacion-de-streetwear-zapatillas-y-ropa-hasta-70-desde-669-eur-2096760",
+"img": "https://static.chollometro.com/threads/raw/XOfnC/2096760_1/re/300x300/qt/55/2096760_1.jpg",
+"others": {},
+"src": "Chollómetro",
+"seen": "2026-11-30T04:07:48+00:00",
+"added": "2026-11-30"
+},
+{
+"id": "cm-2096962",
+"name": "371° - NIKE AIR FORCE 1 07",
+"cat": "Moda",
+"store": "Zalando",
+"price": 57.56,
+"was": null,
+"min": false,
+"url": "https://www.chollometro.com/ofertas/nike-air-force-1-07-2096962",
+"img": "https://static.chollometro.com/threads/raw/5yumB/2096962_1/re/300x300/qt/55/2096962_1.jpg",
+"others": {},
+"src": "Chollómetro",
+"seen": "2026-11-30T04:07:48+00:00",
+"added": "2026-11-30"
+},
+{
+"id": "cm-2096940",
+"name": "289° - Quitapelusas »500 Series - GCA2000/80«, con depósito…",
+"cat": "Tecnología",
+"store": "Lidl",
+"price": 3.99,
+"was": null,
+"min": false,
+"url": "https://www.chollometro.com/ofertas/quitapelusas-500-series-gca200080-con-deposito-extraible-2096940",
+"img": "https://static.chollometro.com/threads/raw/8jNUp/2096940_1/re/300x300/qt/55/2096940_1.jpg",
+"others": {},
+"src": "Chollómetro",
+"seen": "2026-11-30T04:07:48+00:00",
+"added": "2026-11-30"
+},
+{
+"id": "cm-2096728",
+"name": "226° - Funda apple iphone 16 plus",
+"cat": "Apple",
+"store": "Amazon",
+"price": 9.49,
+"was": null,
+"min": false,
+"url": "https://www.chollometro.com/ofertas/funda-apple-iphone-16-plus-2096728",
+"img": "https://static.chollometro.com/threads/raw/8wUhj/2096728_1/re/300x300/qt/55/2096728_1.jpg",
+"others": {},
+"src": "Chollómetro",
+"seen": "2026-11-30T04:07:48+00:00",
+"added": "2026-11-30"
+},
+{
+"id": "cm-2096938",
+"name": "259° - Lijadora multifunción 3en1 »PMFS 200 C3« Parkside",
+"cat": "Tecnología",
+"store": "Lidl",
+"price": 11.45,
+"was": null,
+"min": false,
+"url": "https://www.chollometro.com/ofertas/lijadora-multifuncion-3en1-pmfs-200-c3-parkside-2096938",
+"img": "https://static.chollometro.com/threads/raw/0R3eh/2096938_1/re/300x300/qt/55/2096938_1.jpg",
+"others": {},
+"src": "Chollómetro",
+"seen": "2026-11-30T04:07:48+00:00",
+"added": "2026-11-30"
+},
+{
+"id": "cm-2096939",
+"name": "300° - Atornillador recto recargable de 4 V PARS 4 A1, sin…",
+"cat": "Hogar",
+"store": "Lidl",
+"price": 8.49,
+"was": null,
+"min": false,
+"url": "https://www.chollometro.com/ofertas/atornillador-recto-recargable-de-4-v-pars-4-a1-sin-fuente-de-alimentacion-parkside-2096939",
+"img": "https://static.chollometro.com/threads/raw/haz23/2096939_1/re/300x300/qt/55/2096939_1.jpg",
+"others": {},
+"src": "Chollómetro",
+"seen": "2026-11-30T04:07:48+00:00",
+"added": "2026-11-30"
+},
+{
+"id": "cm-2096937",
+"name": "320° - Taladro destornillador de batería de 12 V, juego de…",
+"cat": "Hogar",
+"store": "Lidl",
+"price": 23.99,
+"was": null,
+"min": false,
+"url": "https://www.chollometro.com/ofertas/taladro-destornillador-de-bateria-de-12-v-juego-de-inicio-con-bateria-y-cargador-parkside-2096937",
+"img": "https://static.chollometro.com/threads/raw/nhyhp/2096937_1/re/300x300/qt/55/2096937_1.jpg",
+"others": {},
+"src": "Chollómetro",
+"seen": "2026-11-30T04:07:48+00:00",
+"added": "2026-11-30"
+},
+{
+"id": "cm-2096935",
+"name": "421° - Corsair RMx Series RM850x PCIe 5.1 ATX 3.1 850W 80 P…",
+"cat": "Tecnología",
+"store": "Neobyte",
+"price": 89.9,
+"was": null,
+"min": false,
+"url": "https://www.chollometro.com/ofertas/corsair-rmx-series-rm850x-pcie-51-atx-31-850w-80-plus-gold-modular-fuente-alimentacion-pc-2096935",
+"img": "https://static.chollometro.com/threads/raw/RpR1l/2096935_1/re/300x300/qt/55/2096935_1.jpg",
+"others": {},
+"src": "Chollómetro",
+"seen": "2026-11-30T04:07:48+00:00",
+"added": "2026-11-30"
+},
+{
+"id": "cm-2096936",
+"name": "269° - Lámpara LED recargable de 12 V »PLLB 12 A1«, sin bat…",
+"cat": "Hogar",
+"store": "Lidl",
+"price": 8.49,
+"was": null,
+"min": false,
+"url": "https://www.chollometro.com/ofertas/lampara-led-recargable-de-12-v-pllb-12-a1-sin-bateria-ni-cargador-parkside-2096936",
+"img": "https://static.chollometro.com/threads/raw/kGGnG/2096936_1/re/300x300/qt/55/2096936_1.jpg",
+"others": {},
+"src": "Chollómetro",
+"seen": "2026-11-30T04:07:48+00:00",
+"added": "2026-11-30"
+},
+{
+"id": "cm-2096713",
+"name": "198° - Lavazza Qualità Oro Café Molido Natural (250 g, 100%…",
+"cat": "Tecnología",
+"store": "Amazon",
+"price": 4.26,
+"was": null,
+"min": false,
+"url": "https://www.chollometro.com/ofertas/lavazza-qualita-oro-cafe-molido-natural-250-g-100-arabica-intensidad-5-compra-recurrente-envio-gratis-con-prime-2096713",
+"img": "https://static.chollometro.com/threads/raw/Y6hYX/2096713_1/re/300x300/qt/55/2096713_1.jpg",
+"others": {},
+"src": "Chollómetro",
+"seen": "2026-11-30T04:07:48+00:00",
+"added": "2026-11-30"
+},
+{
+"id": "cm-2096808",
+"name": "226° - Frigorífico combi - Samsung Smart RB38C605DS9/EF, No…",
+"cat": "Electrodomésticos",
+"store": "MediaMarkt",
+"price": 499.5,
+"was": null,
+"min": false,
+"url": "https://www.chollometro.com/ofertas/frigorifico-combi-samsung-smart-rb38c605ds9ef-no-frost-203-cm-390l-all-around-cooling-wifi-inox-2096808",
+"img": "https://static.chollometro.com/threads/raw/EXWXg/2096808_1/re/300x300/qt/55/2096808_1.jpg",
+"others": {},
+"src": "Chollómetro",
+"seen": "2026-11-30T04:07:48+00:00",
+"added": "2026-11-30"
+},
+{
+"id": "cm-2096811",
+"name": "239° - Paladin, Chocolate Noir, El Sabor más Intenso, Exper…",
+"cat": "Tecnología",
+"store": "Amazon",
+"price": 2.81,
+"was": null,
+"min": false,
+"url": "https://www.chollometro.com/ofertas/paladin-chocolate-noir-el-sabor-mas-intenso-experiencia-a-la-taza-250g-cr-2096811",
+"img": "https://static.chollometro.com/threads/raw/x4wGR/2096811_1/re/300x300/qt/55/2096811_1.jpg",
+"others": {},
+"src": "Chollómetro",
+"seen": "2026-11-30T04:07:48+00:00",
+"added": "2026-11-30"
+},
+{
+"id": "cm-2096550",
+"name": "213° - Vans Classic Drop V SS Crew tee-b camiseta.",
+"cat": "Moda",
+"store": "Amazon",
+"price": 10.0,
+"was": null,
+"min": false,
+"url": "https://www.chollometro.com/ofertas/vans-classic-drop-v-ss-crew-tee-b-camiseta-2096550",
+"img": "https://static.chollometro.com/threads/raw/0vJf8/2096550_1/re/300x300/qt/55/2096550_1.jpg",
+"others": {},
+"src": "Chollómetro",
+"seen": "2026-11-30T04:07:48+00:00",
+"added": "2026-11-30"
+},
+{
+"id": "cm-2096602",
+"name": "210° - NEW BALANCE Rebel | Trail running | Suela VIBRAM Meg…",
+"cat": "Moda",
+"store": "Privé by Zalando",
+"price": 64.71,
+"was": null,
+"min": false,
+"url": "https://www.chollometro.com/ofertas/new-balance-rebel-trail-running-suela-vibram-megagrip-tallas-40-42-43-44-445-45-455-y-465-2096602",
+"img": "https://static.chollometro.com/threads/raw/nHf55/2096602_1/re/300x300/qt/55/2096602_1.jpg",
+"others": {},
+"src": "Chollómetro",
+"seen": "2026-11-30T04:07:48+00:00",
+"added": "2026-11-30"
+},
+{
+"id": "cm-2096769",
+"name": "214° - Reebok Glide Ripple Clip Zapatillas de runningUnisex…",
+"cat": "Deporte",
+"store": "Amazon",
+"price": 26.95,
+"was": null,
+"min": false,
+"url": "https://www.chollometro.com/ofertas/reebok-glide-ripple-clip-zapatillas-de-runningunisex-tallas36373839425-43-44-2096769",
+"img": "https://static.chollometro.com/threads/raw/bQnX6/2096769_1/re/300x300/qt/55/2096769_1.jpg",
+"others": {},
+"src": "Chollómetro",
+"seen": "2026-11-30T04:07:48+00:00",
+"added": "2026-11-30"
+},
+{
+"id": "cm-2096880",
+"name": "295° - Logitech G29 Driving Force - Volante de Carreras y P…",
+"cat": "Gaming",
+"store": "AliExpress",
+"price": 159.84,
+"was": null,
+"min": false,
+"url": "https://www.chollometro.com/ofertas/logitech-g29-driving-force-volante-de-carreras-y-pedales-ps5-ps4-pc-mac-2096880",
+"img": "https://static.chollometro.com/threads/raw/AJ0aO/2096880_1/re/300x300/qt/55/2096880_1.jpg",
+"others": {},
+"src": "Chollómetro",
+"seen": "2026-11-30T04:07:48+00:00",
+"added": "2026-11-30"
 }
 ]
 }
