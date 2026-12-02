@@ -1,13 +1,7 @@
 {
-"updated": "2026-12-01T09:51:00+00:00",
-"edition": 43,
+"updated": "2026-12-02T08:46:00+00:00",
+"edition": 44,
 "campaigns": [
-{
-"name": "Decathlon · Black Friday",
-"note": "ofertas flash 24 h en la app",
-"until": "2026-12-01",
-"urgent": true
-},
 {
 "name": "Miravia · Cupones Black Friday",
 "note": "hasta 40 € de descuento con cupón",
@@ -48,7 +42,7 @@
 "sub": "Otros",
 "wasSrc": "precio anterior en Nikki",
 "prevDay": 14.95,
-"seen": "2026-12-01T09:51:28+00:00"
+"seen": "2026-12-02T08:46:39+00:00"
 },
 {
 "id": "mmc-26916668",
@@ -80,7 +74,7 @@
 "others": {},
 "min": false,
 "prevDay": 14.95,
-"seen": "2026-12-01T09:51:28+00:00"
+"seen": "2026-12-02T08:46:39+00:00"
 },
 {
 "id": "mmc-64475452",
@@ -99,49 +93,20 @@
 "prevDay": 27.99
 },
 {
-"id": "mmc-62381628",
-"name": "PS5 Uncharted: Legacy Of Thieves Collection",
-"cat": "Gaming",
-"store": "MediaMarkt Canarias",
-"price": 17.99,
-"was": 49.99,
+"id": "cm-2100060",
+"name": "184° - Gafas de esquí Red Bull SPECT BLAST - Color amarillo",
+"cat": "Tecnología",
+"store": "Privé by Zalando",
+"price": 26.9,
+"was": 130.0,
 "min": false,
-"url": "https://canarias.mediamarkt.es/products/ps5-uncharted-legacy-of-thieves-collection",
-"img": "https://cdn.shopify.com/s/files/1/0285/3702/8668/products/fee_786_587_png_89da9472-89cd-41b5-ba86-e0fb00b71496.png",
+"url": "https://www.chollometro.com/ofertas/gafas-de-esqui-red-bull-spect-blast-color-amarillo-2100060",
+"img": "https://static.chollometro.com/threads/raw/YOJIo/2100060_1/re/300x300/qt/55/2100060_1.jpg",
 "others": {},
-"wasSrc": "precio anterior en MediaMarkt Canarias",
-"seen": "2026-11-30T04:07:48+00:00",
-"added": "2026-11-20"
-},
-{
-"id": "mmc-10659644",
-"name": "De'Longhi Nespresso Vertuo Pop ENV90",
-"cat": "Cocina",
-"store": "MediaMarkt Canarias",
-"price": 35.99,
-"was": 99.99,
-"min": false,
-"url": "https://canarias.mediamarkt.es/products/cafetera-de-capsulas-delonghi-nespresso-vertuo-pop-env90-b-0-56-l-1350-w-tecnologia-de-centrifugacion-negro-regaliz",
-"img": "https://cdn.shopify.com/s/files/1/0285/3702/8668/products/fee_786_587_png_d1aa5020-e274-492d-987b-f8e5597fa78f.png",
-"others": {},
-"wasSrc": "precio anterior en MediaMarkt Canarias",
-"seen": "2026-11-30T04:07:48+00:00",
-"added": "2026-11-20"
-},
-{
-"id": "mmc-45748551",
-"name": "Cecotec Grand Katana 2700MAX Total Destr",
-"cat": "Cocina",
-"store": "MediaMarkt Canarias",
-"price": 65.99,
-"was": 179.0,
-"min": false,
-"url": "https://canarias.mediamarkt.es/products/batidora-de-vaso-cecotec-grand-katana-2700max-total-destroy-b-2700-w-1-8-l-8-cuchillas-5-veloc-jarra-termoresistente-apto-lavavajillas-black",
-"img": "https://cdn.shopify.com/s/files/1/0285/3702/8668/files/fee_786_587_png_002db86a-1b82-40a1-a4cd-cb39549a2279.png",
-"others": {},
-"wasSrc": "precio anterior en MediaMarkt Canarias",
-"seen": "2026-11-30T20:08:38+00:00",
-"added": "2026-11-20"
+"src": "Chollómetro",
+"wasSrc": "precio de referencia en Chollómetro",
+"seen": "2026-12-02T08:46:39+00:00",
+"added": "2026-12-02"
 },
 {
 "id": "dru-1619049",
@@ -157,7 +122,39 @@
 "others": {},
 "min": false,
 "prevDay": 39.95,
-"seen": "2026-12-01T09:51:28+00:00"
+"seen": "2026-12-02T08:46:39+00:00"
+},
+{
+"id": "mmc-62381628",
+"name": "PS5 Uncharted: Legacy Of Thieves Collection",
+"cat": "Gaming",
+"store": "MediaMarkt Canarias",
+"price": 18.9,
+"was": 49.99,
+"min": false,
+"url": "https://canarias.mediamarkt.es/products/ps5-uncharted-legacy-of-thieves-collection",
+"img": "https://cdn.shopify.com/s/files/1/0285/3702/8668/products/fee_786_587_png_89da9472-89cd-41b5-ba86-e0fb00b71496.png",
+"others": {},
+"wasSrc": "precio anterior en MediaMarkt Canarias",
+"seen": "2026-12-02T08:46:39+00:00",
+"added": "2026-11-20",
+"prevDay": 17.99
+},
+{
+"id": "mmc-10659644",
+"name": "De'Longhi Nespresso Vertuo Pop ENV90",
+"cat": "Cocina",
+"store": "MediaMarkt Canarias",
+"price": 39.0,
+"was": 99.99,
+"min": false,
+"url": "https://canarias.mediamarkt.es/products/cafetera-de-capsulas-delonghi-nespresso-vertuo-pop-env90-b-0-56-l-1350-w-tecnologia-de-centrifugacion-negro-regaliz",
+"img": "https://cdn.shopify.com/s/files/1/0285/3702/8668/products/fee_786_587_png_d1aa5020-e274-492d-987b-f8e5597fa78f.png",
+"others": {},
+"wasSrc": "precio anterior en MediaMarkt Canarias",
+"seen": "2026-12-02T08:46:39+00:00",
+"added": "2026-11-20",
+"prevDay": 35.99
 },
 {
 "id": "mmc-60155207",
@@ -174,38 +171,6 @@
 "seen": "2026-11-30T20:08:38+00:00",
 "added": "2026-11-20",
 "prevDay": 119.99
-},
-{
-"id": "mmc-93250375",
-"name": "PS5 Battlefield 6",
-"cat": "Gaming",
-"store": "MediaMarkt Canarias",
-"price": 24.7,
-"was": 61.99,
-"min": false,
-"url": "https://canarias.mediamarkt.es/products/ps5-battlefield-6",
-"img": "https://cdn.shopify.com/s/files/1/0285/3702/8668/files/fee_786_587_png_88348349-0266-4000-97a3-a59cbfda54ce.png",
-"others": {},
-"wasSrc": "precio anterior en MediaMarkt Canarias",
-"seen": "2026-11-30T04:07:48+00:00",
-"added": "2026-11-20",
-"prevDay": 26.99
-},
-{
-"id": "mmc-97614663",
-"name": "PS5 Ghost of Tsushima (Director's Cut)",
-"cat": "Gaming",
-"store": "MediaMarkt Canarias",
-"price": 32.9,
-"was": 79.99,
-"min": false,
-"url": "https://canarias.mediamarkt.es/products/ps5-ghost-of-tsushima-directors-cut",
-"img": "https://cdn.shopify.com/s/files/1/0285/3702/8668/files/fee_786_587_png_aadc00df-447f-4722-a8d9-8407b9dfece5.png",
-"others": {},
-"wasSrc": "precio anterior en MediaMarkt Canarias",
-"seen": "2026-11-30T20:08:38+00:00",
-"added": "2026-11-20",
-"prevDay": 36.9
 },
 {
 "id": "mmc-88987719",
@@ -237,23 +202,23 @@
 "others": {},
 "min": false,
 "prevDay": 59.95,
-"seen": "2026-12-01T09:51:28+00:00"
+"seen": "2026-12-02T08:46:39+00:00"
 },
 {
-"id": "mmc-74453319",
-"name": "G29 + Auriculares gaming ASTRO A10",
-"cat": "Gaming",
+"id": "mmc-76287047",
+"name": "Apple Beats Studio Buds + (2023)",
+"cat": "TV y audio",
 "store": "MediaMarkt Canarias",
-"price": 149.0,
-"was": 349.99,
+"price": 84.0,
+"was": 199.0,
 "min": false,
-"url": "https://canarias.mediamarkt.es/products/volante-g29-auriculares-gaming-astro-a10-playstation-5-y-4-pc-microfono-force-feedback-negro-y-blanco",
-"img": "https://cdn.shopify.com/s/files/1/0285/3702/8668/files/fee_786_587_png_05f526a0-6ebc-4c24-9c1a-9bcd29889385.png",
+"url": "https://canarias.mediamarkt.es/products/apple-beats-studio-buds-2023-auriculares-true-wireless-cancelacion-de-ruido-apple-android-negro-oro",
+"img": "https://cdn.shopify.com/s/files/1/0285/3702/8668/products/fee_786_587_png_0df27767-7f07-4ab0-ba96-759ddb2e7d88.png",
 "others": {},
 "wasSrc": "precio anterior en MediaMarkt Canarias",
-"seen": "2026-11-30T20:08:38+00:00",
+"seen": "2026-12-02T08:46:39+00:00",
 "added": "2026-11-20",
-"prevDay": 179.0
+"prevDay": 89.0
 },
 {
 "id": "mmc-53308999",
@@ -302,17 +267,20 @@
 "added": "2026-11-24"
 },
 {
-"id": "mmc-cafetera-cecotec-cremmae",
-"name": "Cafetera Cecotec Cremmaet Cube superautomática",
-"cat": "Cocina",
+"id": "mmc-93250375",
+"name": "PS5 Battlefield 6",
+"cat": "Gaming",
 "store": "MediaMarkt Canarias",
-"price": 129.99,
-"was": 298.0,
+"price": 26.9,
+"was": 61.99,
 "min": false,
-"url": "https://canarias.mediamarkt.es/products/cafetera-superautomatica-cecotec-cremmaet-cube-1350w-19-bares-molinillo-integrado-panel-tactil-thermoblock-sistema-pre-infusion-multicolor",
-"img": "https://canarias.mediamarkt.es/cdn/shop/files/fee_786_587_png_f2fcafca-62c2-4685-8036-7604c7cfd944_large.png?v=1765371688",
+"url": "https://canarias.mediamarkt.es/products/ps5-battlefield-6",
+"img": "https://cdn.shopify.com/s/files/1/0285/3702/8668/files/fee_786_587_png_88348349-0266-4000-97a3-a59cbfda54ce.png",
 "others": {},
-"seen": "2026-11-30T20:08:38+00:00"
+"wasSrc": "precio anterior en MediaMarkt Canarias",
+"seen": "2026-12-02T08:46:39+00:00",
+"added": "2026-11-20",
+"prevDay": 24.7
 },
 {
 "id": "prm-hugo-boss-dark-blue-eau",
@@ -325,7 +293,7 @@
 "url": "https://www.primor.eu/es_es/hugo-boss-dark-blue-eau-de-toilette-130376.html",
 "img": "https://cdn2.primor.eu/media/catalog/product/cache/03a279960917fbea0ccab05a2f947fc9/7/3/737052031415_1_cc18.jpg",
 "others": {},
-"seen": "2026-12-01T09:51:28+00:00"
+"seen": "2026-12-02T08:46:39+00:00"
 },
 {
 "id": "mmc-48617543",
@@ -343,19 +311,36 @@
 "added": "2026-11-30"
 },
 {
-"id": "mmc-76287047",
-"name": "Apple Beats Studio Buds + (2023)",
-"cat": "TV y audio",
+"id": "mmc-45748551",
+"name": "Cecotec Grand Katana 2700MAX Total Destr",
+"cat": "Cocina",
 "store": "MediaMarkt Canarias",
-"price": 89.0,
-"was": 199.95,
+"price": 79.9,
+"was": 179.0,
 "min": false,
-"url": "https://canarias.mediamarkt.es/products/apple-beats-studio-buds-2023-auriculares-true-wireless-cancelacion-de-ruido-apple-android-negro-oro",
-"img": "https://cdn.shopify.com/s/files/1/0285/3702/8668/products/fee_786_587_png_0df27767-7f07-4ab0-ba96-759ddb2e7d88.png",
+"url": "https://canarias.mediamarkt.es/products/batidora-de-vaso-cecotec-grand-katana-2700max-total-destroy-b-2700-w-1-8-l-8-cuchillas-5-veloc-jarra-termoresistente-apto-lavavajillas-black",
+"img": "https://cdn.shopify.com/s/files/1/0285/3702/8668/files/fee_786_587_png_002db86a-1b82-40a1-a4cd-cb39549a2279.png",
 "others": {},
 "wasSrc": "precio anterior en MediaMarkt Canarias",
-"seen": "2026-11-30T04:07:48+00:00",
-"added": "2026-11-20"
+"seen": "2026-12-02T08:46:39+00:00",
+"added": "2026-11-20",
+"prevDay": 65.99
+},
+{
+"id": "mmc-60876615",
+"name": "PS5 Death Stranding 2: On the Beach",
+"cat": "Gaming",
+"store": "MediaMarkt Canarias",
+"price": 35.9,
+"was": 79.99,
+"min": false,
+"url": "https://canarias.mediamarkt.es/products/ps5-death-stranding-2-on-the-beach",
+"img": "https://cdn.shopify.com/s/files/1/0285/3702/8668/files/fee_786_587_png_5771e529-0b01-4f63-b03a-bdaad6ebdd0e.png",
+"others": {},
+"wasSrc": "precio anterior en MediaMarkt Canarias",
+"seen": "2026-12-02T08:46:39+00:00",
+"added": "2026-11-24",
+"prevDay": 39.9
 },
 {
 "id": "dru-1603010",
@@ -370,7 +355,23 @@
 "others": {},
 "min": false,
 "prevDay": 54.95,
-"seen": "2026-12-01T09:51:28+00:00"
+"seen": "2026-12-02T08:46:39+00:00"
+},
+{
+"id": "mmc-97614663",
+"name": "PS5 Ghost of Tsushima (Director's Cut)",
+"cat": "Gaming",
+"store": "MediaMarkt Canarias",
+"price": 36.9,
+"was": 79.99,
+"min": false,
+"url": "https://canarias.mediamarkt.es/products/ps5-ghost-of-tsushima-directors-cut",
+"img": "https://cdn.shopify.com/s/files/1/0285/3702/8668/files/fee_786_587_png_aadc00df-447f-4722-a8d9-8407b9dfece5.png",
+"others": {},
+"wasSrc": "precio anterior en MediaMarkt Canarias",
+"seen": "2026-12-02T08:46:39+00:00",
+"added": "2026-11-20",
+"prevDay": 32.9
 },
 {
 "id": "mmc-97774407",
@@ -419,21 +420,6 @@
 "seen": "2026-12-01T09:51:28+00:00",
 "added": "2026-11-30",
 "prevDay": 2209.0
-},
-{
-"id": "mmc-13253948",
-"name": "Philips BHS530/00",
-"cat": "Tecnología",
-"store": "MediaMarkt Canarias",
-"price": 32.9,
-"was": 69.99,
-"min": false,
-"url": "https://canarias.mediamarkt.es/products/plancha-de-pelo-philips-bhs530-00-12-ajustes-de-calor-120degc-230degc-tecnologia-thermoshield",
-"img": "https://cdn.shopify.com/s/files/1/0285/3702/8668/products/fee_786_587_png_e4f02527-826a-42a5-a965-e446a0197b7c.png",
-"others": {},
-"wasSrc": "precio anterior en MediaMarkt Canarias",
-"seen": "2026-11-30T20:08:38+00:00",
-"added": "2026-11-24"
 },
 {
 "id": "mmc-64875591",
@@ -509,7 +495,7 @@
 "img": "https://cdn.shopify.com/s/files/1/0285/3702/8668/files/fee_786_587_png_11698105-64c5-40da-9337-a132157adc6b.png",
 "others": {},
 "wasSrc": "precio anterior en MediaMarkt Canarias",
-"seen": "2026-12-01T09:51:28+00:00",
+"seen": "2026-12-02T08:46:39+00:00",
 "added": "2026-12-01"
 },
 {
@@ -524,7 +510,7 @@
 "img": "https://cdn.shopify.com/s/files/1/0285/3702/8668/files/fee_786_587_png_6c6bae09-feab-4ff1-9c0e-d99b984b72f4.png",
 "others": {},
 "wasSrc": "precio anterior en MediaMarkt Canarias",
-"seen": "2026-11-30T04:07:48+00:00",
+"seen": "2026-12-02T08:46:39+00:00",
 "added": "2026-11-26"
 },
 {
@@ -586,7 +572,7 @@
 "img": "https://cdn.shopify.com/s/files/1/0285/3702/8668/files/fee_786_587_png_701321c6-7403-41ea-8275-c29f95bb5772.png",
 "others": {},
 "wasSrc": "precio anterior en MediaMarkt Canarias",
-"seen": "2026-12-01T09:51:28+00:00",
+"seen": "2026-12-02T08:46:39+00:00",
 "added": "2026-12-01"
 },
 {
@@ -638,21 +624,6 @@
 "prevDay": 715.0
 },
 {
-"id": "mmc-67736647",
-"name": "Ufesa Nickel 3000",
-"cat": "Tecnología",
-"store": "MediaMarkt Canarias",
-"price": 22.0,
-"was": 44.99,
-"min": false,
-"url": "https://canarias.mediamarkt.es/products/plancha-de-vapor-ufesa-nickel-3000-golpe-de-vapor-200g-deposito-400-ml-3000w-suela-ceramica-azul",
-"img": "https://cdn.shopify.com/s/files/1/0285/3702/8668/files/fee_786_587_png_ddb90e81-2f4e-47af-a788-2e363f34f415.png",
-"others": {},
-"wasSrc": "precio anterior en MediaMarkt Canarias",
-"seen": "2026-11-30T04:07:48+00:00",
-"added": "2026-11-20"
-},
-{
 "id": "mmc-04896839",
 "name": "Beats Solo Buds",
 "cat": "TV y audio",
@@ -664,7 +635,7 @@
 "img": "https://cdn.shopify.com/s/files/1/0285/3702/8668/files/fee_786_587_png_110aac3a-26f7-4955-97a0-b709ad2669fb.png",
 "others": {},
 "wasSrc": "precio anterior en MediaMarkt Canarias",
-"seen": "2026-12-01T09:51:28+00:00",
+"seen": "2026-12-02T08:46:39+00:00",
 "added": "2026-11-20"
 },
 {
@@ -681,22 +652,6 @@
 "wasSrc": "precio anterior en MediaMarkt Canarias",
 "seen": "2026-12-01T09:51:28+00:00",
 "added": "2026-11-20"
-},
-{
-"id": "mmc-92662599",
-"name": "JBL Live Pro 2",
-"cat": "TV y audio",
-"store": "MediaMarkt Canarias",
-"price": 73.0,
-"was": 149.0,
-"min": false,
-"url": "https://canarias.mediamarkt.es/products/auriculares-true-wireless-jbl-live-pro-2-de-boton-bt-5-2-hasta-40-horas-ipx5-negro-estuche-de-carga",
-"img": "https://cdn.shopify.com/s/files/1/0285/3702/8668/products/fee_786_587_png_c1e0579e-1eeb-4355-98f8-53e6e5daa388.png",
-"others": {},
-"wasSrc": "precio anterior en MediaMarkt Canarias",
-"seen": "2026-11-30T20:08:38+00:00",
-"added": "2026-11-20",
-"prevDay": 75.99
 },
 {
 "id": "mmc-65563719",
@@ -731,21 +686,6 @@
 "prevDay": 1449.0
 },
 {
-"id": "mmc-67278919",
-"name": "Razer Barracuda X",
-"cat": "Gaming",
-"store": "MediaMarkt Canarias",
-"price": 59.0,
-"was": 119.99,
-"min": false,
-"url": "https://canarias.mediamarkt.es/products/auriculares-gaming-razer-barracuda-x-microfono-extraible-cancelacion-de-ruido-pasiva-bluetooth-5-2-negro",
-"img": "https://cdn.shopify.com/s/files/1/0285/3702/8668/products/fee_786_587_png_48a5a92a-34e9-4d81-9eb6-3acbac0225a3.png",
-"others": {},
-"wasSrc": "precio anterior en MediaMarkt Canarias",
-"seen": "2026-11-30T20:08:38+00:00",
-"added": "2026-11-24"
-},
-{
 "id": "mmc-85751367",
 "name": "Samsung TQ75QN73HAUXXC",
 "cat": "TV y audio",
@@ -773,39 +713,8 @@
 "img": "https://cdn.shopify.com/s/files/1/0285/3702/8668/files/fee_786_587_png_0c75c211-60af-423e-934f-b4fcb78e7a91.png",
 "others": {},
 "wasSrc": "precio anterior en MediaMarkt Canarias",
-"seen": "2026-12-01T09:51:28+00:00",
+"seen": "2026-12-02T08:46:39+00:00",
 "added": "2026-12-01"
-},
-{
-"id": "mmc-xiaomi-75apro",
-"name": "TV QLED 75\" Xiaomi A Pro 4K Google TV",
-"cat": "TV y audio",
-"store": "MediaMarkt Canarias",
-"price": 519.0,
-"was": 1049.0,
-"wasSrc": "precio tachado",
-"min": false,
-"url": "https://canarias.mediamarkt.es/products/tv-qled-75-xiaomi-75-a-pro-qled-4k-quad-cortex-a55-smart-tv-google-tv-negro",
-"img": "https://canarias.mediamarkt.es/cdn/shop/files/fee_786_587_png_3e35dce6-3453-469f-837b-c8a8918fcc7f_grande.png?v=1751457536",
-"why": "75 pulgadas QLED por menos de 560 € con IGIC (-34%)",
-"others": {},
-"prevDay": 559,
-"seen": "2026-11-30T04:07:48+00:00"
-},
-{
-"id": "mmc-60876615",
-"name": "PS5 Death Stranding 2: On the Beach",
-"cat": "Gaming",
-"store": "MediaMarkt Canarias",
-"price": 39.9,
-"was": 79.99,
-"min": false,
-"url": "https://canarias.mediamarkt.es/products/ps5-death-stranding-2-on-the-beach",
-"img": "https://cdn.shopify.com/s/files/1/0285/3702/8668/files/fee_786_587_png_5771e529-0b01-4f63-b03a-bdaad6ebdd0e.png",
-"others": {},
-"wasSrc": "precio anterior en MediaMarkt Canarias",
-"seen": "2026-11-30T20:08:38+00:00",
-"added": "2026-11-24"
 },
 {
 "id": "mmc-16120636",
@@ -836,7 +745,7 @@
 "others": {},
 "min": false,
 "prevDay": 44.5,
-"seen": "2026-12-01T09:51:28+00:00"
+"seen": "2026-12-02T08:46:39+00:00"
 },
 {
 "id": "mmc-36496199",
@@ -855,6 +764,22 @@
 "prevDay": 26.9
 },
 {
+"id": "mmc-04566588",
+"name": "Sony WH-1000XM5B",
+"cat": "TV y audio",
+"store": "MediaMarkt Canarias",
+"price": 229.0,
+"was": 449.0,
+"min": false,
+"url": "https://canarias.mediamarkt.es/products/auriculares-inalambricos-sony-wh-1000xm5b-noise-cancelling-30-h-alexa-y-google-assistant-micro-negro",
+"img": "https://cdn.shopify.com/s/files/1/0285/3702/8668/products/fee_786_587_png_a9aa93a6-e922-45ec-a23f-5b7f3f9e660a.png",
+"others": {},
+"wasSrc": "precio anterior en MediaMarkt Canarias",
+"seen": "2026-12-02T08:46:39+00:00",
+"added": "2026-11-20",
+"prevDay": 239.0
+},
+{
 "id": "mmc-22508615",
 "name": "Sony BRAVIA 2 II",
 "cat": "TV y audio",
@@ -869,6 +794,22 @@
 "seen": "2026-12-01T09:51:28+00:00",
 "added": "2026-11-30",
 "prevDay": 379.99
+},
+{
+"id": "mmc-67736647",
+"name": "Ufesa Nickel 3000",
+"cat": "Tecnología",
+"store": "MediaMarkt Canarias",
+"price": 22.99,
+"was": 44.99,
+"min": false,
+"url": "https://canarias.mediamarkt.es/products/plancha-de-vapor-ufesa-nickel-3000-golpe-de-vapor-200g-deposito-400-ml-3000w-suela-ceramica-azul",
+"img": "https://cdn.shopify.com/s/files/1/0285/3702/8668/files/fee_786_587_png_ddb90e81-2f4e-47af-a788-2e363f34f415.png",
+"others": {},
+"wasSrc": "precio anterior en MediaMarkt Canarias",
+"seen": "2026-12-02T08:46:39+00:00",
+"added": "2026-11-20",
+"prevDay": 22.0
 },
 {
 "id": "mmc-52224828",
@@ -945,7 +886,23 @@
 "sub": "Otros",
 "wasSrc": "precio anterior en Nikki",
 "prevDay": 39.95,
-"seen": "2026-12-01T09:51:28+00:00"
+"seen": "2026-12-02T08:46:39+00:00"
+},
+{
+"id": "mmc-86996551",
+"name": "Samsung TU75M73HAUXXC",
+"cat": "TV y audio",
+"store": "MediaMarkt Canarias",
+"price": 599.0,
+"was": 1149.0,
+"min": false,
+"url": "https://canarias.mediamarkt.es/products/tv-mini-led-75-samsung-tu75m73hauxxc-uhd-4k-mini-led-processor-4k-smart-tv-full-ai-negro",
+"img": "https://cdn.shopify.com/s/files/1/0285/3702/8668/files/fee_786_587_png_d3ceeed6-b93f-4c05-83f5-7ff57c3e8dd8.png",
+"others": {},
+"wasSrc": "precio anterior en MediaMarkt Canarias",
+"seen": "2026-12-02T08:46:39+00:00",
+"added": "2026-12-01",
+"prevDay": 649.0
 },
 {
 "id": "prm-dkny-be-delicious-latte",
@@ -959,7 +916,7 @@
 "img": "https://cdn2.primor.eu/media/catalog/product/cache/03a279960917fbea0ccab05a2f947fc9/d/p/dp1_6ca6.JPG",
 "others": {},
 "why": "Oferta flash de 24 h",
-"seen": "2026-12-01T09:51:28+00:00",
+"seen": "2026-12-02T08:46:39+00:00",
 "prevDay": 25.86
 },
 {
@@ -995,21 +952,6 @@
 "prevDay": 1429.0
 },
 {
-"id": "mmc-71685191",
-"name": "Belkin BPB011BTBL",
-"cat": "Tecnología",
-"store": "MediaMarkt Canarias",
-"price": 15.9,
-"was": 29.99,
-"min": false,
-"url": "https://canarias.mediamarkt.es/products/powerbank-belkin-bpb011btbl-10000-mah-dos-puertos-usb-a-de-12-w-un-puerto-usb-c-de-15-w-azul",
-"img": "https://cdn.shopify.com/s/files/1/0285/3702/8668/files/fee_786_587_png_a24548ac-070e-4616-bdd5-96b31506e305.png",
-"others": {},
-"wasSrc": "precio anterior en MediaMarkt Canarias",
-"seen": "2026-11-30T20:08:38+00:00",
-"added": "2026-11-21"
-},
-{
 "id": "mmc-80929351",
 "name": "Samsung Galaxy Buds3 FE",
 "cat": "TV y audio",
@@ -1039,54 +981,7 @@
 "others": {},
 "min": false,
 "prevDay": 24.95,
-"seen": "2026-11-30T20:08:38+00:00"
-},
-{
-"id": "mmc-36039751",
-"name": "LG RNC5",
-"cat": "Tecnología",
-"store": "MediaMarkt Canarias",
-"price": 159.0,
-"was": 299.0,
-"min": false,
-"url": "https://canarias.mediamarkt.es/products/altavoz-lg-rnc5-luces-multi-color-efectos-dj-funcion-karaoke-efectos-de-voz-negro",
-"img": "https://cdn.shopify.com/s/files/1/0285/3702/8668/products/fee_786_587_png_73881bc8-0bf3-4ed5-b19b-1aadb95f9d79.png",
-"others": {},
-"wasSrc": "precio anterior en MediaMarkt Canarias",
-"seen": "2026-11-30T20:08:38+00:00",
-"added": "2026-11-27"
-},
-{
-"id": "mmc-04566588",
-"name": "Sony WH-1000XM5B",
-"cat": "TV y audio",
-"store": "MediaMarkt Canarias",
-"price": 239.0,
-"was": 449.0,
-"min": false,
-"url": "https://canarias.mediamarkt.es/products/auriculares-inalambricos-sony-wh-1000xm5b-noise-cancelling-30-h-alexa-y-google-assistant-micro-negro",
-"img": "https://cdn.shopify.com/s/files/1/0285/3702/8668/products/fee_786_587_png_a9aa93a6-e922-45ec-a23f-5b7f3f9e660a.png",
-"others": {},
-"wasSrc": "precio anterior en MediaMarkt Canarias",
-"seen": "2026-11-30T20:08:38+00:00",
-"added": "2026-11-20",
-"prevDay": 219.0
-},
-{
-"id": "mmc-75134780",
-"name": "Sony WH-1000XM5S",
-"cat": "TV y audio",
-"store": "MediaMarkt Canarias",
-"price": 239.0,
-"was": 449.0,
-"min": false,
-"url": "https://canarias.mediamarkt.es/products/auriculares-inalambricos-sony-wh-1000xm5s-noise-cancelling-30-h-alexa-y-google-assistant-micro-plata",
-"img": "https://cdn.shopify.com/s/files/1/0285/3702/8668/products/fee_786_587_png_32538f10-004b-4c85-a5ab-c9293fc6728a.png",
-"others": {},
-"wasSrc": "precio anterior en MediaMarkt Canarias",
-"seen": "2026-11-29T23:03:52+00:00",
-"added": "2026-11-25",
-"prevDay": 219.0
+"seen": "2026-12-02T08:46:39+00:00"
 },
 {
 "id": "mmc-88402247",
@@ -1103,6 +998,22 @@
 "seen": "2026-11-29T23:03:52+00:00",
 "added": "2026-11-25",
 "prevDay": 219.0
+},
+{
+"id": "mmc-43731015",
+"name": "LG OLED55B6ELC",
+"cat": "TV y audio",
+"store": "MediaMarkt Canarias",
+"price": 799.0,
+"was": 1499.0,
+"min": false,
+"url": "https://canarias.mediamarkt.es/products/tv-oled-55-lg-oled55b6elc-oled-4k-procesador-inteligente-a8-ai-processor-4k-gen3-smart-tv-dvb-t2-h-265-negro",
+"img": "https://cdn.shopify.com/s/files/1/0285/3702/8668/files/fee_786_587_png_d4299ad6-9a59-4cf8-b8dc-9b0f1015becb.png",
+"others": {},
+"wasSrc": "precio anterior en MediaMarkt Canarias",
+"seen": "2026-12-02T08:46:39+00:00",
+"added": "2026-12-01",
+"prevDay": 879.0
 },
 {
 "id": "mmc-86963783",
@@ -1132,7 +1043,7 @@
 "img": "https://cdn.shopify.com/s/files/1/0285/3702/8668/files/fee_786_587_png_be801c37-9c22-4a2d-8d75-936f10c7abc3.png",
 "others": {},
 "wasSrc": "precio anterior en MediaMarkt Canarias",
-"seen": "2026-12-01T09:51:28+00:00",
+"seen": "2026-12-02T08:46:39+00:00",
 "added": "2026-11-20",
 "prevDay": 512.1
 },
@@ -1146,21 +1057,6 @@
 "min": false,
 "url": "https://canarias.mediamarkt.es/products/auriculares-gaming-logitech-g-pro-x-2-lightspeed-hs-stand-inalambrico-bluetooth-microfono-7-1-dts-pc-playstation-nintendo-negro",
 "img": "https://cdn.shopify.com/s/files/1/0285/3702/8668/files/fee_786_587_png_9f455250-7272-4688-9793-fdad87b14f4c.png",
-"others": {},
-"wasSrc": "precio anterior en MediaMarkt Canarias",
-"seen": "2026-11-30T20:08:38+00:00",
-"added": "2026-11-27"
-},
-{
-"id": "mmc-43131196",
-"name": "TP Link TAPO P100",
-"cat": "Tecnología",
-"store": "MediaMarkt Canarias",
-"price": 6.99,
-"was": 12.99,
-"min": false,
-"url": "https://canarias.mediamarkt.es/products/enchufe-wifi-tp-link-tapo-p100-google-home-alexa-blanco",
-"img": "https://cdn.shopify.com/s/files/1/0285/3702/8668/products/fee_786_587_png_21fd05c7-4da9-4158-b8b5-7ff235024f64.png",
 "others": {},
 "wasSrc": "precio anterior en MediaMarkt Canarias",
 "seen": "2026-11-30T20:08:38+00:00",
@@ -1182,19 +1078,20 @@
 "added": "2026-11-27"
 },
 {
-"id": "mmc-53175100",
-"name": "Moulinex AF 2200 Minifrito Potencia 1000W",
-"cat": "Cocina",
+"id": "mmc-74453319",
+"name": "G29 + Auriculares gaming ASTRO A10",
+"cat": "Gaming",
 "store": "MediaMarkt Canarias",
-"price": 37.9,
-"was": 69.99,
+"price": 189.0,
+"was": 349.99,
 "min": false,
-"url": "https://canarias.mediamarkt.es/products/freidora-moulinex-af-2200-minifrito-potencia-1000w-capacidad-1l-termostato-regulable-de",
-"img": "https://cdn.shopify.com/s/files/1/0285/3702/8668/products/fee_786_587_png_ed661280-062e-406d-9634-e3b00c21e1fb.png",
+"url": "https://canarias.mediamarkt.es/products/volante-g29-auriculares-gaming-astro-a10-playstation-5-y-4-pc-microfono-force-feedback-negro-y-blanco",
+"img": "https://cdn.shopify.com/s/files/1/0285/3702/8668/files/fee_786_587_png_05f526a0-6ebc-4c24-9c1a-9bcd29889385.png",
 "others": {},
 "wasSrc": "precio anterior en MediaMarkt Canarias",
-"seen": "2026-11-30T20:08:38+00:00",
-"added": "2026-11-27"
+"seen": "2026-12-02T08:46:39+00:00",
+"added": "2026-11-20",
+"prevDay": 149.0
 },
 {
 "id": "mmc-81103175",
@@ -1210,6 +1107,22 @@
 "wasSrc": "precio anterior en MediaMarkt Canarias",
 "seen": "2026-11-30T20:08:38+00:00",
 "added": "2026-11-27"
+},
+{
+"id": "mmc-xiaomi-75apro",
+"name": "TV QLED 75\" Xiaomi A Pro 4K Google TV",
+"cat": "TV y audio",
+"store": "MediaMarkt Canarias",
+"price": 569.0,
+"was": 1049.0,
+"wasSrc": "precio tachado",
+"min": false,
+"url": "https://canarias.mediamarkt.es/products/tv-qled-75-xiaomi-75-a-pro-qled-4k-quad-cortex-a55-smart-tv-google-tv-negro",
+"img": "https://canarias.mediamarkt.es/cdn/shop/files/fee_786_587_png_3e35dce6-3453-469f-837b-c8a8918fcc7f_grande.png?v=1751457536",
+"why": "75 pulgadas QLED por menos de 560 € con IGIC (-34%)",
+"others": {},
+"prevDay": 519.0,
+"seen": "2026-12-02T08:46:39+00:00"
 },
 {
 "id": "mmc-38773052",
@@ -1315,7 +1228,7 @@
 "img": "https://cdn.shopify.com/s/files/1/0285/3702/8668/files/fee_786_587_png_73ec416b-4dba-45b5-9127-1116e9a94b73.png",
 "others": {},
 "wasSrc": "precio anterior en MediaMarkt Canarias",
-"seen": "2026-12-01T09:51:28+00:00",
+"seen": "2026-12-02T08:46:39+00:00",
 "added": "2026-11-20",
 "prevDay": 166.99
 },
@@ -1439,7 +1352,7 @@
 "img": "https://cdn.shopify.com/s/files/1/0285/3702/8668/files/fee_786_587_png_681c34af-194d-469f-924a-a2f1bcd583bb.png",
 "others": {},
 "wasSrc": "precio anterior en MediaMarkt Canarias",
-"seen": "2026-12-01T09:51:28+00:00",
+"seen": "2026-12-02T08:46:39+00:00",
 "added": "2026-12-01"
 },
 {
@@ -1454,7 +1367,7 @@
 "img": "https://cdn.shopify.com/s/files/1/0285/3702/8668/files/fee_786_587_png_82fdef0f-628f-4f6d-8ea0-8d19f4584417.png",
 "others": {},
 "wasSrc": "precio anterior en MediaMarkt Canarias",
-"seen": "2026-12-01T09:51:28+00:00",
+"seen": "2026-12-02T08:46:39+00:00",
 "added": "2026-12-01"
 },
 {
@@ -1486,7 +1399,7 @@
 "others": {},
 "min": false,
 "prevDay": 48.29,
-"seen": "2026-11-30T20:08:38+00:00"
+"seen": "2026-12-02T08:46:39+00:00"
 },
 {
 "id": "mmc-41452092",
@@ -1515,7 +1428,7 @@
 "img": "https://cdn.shopify.com/s/files/1/0285/3702/8668/files/fee_786_587_png_89272ec8-3ea5-435d-bfbf-8ac56f40e857.png",
 "others": {},
 "wasSrc": "precio anterior en MediaMarkt Canarias",
-"seen": "2026-12-01T09:51:28+00:00",
+"seen": "2026-12-02T08:46:39+00:00",
 "added": "2026-11-20",
 "prevDay": 229.0
 },
@@ -1546,7 +1459,7 @@
 "img": "https://cdn.shopify.com/s/files/1/0285/3702/8668/files/fee_786_587_png_03c6e7f4-fdc5-4df8-bb98-1ac51916f9cd.png",
 "others": {},
 "wasSrc": "precio anterior en MediaMarkt Canarias",
-"seen": "2026-12-01T09:51:28+00:00",
+"seen": "2026-12-02T08:46:39+00:00",
 "added": "2026-11-20",
 "prevDay": 79.0
 },
@@ -1593,7 +1506,7 @@
 "img": "https://cdn.shopify.com/s/files/1/0285/3702/8668/files/fee_786_587_png_4b82081e-f876-4cb6-b7e8-2167705d87aa.png",
 "others": {},
 "wasSrc": "precio anterior en MediaMarkt Canarias",
-"seen": "2026-12-01T09:51:28+00:00",
+"seen": "2026-12-02T08:46:39+00:00",
 "added": "2026-12-01"
 },
 {
@@ -1638,7 +1551,7 @@
 "img": "https://cdn.shopify.com/s/files/1/0285/3702/8668/files/fee_786_587_png_027de021-375d-416a-a282-cfd72c760eeb.png",
 "others": {},
 "wasSrc": "precio anterior en MediaMarkt Canarias",
-"seen": "2026-12-01T09:51:28+00:00",
+"seen": "2026-12-02T08:46:39+00:00",
 "added": "2026-11-20",
 "prevDay": 119.99
 },
@@ -1688,21 +1601,6 @@
 "wasSrc": "precio anterior en MediaMarkt Canarias",
 "seen": "2026-11-30T20:08:38+00:00",
 "added": "2026-11-28"
-},
-{
-"id": "mmc-86996551",
-"name": "Samsung TU75M73HAUXXC",
-"cat": "TV y audio",
-"store": "MediaMarkt Canarias",
-"price": 649.0,
-"was": 1149.0,
-"min": false,
-"url": "https://canarias.mediamarkt.es/products/tv-mini-led-75-samsung-tu75m73hauxxc-uhd-4k-mini-led-processor-4k-smart-tv-full-ai-negro",
-"img": "https://cdn.shopify.com/s/files/1/0285/3702/8668/files/fee_786_587_png_d3ceeed6-b93f-4c05-83f5-7ff57c3e8dd8.png",
-"others": {},
-"wasSrc": "precio anterior en MediaMarkt Canarias",
-"seen": "2026-12-01T09:51:28+00:00",
-"added": "2026-12-01"
 },
 {
 "id": "mmc-81559623",
@@ -1764,19 +1662,18 @@
 "seen": "2026-11-29T16:10:15+00:00"
 },
 {
-"id": "mmc-16335175",
-"name": "Sony WFC510B",
-"cat": "TV y audio",
+"id": "mmc-cafetera-cecotec-cremmae",
+"name": "Cafetera Cecotec Cremmaet Cube superautomática",
+"cat": "Cocina",
 "store": "MediaMarkt Canarias",
-"price": 34.0,
-"was": 59.99,
+"price": 169.0,
+"was": 298.0,
 "min": false,
-"url": "https://canarias.mediamarkt.es/products/auriculares-true-wireless-sony-wfc510b-ligeros-bluetooth-conexion-multipunto-sonido-ambiente-spotify-tap-carga-rapida-22h-ipx4-negro",
-"img": "https://cdn.shopify.com/s/files/1/0285/3702/8668/files/fee_786_587_png_c835ceac-c13e-4654-bfec-d558ac5d5ab1.png",
+"url": "https://canarias.mediamarkt.es/products/cafetera-superautomatica-cecotec-cremmaet-cube-1350w-19-bares-molinillo-integrado-panel-tactil-thermoblock-sistema-pre-infusion-multicolor",
+"img": "https://canarias.mediamarkt.es/cdn/shop/files/fee_786_587_png_f2fcafca-62c2-4685-8036-7604c7cfd944_large.png?v=1765371688",
 "others": {},
-"wasSrc": "precio anterior en MediaMarkt Canarias",
-"seen": "2026-11-30T04:07:48+00:00",
-"added": "2026-11-29"
+"seen": "2026-12-02T08:46:39+00:00",
+"prevDay": 129.99
 },
 {
 "id": "mmc-21121607",
@@ -1790,8 +1687,24 @@
 "img": "https://cdn.shopify.com/s/files/1/0285/3702/8668/files/fee_786_587_png_d1ffa19a-34e5-4656-8ae7-343dd8ab69af.png",
 "others": {},
 "wasSrc": "precio anterior en MediaMarkt Canarias",
-"seen": "2026-12-01T09:51:28+00:00",
+"seen": "2026-12-02T08:46:39+00:00",
 "added": "2026-12-01"
+},
+{
+"id": "mmc-25654343",
+"name": "Sony BRAVIA 2 II",
+"cat": "TV y audio",
+"store": "MediaMarkt Canarias",
+"price": 739.0,
+"was": 1299.0,
+"min": false,
+"url": "https://canarias.mediamarkt.es/products/tv-led-65-sony-bravia-2-ii-direct-led-4k-hdr-processor-x1-smart-tv-google-tv-tdt-hd-dvb-t2-dolby-atmos-chromecast-eco-65s25m2",
+"img": "https://cdn.shopify.com/s/files/1/0285/3702/8668/files/fee_786_587_png_cc952b35-c4c7-4a50-aaa4-5a38b9c05a8e.png",
+"others": {},
+"wasSrc": "precio anterior en MediaMarkt Canarias",
+"seen": "2026-12-02T08:46:39+00:00",
+"added": "2026-12-01",
+"prevDay": 749.0
 },
 {
 "id": "mmc-s25-128",
@@ -1840,36 +1753,6 @@
 "prevDay": 39.99
 },
 {
-"id": "prm-estuche-gucci-guilty-pou",
-"name": "Estuche Gucci Guilty Pour Homme EDP",
-"cat": "Cuidado personal",
-"store": "Primor",
-"price": 69.9,
-"was": 163.9,
-"min": false,
-"url": "https://www.primor.eu/es_es/gucci-gucci-guilty-pour-homme-eau-de-parfum-set-de-regalo-para-hombre-112825.html",
-"img": "https://cdn2.primor.eu/media/catalog/product/cache/03a279960917fbea0ccab05a2f947fc9/3/6/3616307101493_5f9a.jpg",
-"others": {},
-"why": "Precio «desde» (según variante); Oferta flash de 24 h",
-"seen": "2026-11-30T20:08:38+00:00",
-"prevDay": 74.94
-},
-{
-"id": "mmc-25654343",
-"name": "Sony BRAVIA 2 II",
-"cat": "TV y audio",
-"store": "MediaMarkt Canarias",
-"price": 749.0,
-"was": 1299.0,
-"min": false,
-"url": "https://canarias.mediamarkt.es/products/tv-led-65-sony-bravia-2-ii-direct-led-4k-hdr-processor-x1-smart-tv-google-tv-tdt-hd-dvb-t2-dolby-atmos-chromecast-eco-65s25m2",
-"img": "https://cdn.shopify.com/s/files/1/0285/3702/8668/files/fee_786_587_png_cc952b35-c4c7-4a50-aaa4-5a38b9c05a8e.png",
-"others": {},
-"wasSrc": "precio anterior en MediaMarkt Canarias",
-"seen": "2026-12-01T09:51:28+00:00",
-"added": "2026-12-01"
-},
-{
 "id": "mmc-80948295",
 "name": "Philips MG9558/15",
 "cat": "Cuidado personal",
@@ -1916,7 +1799,7 @@
 "others": {},
 "why": "En oferta en Jugueterías Nikki (Canarias), IGIC incluido.",
 "prevDay": 59.95,
-"seen": "2026-11-30T20:08:38+00:00"
+"seen": "2026-12-02T08:46:39+00:00"
 },
 {
 "id": "mmc-72091975",
@@ -1962,7 +1845,7 @@
 "img": "https://cdn.shopify.com/s/files/1/0285/3702/8668/files/fee_786_587_png_54398c5a-c51f-4132-b34a-b7fcde7c3107.png",
 "others": {},
 "wasSrc": "precio anterior en MediaMarkt Canarias",
-"seen": "2026-12-01T09:51:28+00:00",
+"seen": "2026-12-02T08:46:39+00:00",
 "added": "2026-12-01"
 },
 {
@@ -1980,21 +1863,6 @@
 "seen": "2026-12-01T09:51:28+00:00",
 "added": "2026-11-30",
 "prevDay": 64.99
-},
-{
-"id": "mmc-43731015",
-"name": "LG OLED55B6ELC",
-"cat": "TV y audio",
-"store": "MediaMarkt Canarias",
-"price": 879.0,
-"was": 1499.0,
-"min": false,
-"url": "https://canarias.mediamarkt.es/products/tv-oled-55-lg-oled55b6elc-oled-4k-procesador-inteligente-a8-ai-processor-4k-gen3-smart-tv-dvb-t2-h-265-negro",
-"img": "https://cdn.shopify.com/s/files/1/0285/3702/8668/files/fee_786_587_png_d4299ad6-9a59-4cf8-b8dc-9b0f1015becb.png",
-"others": {},
-"wasSrc": "precio anterior en MediaMarkt Canarias",
-"seen": "2026-12-01T09:51:28+00:00",
-"added": "2026-12-01"
 },
 {
 "id": "mmc-54289212",
@@ -2024,7 +1892,7 @@
 "img": "https://cdn.shopify.com/s/files/1/0285/3702/8668/files/fee_786_587_png_d98785e8-920a-4412-86c5-2a349b67dc6e.png",
 "others": {},
 "wasSrc": "precio anterior en MediaMarkt Canarias",
-"seen": "2026-12-01T09:51:28+00:00",
+"seen": "2026-12-02T08:46:39+00:00",
 "added": "2026-12-01"
 },
 {
@@ -2039,8 +1907,24 @@
 "img": "https://cdn.shopify.com/s/files/1/0285/3702/8668/files/fee_786_587_png_218b97fd-43d8-46dc-865b-2cc0d38a31fb.png",
 "others": {},
 "wasSrc": "precio anterior en MediaMarkt Canarias",
-"seen": "2026-12-01T09:51:28+00:00",
+"seen": "2026-12-02T08:46:39+00:00",
 "added": "2026-12-01"
+},
+{
+"id": "mmc-92662599",
+"name": "JBL Live Pro 2",
+"cat": "TV y audio",
+"store": "MediaMarkt Canarias",
+"price": 89.0,
+"was": 149.0,
+"min": false,
+"url": "https://canarias.mediamarkt.es/products/auriculares-true-wireless-jbl-live-pro-2-de-boton-bt-5-2-hasta-40-horas-ipx5-negro-estuche-de-carga",
+"img": "https://cdn.shopify.com/s/files/1/0285/3702/8668/products/fee_786_587_png_c1e0579e-1eeb-4355-98f8-53e6e5daa388.png",
+"others": {},
+"wasSrc": "precio anterior en MediaMarkt Canarias",
+"seen": "2026-12-02T08:46:39+00:00",
+"added": "2026-11-20",
+"prevDay": 73.0
 },
 {
 "id": "mmc-msi-g255pf",
@@ -2083,7 +1967,7 @@
 "img": "https://cdn.shopify.com/s/files/1/0285/3702/8668/files/fee_786_587_png_4bc22a14-bf59-429c-83d9-b8df124ddcfe.png",
 "others": {},
 "wasSrc": "precio anterior en MediaMarkt Canarias",
-"seen": "2026-12-01T09:51:28+00:00",
+"seen": "2026-12-02T08:46:39+00:00",
 "added": "2026-12-01"
 },
 {
@@ -2098,7 +1982,7 @@
 "img": "https://cdn.shopify.com/s/files/1/0285/3702/8668/files/fee_786_587_png_43d959d3-a1db-4034-a358-562a6668a3ba.png",
 "others": {},
 "wasSrc": "precio anterior en MediaMarkt Canarias",
-"seen": "2026-12-01T09:51:28+00:00",
+"seen": "2026-12-02T08:46:39+00:00",
 "added": "2026-11-29",
 "prevDay": 269.0
 },
@@ -2114,7 +1998,7 @@
 "img": "https://cdn.shopify.com/s/files/1/0285/3702/8668/files/fee_786_587_png_915f0178-f151-44e0-beeb-bf62af3429fd.png",
 "others": {},
 "wasSrc": "precio anterior en MediaMarkt Canarias",
-"seen": "2026-12-01T09:51:28+00:00",
+"seen": "2026-12-02T08:46:39+00:00",
 "added": "2026-12-01"
 },
 {
@@ -2129,7 +2013,7 @@
 "img": "https://cdn.shopify.com/s/files/1/0285/3702/8668/files/fee_786_587_png_da21ccbe-fbac-4e4e-bfba-0d02e2164bb6.png",
 "others": {},
 "wasSrc": "precio anterior en MediaMarkt Canarias",
-"seen": "2026-12-01T09:51:28+00:00",
+"seen": "2026-12-02T08:46:39+00:00",
 "added": "2026-12-01"
 },
 {
@@ -2144,7 +2028,7 @@
 "img": "https://cdn.shopify.com/s/files/1/0285/3702/8668/files/fee_786_587_png_6b2b286c-677f-48bc-8a1c-dfd22ab1462a.png",
 "others": {},
 "wasSrc": "precio anterior en MediaMarkt Canarias",
-"seen": "2026-12-01T09:51:28+00:00",
+"seen": "2026-12-02T08:46:39+00:00",
 "added": "2026-11-22",
 "prevDay": 1129.0
 },
@@ -2194,7 +2078,7 @@
 "others": {},
 "min": false,
 "prevDay": 18.6,
-"seen": "2026-11-30T20:08:38+00:00"
+"seen": "2026-12-02T08:46:39+00:00"
 },
 {
 "id": "mmc-86188348",
@@ -2208,7 +2092,7 @@
 "img": "https://cdn.shopify.com/s/files/1/0285/3702/8668/products/fee_786_587_png_51652ede-515c-4e1f-a1ba-36f9f96f4813.png",
 "others": {},
 "wasSrc": "precio anterior en MediaMarkt Canarias",
-"seen": "2026-12-01T09:51:28+00:00",
+"seen": "2026-12-02T08:46:39+00:00",
 "added": "2026-12-01"
 },
 {
@@ -2223,7 +2107,7 @@
 "img": "https://cdn.shopify.com/s/files/1/0285/3702/8668/files/fee_786_587_png_f79eb776-6075-45af-b73c-bb610b05e2b5.png",
 "others": {},
 "wasSrc": "precio anterior en MediaMarkt Canarias",
-"seen": "2026-12-01T09:51:28+00:00",
+"seen": "2026-12-02T08:46:39+00:00",
 "added": "2026-12-01"
 },
 {
@@ -2254,7 +2138,7 @@
 "img": "https://cdn.shopify.com/s/files/1/0285/3702/8668/files/fee_786_587_png_f23c5929-69a2-4103-b9f0-47ad0a8fd812.png",
 "others": {},
 "wasSrc": "precio anterior en MediaMarkt Canarias",
-"seen": "2026-12-01T09:51:28+00:00",
+"seen": "2026-12-02T08:46:39+00:00",
 "added": "2026-12-01"
 },
 {
@@ -2269,7 +2153,7 @@
 "img": "https://cdn2.primor.eu/media/catalog/product/cache/03a279960917fbea0ccab05a2f947fc9/P/T/PT01_3616305947277_64b6.jpeg",
 "others": {},
 "why": "Precio «desde» (según variante); Oferta flash de 24 h",
-"seen": "2026-11-30T20:08:38+00:00",
+"seen": "2026-12-02T08:46:39+00:00",
 "prevDay": 45.4
 },
 {
@@ -2315,7 +2199,7 @@
 "img": "https://cdn.shopify.com/s/files/1/0285/3702/8668/files/fee_786_587_png_327b2f46-c9d4-460d-8a57-c22d34e31766.png",
 "others": {},
 "wasSrc": "precio anterior en MediaMarkt Canarias",
-"seen": "2026-12-01T09:51:28+00:00",
+"seen": "2026-12-02T08:46:39+00:00",
 "added": "2026-12-01"
 },
 {
@@ -2330,7 +2214,7 @@
 "img": "https://cdn.shopify.com/s/files/1/0285/3702/8668/files/fee_786_587_png_2c47ff48-b953-40b9-833c-bcaa305b0e4e.png",
 "others": {},
 "wasSrc": "precio anterior en MediaMarkt Canarias",
-"seen": "2026-12-01T09:51:28+00:00",
+"seen": "2026-12-02T08:46:39+00:00",
 "added": "2026-12-01"
 },
 {
@@ -2349,6 +2233,38 @@
 "added": "2026-12-01"
 },
 {
+"id": "mmc-43131196",
+"name": "TP Link TAPO P100",
+"cat": "Tecnología",
+"store": "MediaMarkt Canarias",
+"price": 7.99,
+"was": 12.99,
+"min": false,
+"url": "https://canarias.mediamarkt.es/products/enchufe-wifi-tp-link-tapo-p100-google-home-alexa-blanco",
+"img": "https://cdn.shopify.com/s/files/1/0285/3702/8668/products/fee_786_587_png_21fd05c7-4da9-4158-b8b5-7ff235024f64.png",
+"others": {},
+"wasSrc": "precio anterior en MediaMarkt Canarias",
+"seen": "2026-12-02T08:46:39+00:00",
+"added": "2026-11-27",
+"prevDay": 6.99
+},
+{
+"id": "mmc-16335175",
+"name": "Sony WFC510B",
+"cat": "TV y audio",
+"store": "MediaMarkt Canarias",
+"price": 36.9,
+"was": 59.99,
+"min": false,
+"url": "https://canarias.mediamarkt.es/products/auriculares-true-wireless-sony-wfc510b-ligeros-bluetooth-conexion-multipunto-sonido-ambiente-spotify-tap-carga-rapida-22h-ipx4-negro",
+"img": "https://cdn.shopify.com/s/files/1/0285/3702/8668/files/fee_786_587_png_c835ceac-c13e-4654-bfec-d558ac5d5ab1.png",
+"others": {},
+"wasSrc": "precio anterior en MediaMarkt Canarias",
+"seen": "2026-12-02T08:46:39+00:00",
+"added": "2026-11-29",
+"prevDay": 34.0
+},
+{
 "id": "mmc-85096007",
 "name": "Samsung TU65U8075HUXXC",
 "cat": "TV y audio",
@@ -2360,7 +2276,7 @@
 "img": "https://cdn.shopify.com/s/files/1/0285/3702/8668/files/fee_786_587_png_f2fc909d-d2ff-48e0-ae37-9953e5efae6e.png",
 "others": {},
 "wasSrc": "precio anterior en MediaMarkt Canarias",
-"seen": "2026-12-01T09:51:28+00:00",
+"seen": "2026-12-02T08:46:39+00:00",
 "added": "2026-12-01"
 },
 {
@@ -2391,8 +2307,24 @@
 "img": "https://cdn.shopify.com/s/files/1/0285/3702/8668/files/fee_786_587_png_70cff367-9486-44cb-a689-83232405d0d5.png",
 "others": {},
 "wasSrc": "precio anterior en MediaMarkt Canarias",
-"seen": "2026-12-01T09:51:28+00:00",
+"seen": "2026-12-02T08:46:39+00:00",
 "added": "2026-12-01"
+},
+{
+"id": "mmc-36039751",
+"name": "LG RNC5",
+"cat": "Tecnología",
+"store": "MediaMarkt Canarias",
+"price": 184.99,
+"was": 299.0,
+"min": false,
+"url": "https://canarias.mediamarkt.es/products/altavoz-lg-rnc5-luces-multi-color-efectos-dj-funcion-karaoke-efectos-de-voz-negro",
+"img": "https://cdn.shopify.com/s/files/1/0285/3702/8668/products/fee_786_587_png_73881bc8-0bf3-4ed5-b19b-1aadb95f9d79.png",
+"others": {},
+"wasSrc": "precio anterior en MediaMarkt Canarias",
+"seen": "2026-12-02T08:46:39+00:00",
+"added": "2026-11-27",
+"prevDay": 159.0
 },
 {
 "id": "mmc-07878727",
@@ -2406,7 +2338,7 @@
 "img": "https://cdn.shopify.com/s/files/1/0285/3702/8668/files/fee_786_587_png_0a9cc714-343c-4899-bc52-886465fef566.png",
 "others": {},
 "wasSrc": "precio anterior en MediaMarkt Canarias",
-"seen": "2026-12-01T09:51:28+00:00",
+"seen": "2026-12-02T08:46:39+00:00",
 "added": "2026-11-20",
 "prevDay": 109.0
 },
@@ -2422,7 +2354,7 @@
 "img": "https://cdn.shopify.com/s/files/1/0285/3702/8668/files/fee_786_587_png_759bc60d-7052-427c-95c9-7031c2eefe06.png",
 "others": {},
 "wasSrc": "precio anterior en MediaMarkt Canarias",
-"seen": "2026-12-01T09:51:28+00:00",
+"seen": "2026-12-02T08:46:39+00:00",
 "added": "2026-12-01"
 },
 {
@@ -2472,7 +2404,7 @@
 "img": "https://cdn.shopify.com/s/files/1/0285/3702/8668/files/fee_786_587_png_ee3112fa-9944-46b8-9a4e-a505e88a1c8f.png",
 "others": {},
 "wasSrc": "precio anterior en MediaMarkt Canarias",
-"seen": "2026-12-01T09:51:28+00:00",
+"seen": "2026-12-02T08:46:39+00:00",
 "added": "2026-12-01"
 },
 {
@@ -2532,7 +2464,7 @@
 "img": "https://cdn.shopify.com/s/files/1/0285/3702/8668/files/fee_786_587_png_5388909a-e472-4115-8fb1-9ab15cf90c4e.png",
 "others": {},
 "wasSrc": "precio anterior en MediaMarkt Canarias",
-"seen": "2026-12-01T09:51:28+00:00",
+"seen": "2026-12-02T08:46:39+00:00",
 "added": "2026-12-01"
 },
 {
@@ -2547,7 +2479,7 @@
 "img": "https://cdn.shopify.com/s/files/1/0285/3702/8668/files/fee_786_587_png_5cc88c1a-247f-4d24-b317-fdea9060c428.png",
 "others": {},
 "wasSrc": "precio anterior en MediaMarkt Canarias",
-"seen": "2026-12-01T09:51:28+00:00",
+"seen": "2026-12-02T08:46:39+00:00",
 "added": "2026-12-01"
 },
 {
@@ -2562,7 +2494,7 @@
 "img": "https://cdn.shopify.com/s/files/1/0285/3702/8668/files/fee_786_587_png_3146e573-e87b-46b6-80d0-9bfec3aae840.png",
 "others": {},
 "wasSrc": "precio anterior en MediaMarkt Canarias",
-"seen": "2026-12-01T09:51:28+00:00",
+"seen": "2026-12-02T08:46:39+00:00",
 "added": "2026-12-01"
 },
 {
@@ -2607,7 +2539,7 @@
 "img": "https://cdn.shopify.com/s/files/1/0285/3702/8668/files/fee_786_587_png_1dcd6e94-7630-4e4f-812f-afc16c36d678.png",
 "others": {},
 "wasSrc": "precio anterior en MediaMarkt Canarias",
-"seen": "2026-12-01T09:51:28+00:00",
+"seen": "2026-12-02T08:46:39+00:00",
 "added": "2026-11-27",
 "prevDay": 35.0
 },
@@ -2623,7 +2555,7 @@
 "img": "https://cdn.shopify.com/s/files/1/0285/3702/8668/files/fee_786_587_png_e427e3d6-92d1-406a-a398-335b1c9c9d2d.png",
 "others": {},
 "wasSrc": "precio anterior en MediaMarkt Canarias",
-"seen": "2026-12-01T09:51:28+00:00",
+"seen": "2026-12-02T08:46:39+00:00",
 "added": "2026-12-01"
 },
 {
@@ -2638,7 +2570,7 @@
 "img": "https://cdn.shopify.com/s/files/1/0285/3702/8668/files/fee_786_587_png_8b793f3b-b88f-4433-9a9c-e95197f64dde.png",
 "others": {},
 "wasSrc": "precio anterior en MediaMarkt Canarias",
-"seen": "2026-12-01T09:51:28+00:00",
+"seen": "2026-12-02T08:46:39+00:00",
 "added": "2026-12-01"
 },
 {
@@ -2669,23 +2601,8 @@
 "img": "https://cdn.shopify.com/s/files/1/0285/3702/8668/files/fee_786_587_png_642fe1fa-960e-4e3c-a2e0-d3003f35c4f5.png",
 "others": {},
 "wasSrc": "precio anterior en MediaMarkt Canarias",
-"seen": "2026-12-01T09:51:28+00:00",
+"seen": "2026-12-02T08:46:39+00:00",
 "added": "2026-12-01"
-},
-{
-"id": "prm-lanc-me-la-vie-est-belle",
-"name": "Lancôme La Vie Est Belle EDP",
-"cat": "Cuidado personal",
-"store": "Primor",
-"price": 43.62,
-"was": 90,
-"min": false,
-"url": "https://www.primor.eu/es_es/lancome-la-vie-est-belle-eau-de-parfum-111666.html",
-"img": "https://cdn2.primor.eu/media/catalog/product/cache/03a279960917fbea0ccab05a2f947fc9/4/A/4AF03400_1_71e9.jpg",
-"others": {},
-"why": "Precio «desde» (según tamaño)",
-"seen": "2026-11-30T20:08:38+00:00",
-"prevDay": 45.92
 },
 {
 "id": "mmc-84997703",
@@ -2699,7 +2616,7 @@
 "img": "https://cdn.shopify.com/s/files/1/0285/3702/8668/files/fee_786_587_png_c3a2c0fd-d8cb-4c84-ba09-571f9a287e8f.png",
 "others": {},
 "wasSrc": "precio anterior en MediaMarkt Canarias",
-"seen": "2026-12-01T09:51:28+00:00",
+"seen": "2026-12-02T08:46:39+00:00",
 "added": "2026-12-01"
 },
 {
@@ -2714,15 +2631,45 @@
 "img": "https://cdn.shopify.com/s/files/1/0285/3702/8668/files/fee_786_587_png_ad9db978-26f1-4618-83ed-0f6812282fa4.png",
 "others": {},
 "wasSrc": "precio anterior en MediaMarkt Canarias",
-"seen": "2026-12-01T09:51:28+00:00",
+"seen": "2026-12-02T08:46:39+00:00",
 "added": "2026-12-01"
+},
+{
+"id": "prm-estuche-gucci-guilty-pou",
+"name": "Estuche Gucci Guilty Pour Homme EDP",
+"cat": "Cuidado personal",
+"store": "Primor",
+"price": 79.95,
+"was": 163.9,
+"min": false,
+"url": "https://www.primor.eu/es_es/gucci-gucci-guilty-pour-homme-eau-de-parfum-set-de-regalo-para-hombre-112825.html",
+"img": "https://cdn2.primor.eu/media/catalog/product/cache/03a279960917fbea0ccab05a2f947fc9/3/6/3616307101493_5f9a.jpg",
+"others": {},
+"why": "Precio «desde» (según variante); Oferta flash de 24 h",
+"seen": "2026-12-02T08:46:39+00:00",
+"prevDay": 69.9
+},
+{
+"id": "prm-lanc-me-la-vie-est-belle",
+"name": "Lancôme La Vie Est Belle EDP",
+"cat": "Cuidado personal",
+"store": "Primor",
+"price": 44.55,
+"was": 90,
+"min": false,
+"url": "https://www.primor.eu/es_es/lancome-la-vie-est-belle-eau-de-parfum-111666.html",
+"img": "https://cdn2.primor.eu/media/catalog/product/cache/03a279960917fbea0ccab05a2f947fc9/4/A/4AF03400_1_71e9.jpg",
+"others": {},
+"why": "Precio «desde» (según tamaño)",
+"seen": "2026-12-02T08:46:39+00:00",
+"prevDay": 43.62
 },
 {
 "id": "prm-104283",
 "name": "Clarins Double Serum",
 "cat": "Cuidado personal",
 "store": "Primor",
-"price": 52.94,
+"price": 52.9,
 "was": 106.0,
 "wasSrc": "precio habitual Primor",
 "url": "https://www.primor.eu/es_es/clarins-double-serum-104283.html",
@@ -2730,15 +2677,15 @@
 "why": "-50 % en el sérum estrella de Clarins.",
 "others": {},
 "min": false,
-"prevDay": 47.52,
-"seen": "2026-11-30T20:08:38+00:00"
+"prevDay": 52.94,
+"seen": "2026-12-02T08:46:39+00:00"
 },
 {
 "id": "prm-138664",
 "name": "Estée Lauder Double Wear base maquillaje",
 "cat": "Cuidado personal",
 "store": "Primor",
-"price": 27.98,
+"price": 28.0,
 "was": 56.0,
 "wasSrc": "precio habitual Primor",
 "url": "https://www.primor.eu/es_es/estee-lauder-double-wear-stay-in-place-base-de-maquillaje-mate-larga-duracion-spf10-138664.html",
@@ -2746,8 +2693,24 @@
 "why": "La base Double Wear a mitad de precio.",
 "others": {},
 "min": false,
-"prevDay": 27.87,
-"seen": "2026-11-30T20:08:38+00:00"
+"prevDay": 27.98,
+"seen": "2026-12-02T08:46:39+00:00"
+},
+{
+"id": "mmc-53175100",
+"name": "Moulinex AF 2200 Minifrito Potencia 1000W",
+"cat": "Cocina",
+"store": "MediaMarkt Canarias",
+"price": 45.99,
+"was": 69.99,
+"min": false,
+"url": "https://canarias.mediamarkt.es/products/freidora-moulinex-af-2200-minifrito-potencia-1000w-capacidad-1l-termostato-regulable-de",
+"img": "https://cdn.shopify.com/s/files/1/0285/3702/8668/products/fee_786_587_png_ed661280-062e-406d-9634-e3b00c21e1fb.png",
+"others": {},
+"wasSrc": "precio anterior en MediaMarkt Canarias",
+"seen": "2026-12-02T08:46:39+00:00",
+"added": "2026-11-27",
+"prevDay": 37.9
 },
 {
 "id": "mmc-27e1n1100a-00",
@@ -2773,7 +2736,7 @@
 "url": "https://www.primor.eu/es_es/hugo-boss-boss-bottled-beyond-him-eau-de-toilette-intense-151310.html",
 "img": "https://cdn2.primor.eu/media/catalog/product/cache/03a279960917fbea0ccab05a2f947fc9/3/6/3616307656696_09a1.jpg",
 "others": {},
-"seen": "2026-11-30T20:08:38+00:00"
+"seen": "2026-12-02T08:46:39+00:00"
 },
 {
 "id": "mmc-delonghi-evonext",
@@ -2838,33 +2801,19 @@
 "seen": "2026-11-30T20:08:38+00:00"
 },
 {
-"id": "prm-prada-paradigme-le-parfu",
-"name": "Prada Paradigme Le Parfum",
-"cat": "Cuidado personal",
-"store": "Primor",
-"price": 64.16,
-"was": 120,
-"min": false,
-"url": "https://www.primor.eu/es_es/prada-paradigme-le-parfum-149728.html",
-"img": "https://cdn2.primor.eu/media/catalog/product/cache/03a279960917fbea0ccab05a2f947fc9/3/6/3614274485028_1_dc54.jpg",
-"others": {},
-"seen": "2026-11-30T20:08:38+00:00",
-"prevDay": 67.49
-},
-{
 "id": "prm-olaplex-n-5-acondicionad",
 "name": "Olaplex N.º 5 acondicionador Bond Maintenance",
 "cat": "Cuidado personal",
 "store": "Primor",
-"price": 17.12,
+"price": 17.11,
 "was": 32,
 "min": false,
 "url": "https://www.primor.eu/es_es/olaplex-acondicionador-n5-bond-maintenance-conditioner-105404.html",
 "img": "https://cdn2.primor.eu/media/catalog/product/cache/03a279960917fbea0ccab05a2f947fc9/2/C/2CA03794_1_ceef.jpg",
 "others": {},
 "why": "Precio «desde» (según variante); Oferta flash de 24 h",
-"seen": "2026-11-30T20:08:38+00:00",
-"prevDay": 18.61
+"seen": "2026-12-02T08:46:39+00:00",
+"prevDay": 17.12
 },
 {
 "id": "mmc-ea912b",
@@ -2907,8 +2856,38 @@
 "img": "https://cdn2.primor.eu/media/catalog/product/cache/03a279960917fbea0ccab05a2f947fc9/8/8/887167855120_1_cb2d.jpg",
 "others": {},
 "why": "Oferta flash de 24 h",
-"seen": "2026-11-30T20:08:38+00:00",
+"seen": "2026-12-02T08:46:39+00:00",
 "prevDay": 76.4
+},
+{
+"id": "prm-prada-paradigme-le-parfu",
+"name": "Prada Paradigme Le Parfum",
+"cat": "Cuidado personal",
+"store": "Primor",
+"price": 67.49,
+"was": 120,
+"min": false,
+"url": "https://www.primor.eu/es_es/prada-paradigme-le-parfum-149728.html",
+"img": "https://cdn2.primor.eu/media/catalog/product/cache/03a279960917fbea0ccab05a2f947fc9/3/6/3614274485028_1_dc54.jpg",
+"others": {},
+"seen": "2026-12-02T08:46:39+00:00",
+"prevDay": 64.16
+},
+{
+"id": "mmc-13253948",
+"name": "Philips BHS530/00",
+"cat": "Tecnología",
+"store": "MediaMarkt Canarias",
+"price": 49.99,
+"was": 69.99,
+"min": false,
+"url": "https://canarias.mediamarkt.es/products/plancha-de-pelo-philips-bhs530-00-12-ajustes-de-calor-120degc-230degc-tecnologia-thermoshield",
+"img": "https://cdn.shopify.com/s/files/1/0285/3702/8668/products/fee_786_587_png_e4f02527-826a-42a5-a965-e446a0197b7c.png",
+"others": {},
+"wasSrc": "precio anterior en MediaMarkt Canarias",
+"seen": "2026-12-02T08:46:39+00:00",
+"added": "2026-11-24",
+"prevDay": 32.9
 },
 {
 "id": "prm-mugler-alien-extraintens",
@@ -2922,7 +2901,7 @@
 "img": "https://cdn2.primor.eu/media/catalog/product/cache/03a279960917fbea0ccab05a2f947fc9/C/a/Captura_alien__a192.PNG",
 "others": {},
 "why": "Precio «desde» (según variante); Oferta flash de 24 h",
-"seen": "2026-11-30T20:08:38+00:00",
+"seen": "2026-12-02T08:46:39+00:00",
 "prevDay": 50.3
 },
 {
@@ -2955,22 +2934,6 @@
 "seen": "2026-12-01T09:51:28+00:00"
 },
 {
-"id": "mmc-msi-274qp-oled",
-"name": "Monitor MSI MAG 274QP QD-OLED 27\" WQHD 240Hz",
-"cat": "Tecnología",
-"store": "MediaMarkt Canarias",
-"price": 329,
-"was": 449.0,
-"wasSrc": "precio tachado",
-"min": false,
-"url": "https://canarias.mediamarkt.es/products/monitor-gaming-msi-mag-274qp-qd-oled-x24-26-5-wqhd-240-hz-0-03-ms-qd-oled-altura-ajustable-adaptive-sync-negro",
-"img": "https://canarias.mediamarkt.es/cdn/shop/files/fee_786_587_png_57c1e342-f3cf-4c30-9742-7a0df837607e_grande.png?v=1785247858",
-"why": "QD-OLED 240 Hz por 329 €: precio muy bajo para OLED",
-"others": {},
-"prevDay": 329,
-"seen": "2026-11-30T04:07:48+00:00"
-},
-{
 "id": "prm-carolina-herrera-bad-boy",
 "name": "Carolina Herrera Bad Boy EDT",
 "cat": "Cuidado personal",
@@ -2982,7 +2945,7 @@
 "img": "https://cdn2.primor.eu/media/catalog/product/cache/03a279960917fbea0ccab05a2f947fc9/4/A/4AM02518_1_73db.jpg",
 "others": {},
 "why": "Precio «desde» (según tamaño)",
-"seen": "2026-11-30T20:08:38+00:00"
+"seen": "2026-12-02T08:46:39+00:00"
 },
 {
 "id": "prm-149915",
@@ -2997,7 +2960,7 @@
 "others": {},
 "min": false,
 "prevDay": 45.95,
-"seen": "2026-11-30T20:08:38+00:00"
+"seen": "2026-12-02T08:46:39+00:00"
 },
 {
 "id": "nk-44629",
@@ -3014,7 +2977,7 @@
 "others": {},
 "why": "En oferta en Jugueterías Nikki (Canarias), IGIC incluido.",
 "prevDay": 94.95,
-"seen": "2026-11-30T20:08:38+00:00"
+"seen": "2026-12-02T08:46:39+00:00"
 },
 {
 "id": "prm-shiseido-vital-perfectio",
@@ -3027,23 +2990,8 @@
 "url": "https://www.primor.eu/es_es/shiseido-vital-perfection-uplifting-and-firming-advanced-eye-cream-131316.html",
 "img": "https://cdn2.primor.eu/media/catalog/product/cache/03a279960917fbea0ccab05a2f947fc9/7/6/768614222828_1_7d50.jpg",
 "others": {},
-"seen": "2026-11-30T20:08:38+00:00",
+"seen": "2026-12-02T08:46:39+00:00",
 "prevDay": 59.49
-},
-{
-"id": "prm-urban-decay-set-duo-mini",
-"name": "Urban Decay set duo mini All Nighter",
-"cat": "Cuidado personal",
-"store": "Primor",
-"price": 19.75,
-"was": 33,
-"min": false,
-"url": "https://www.primor.eu/es_es/urban-decay-set-duo-mini-all-nighter-setting-spray-152042.html",
-"img": "https://cdn2.primor.eu/media/catalog/product/cache/03a279960917fbea0ccab05a2f947fc9/3/6/3605973114982_1_b13f.jpg",
-"others": {},
-"why": "Oferta flash de 24 h",
-"seen": "2026-11-29T23:03:52+00:00",
-"prevDay": 17.77
 },
 {
 "id": "prm-urban-decay-primer-potio",
@@ -3056,7 +3004,7 @@
 "url": "https://www.primor.eu/es_es/urban-decay-eyeshadow-primer-potion-prebase-de-sombras-41817.html",
 "img": "https://cdn2.primor.eu/media/catalog/product/cache/03a279960917fbea0ccab05a2f947fc9/3/6/3605970936099_1_3ed2.jpg",
 "others": {},
-"seen": "2026-11-30T20:08:38+00:00"
+"seen": "2026-12-02T08:46:39+00:00"
 },
 {
 "id": "mmc-redmipad2",
@@ -3084,7 +3032,7 @@
 "store": "Decathlon",
 "url": "https://afiliacion.decathlon.es/tracking/clk/IEixmuy",
 "was": 199.99,
-"seen": "2026-11-30T20:08:38+00:00"
+"seen": "2026-12-02T08:46:39+00:00"
 },
 {
 "id": "cm-2096708",
@@ -3158,7 +3106,7 @@
 "store": "Decathlon",
 "url": "https://afiliacion.decathlon.es/tracking/clk/gXMwJ2g",
 "was": 280.99,
-"seen": "2026-11-30T20:08:38+00:00"
+"seen": "2026-12-02T08:46:39+00:00"
 },
 {
 "id": "prm-106309",
@@ -3173,21 +3121,7 @@
 "others": {},
 "min": false,
 "prevDay": 23.4,
-"seen": "2026-11-30T20:08:38+00:00"
-},
-{
-"id": "mmc-tapotc72",
-"name": "Cámara TP-Link Tapo TC72 2K",
-"cat": "Tecnología",
-"store": "MediaMarkt Canarias",
-"price": 27,
-"was": 34.99,
-"min": false,
-"url": "https://canarias.mediamarkt.es/products/camara-vigilancia-ip-tp-link-tapo-tc72-2k-qhd-vision-nocturna-deteccion-inteligente-ia-360o",
-"img": "https://canarias.mediamarkt.es/cdn/shop/files/fee_786_587_png_67b6f7f9-8af3-45a9-8c63-6e42198252cc_large.png?v=1718382971",
-"others": {},
-"prevDay": 27,
-"seen": "2026-11-30T04:07:48+00:00"
+"seen": "2026-12-02T08:46:39+00:00"
 },
 {
 "cat": "Deporte",
@@ -3201,7 +3135,7 @@
 "store": "Decathlon",
 "url": "https://afiliacion.decathlon.es/tracking/clk/nd8Cbw1",
 "was": 39.99,
-"seen": "2026-11-30T20:08:38+00:00"
+"seen": "2026-12-02T08:46:39+00:00"
 },
 {
 "id": "mmc-pencilusbc",
@@ -3244,7 +3178,7 @@
 "url": "https://www.primor.eu/es_es/la-roche-posay-mela-b3-corrector-de-ojeras-intensivo-153884.html",
 "img": "https://cdn2.primor.eu/media/catalog/product/cache/03a279960917fbea0ccab05a2f947fc9/C/a/Captura_la_roche_posay_b3_00c2.PNG",
 "others": {},
-"seen": "2026-11-30T20:08:38+00:00"
+"seen": "2026-12-02T08:46:39+00:00"
 },
 {
 "id": "mmc-lenovo-l27h",
@@ -3260,7 +3194,7 @@
 "why": "QHD con USB-C para teletrabajo, -15% (+Renove -30 €)",
 "others": {},
 "prevDay": 159,
-"seen": "2026-11-30T04:07:48+00:00"
+"seen": "2026-12-02T08:46:39+00:00"
 },
 {
 "id": "nk-30619",
@@ -3276,7 +3210,7 @@
 "img": "https://www.jugueteriasnikki.es/6481-home_default/crazy-chic-maquina-de-strass.jpg",
 "others": {},
 "prevDay": 10.95,
-"seen": "2026-11-30T20:08:38+00:00"
+"seen": "2026-12-02T08:46:39+00:00"
 },
 {
 "id": "mmc-lg-27g411a",
@@ -3307,6 +3241,22 @@
 "others": {},
 "prevDay": 209.0,
 "seen": "2026-11-29T23:03:52+00:00"
+},
+{
+"id": "mmc-msi-274qp-oled",
+"name": "Monitor MSI MAG 274QP QD-OLED 27\" WQHD 240Hz",
+"cat": "Tecnología",
+"store": "MediaMarkt Canarias",
+"price": 359.0,
+"was": 449.0,
+"wasSrc": "precio tachado",
+"min": false,
+"url": "https://canarias.mediamarkt.es/products/monitor-gaming-msi-mag-274qp-qd-oled-x24-26-5-wqhd-240-hz-0-03-ms-qd-oled-altura-ajustable-adaptive-sync-negro",
+"img": "https://canarias.mediamarkt.es/cdn/shop/files/fee_786_587_png_57c1e342-f3cf-4c30-9742-7a0df837607e_grande.png?v=1785247858",
+"why": "QD-OLED 240 Hz por 329 €: precio muy bajo para OLED",
+"others": {},
+"prevDay": 329,
+"seen": "2026-12-02T08:46:39+00:00"
 },
 {
 "id": "cm-2096246",
@@ -3534,6 +3484,20 @@
 "seen": "2026-12-01T09:51:28+00:00"
 },
 {
+"id": "mmc-tapotc72",
+"name": "Cámara TP-Link Tapo TC72 2K",
+"cat": "Tecnología",
+"store": "MediaMarkt Canarias",
+"price": 28.9,
+"was": 34.99,
+"min": false,
+"url": "https://canarias.mediamarkt.es/products/camara-vigilancia-ip-tp-link-tapo-tc72-2k-qhd-vision-nocturna-deteccion-inteligente-ia-360o",
+"img": "https://canarias.mediamarkt.es/cdn/shop/files/fee_786_587_png_67b6f7f9-8af3-45a9-8c63-6e42198252cc_large.png?v=1718382971",
+"others": {},
+"prevDay": 27,
+"seen": "2026-12-02T08:46:39+00:00"
+},
+{
 "id": "mmc-cafetera-krups-coffee-cr",
 "name": "Cafetera Krups Coffee Crush 4 recetas inox",
 "cat": "Cocina",
@@ -3741,7 +3705,7 @@
 "others": {},
 "min": false,
 "prevDay": 7.94,
-"seen": "2026-11-30T20:08:38+00:00"
+"seen": "2026-12-02T08:46:39+00:00"
 },
 {
 "id": "nk-35097",
@@ -3817,7 +3781,7 @@
 "url": "https://www.primor.eu/es_es/maybelline-new-york-corrector-el-borrador-109470.html",
 "img": "https://cdn2.primor.eu/media/catalog/product/cache/03a279960917fbea0ccab05a2f947fc9/m/n/mny_make_borrador_closed_packshot_pink_2025_3600531698546_banner_2400x2400__1__5bc7.png",
 "others": {},
-"seen": "2026-11-30T20:08:38+00:00"
+"seen": "2026-12-02T08:46:39+00:00"
 },
 {
 "id": "nk-42151",
@@ -3932,7 +3896,7 @@
 "why": "Regalo para niños: walkies con cámara, -25%",
 "others": {},
 "prevDay": 18.75,
-"seen": "2026-11-30T20:08:38+00:00"
+"seen": "2026-12-02T08:46:39+00:00"
 },
 {
 "id": "prm-cerave-skin-renewing-cre",
@@ -4990,7 +4954,7 @@
 "why": "Humidificador y lámpara por menos de 10 €",
 "others": {},
 "prevDay": 9.45,
-"seen": "2026-11-30T20:08:38+00:00"
+"seen": "2026-12-02T08:46:39+00:00"
 },
 {
 "id": "mdt-18827",
@@ -5006,7 +4970,7 @@
 "why": "Freidora de aceite grande, -30%",
 "others": {},
 "prevDay": 31.43,
-"seen": "2026-11-30T20:08:38+00:00"
+"seen": "2026-12-02T08:46:39+00:00"
 },
 {
 "id": "mdt-18917",
@@ -5022,7 +4986,7 @@
 "why": "Hervidor básico de acero, -30%",
 "others": {},
 "prevDay": 15.33,
-"seen": "2026-11-30T20:08:38+00:00"
+"seen": "2026-12-02T08:46:39+00:00"
 },
 {
 "id": "mdt-19485",
@@ -5038,7 +5002,7 @@
 "why": "Humidificador con altavoz, detalle barato, -30%",
 "others": {},
 "prevDay": 11.55,
-"seen": "2026-11-30T20:08:38+00:00"
+"seen": "2026-12-02T08:46:39+00:00"
 },
 {
 "id": "mdt-18058",
@@ -5054,7 +5018,7 @@
 "why": "Pistola de masaje por 13,30 €, -30%",
 "others": {},
 "prevDay": 13.3,
-"seen": "2026-11-30T20:08:38+00:00"
+"seen": "2026-12-02T08:46:39+00:00"
 },
 {
 "id": "mdt-12149",
@@ -5070,7 +5034,7 @@
 "why": "Doble cesta de 9 L para cocinar dos cosas a la vez, -25%",
 "others": {},
 "prevDay": 74.25,
-"seen": "2026-11-30T20:08:38+00:00"
+"seen": "2026-12-02T08:46:39+00:00"
 },
 {
 "id": "mdt-11465",
@@ -5086,7 +5050,7 @@
 "why": "Airfryer de 4,5 L por 41 € con IGIC",
 "others": {},
 "prevDay": 41.25,
-"seen": "2026-11-30T20:08:38+00:00"
+"seen": "2026-12-02T08:46:39+00:00"
 },
 {
 "id": "mdt-18777",
@@ -5102,7 +5066,7 @@
 "why": "Arranca el coche e infla ruedas, -25%",
 "others": {},
 "prevDay": 71.25,
-"seen": "2026-11-30T20:08:38+00:00"
+"seen": "2026-12-02T08:46:39+00:00"
 },
 {
 "id": "mdt-8429",
@@ -5118,7 +5082,7 @@
 "why": "Plancha grande para comidas familiares, -25%",
 "others": {},
 "prevDay": 29.93,
-"seen": "2026-11-30T20:08:38+00:00"
+"seen": "2026-12-02T08:46:39+00:00"
 },
 {
 "id": "mdt-3198",
@@ -5134,7 +5098,7 @@
 "why": "Plancha mediana por menos de 25 €",
 "others": {},
 "prevDay": 24.68,
-"seen": "2026-11-30T20:08:38+00:00"
+"seen": "2026-12-02T08:46:39+00:00"
 },
 {
 "id": "mdt-19476",
@@ -5150,7 +5114,7 @@
 "why": "Altavoz de ducha con soporte para el móvil, -25%",
 "others": {},
 "prevDay": 14.63,
-"seen": "2026-11-30T20:08:38+00:00"
+"seen": "2026-12-02T08:46:39+00:00"
 },
 {
 "id": "mdt-17624",
@@ -5166,7 +5130,7 @@
 "why": "Soporte de coche que carga el móvil, -25%",
 "others": {},
 "prevDay": 13.43,
-"seen": "2026-11-30T20:08:38+00:00"
+"seen": "2026-12-02T08:46:39+00:00"
 },
 {
 "id": "mdt-18099",
@@ -5182,7 +5146,7 @@
 "why": "Auriculares inalámbricos por menos de 10 €",
 "others": {},
 "prevDay": 9.68,
-"seen": "2026-11-30T20:08:38+00:00"
+"seen": "2026-12-02T08:46:39+00:00"
 },
 {
 "id": "mdt-18020",
@@ -5198,7 +5162,7 @@
 "why": "Cámara de acción sencilla para los peques por 15,60 €",
 "others": {},
 "prevDay": 15.6,
-"seen": "2026-11-30T20:08:38+00:00"
+"seen": "2026-12-02T08:46:39+00:00"
 },
 {
 "id": "mdt-15677",
@@ -5214,7 +5178,7 @@
 "why": "Reloj inteligente AMOLED barato, -20% Black Friday",
 "others": {},
 "prevDay": 26.32,
-"seen": "2026-11-30T20:08:38+00:00"
+"seen": "2026-12-02T08:46:39+00:00"
 },
 {
 "id": "mdt-18103",
@@ -5230,7 +5194,7 @@
 "why": "Vigilancia con placa solar y 4G para finca o casa sin wifi",
 "others": {},
 "prevDay": 44.0,
-"seen": "2026-11-30T20:08:38+00:00"
+"seen": "2026-12-02T08:46:39+00:00"
 },
 {
 "id": "mdt-17922",
@@ -5291,7 +5255,7 @@
 "url": "https://www.primor.eu/es_es/garnier-skin-active-vitamina-c-serum-iluminador-17740.html",
 "img": "https://cdn2.primor.eu/media/catalog/product/cache/03a279960917fbea0ccab05a2f947fc9/3/6/3600542453165_1_7e83.jpg",
 "others": {},
-"seen": "2026-11-30T20:08:38+00:00"
+"seen": "2026-12-02T08:46:39+00:00"
 },
 {
 "cat": "Deporte",
@@ -5306,6 +5270,22 @@
 "url": "https://afiliacion.decathlon.es/tracking/clk/lwVEXCs",
 "was": 219.99,
 "seen": "2026-12-01T09:51:28+00:00"
+},
+{
+"id": "mmc-71685191",
+"name": "Belkin BPB011BTBL",
+"cat": "Tecnología",
+"store": "MediaMarkt Canarias",
+"price": 27.9,
+"was": 29.99,
+"min": false,
+"url": "https://canarias.mediamarkt.es/products/powerbank-belkin-bpb011btbl-10000-mah-dos-puertos-usb-a-de-12-w-un-puerto-usb-c-de-15-w-azul",
+"img": "https://cdn.shopify.com/s/files/1/0285/3702/8668/files/fee_786_587_png_a24548ac-070e-4616-bdd5-96b31506e305.png",
+"others": {},
+"wasSrc": "precio anterior en MediaMarkt Canarias",
+"seen": "2026-12-02T08:46:39+00:00",
+"added": "2026-11-21",
+"prevDay": 15.9
 },
 {
 "cat": "Deporte",
@@ -5362,6 +5342,22 @@
 "url": "https://afiliacion.decathlon.es/tracking/clk/ZdsVZAR",
 "was": 79.99,
 "seen": "2026-12-01T09:51:28+00:00"
+},
+{
+"id": "mmc-67278919",
+"name": "Razer Barracuda X",
+"cat": "Gaming",
+"store": "MediaMarkt Canarias",
+"price": 116.9,
+"was": 119.99,
+"min": false,
+"url": "https://canarias.mediamarkt.es/products/auriculares-gaming-razer-barracuda-x-microfono-extraible-cancelacion-de-ruido-pasiva-bluetooth-5-2-negro",
+"img": "https://cdn.shopify.com/s/files/1/0285/3702/8668/products/fee_786_587_png_48a5a92a-34e9-4d81-9eb6-3acbac0225a3.png",
+"others": {},
+"wasSrc": "precio anterior en MediaMarkt Canarias",
+"seen": "2026-12-02T08:46:39+00:00",
+"added": "2026-11-24",
+"prevDay": 59.0
 },
 {
 "id": "mmc-tu65m73hauxxc",
@@ -5548,56 +5544,8 @@
 "others": {},
 "src": "Chollómetro",
 "sub": "Playmobil",
-"seen": "2026-11-30T20:08:38+00:00",
+"seen": "2026-12-02T08:46:39+00:00",
 "added": "2026-11-21"
-},
-{
-"id": "cm-2093506",
-"name": "195° - LEGO 72046 Super Mario: Game Boy para Construir",
-"cat": "Juguetes",
-"store": "Miravia",
-"price": 40.87,
-"was": null,
-"min": false,
-"url": "https://www.chollometro.com/ofertas/lego-72046-super-mario-game-boy-para-construir-2093506",
-"img": "https://static.chollometro.com/threads/raw/IPPiA/2093506_1/re/300x300/qt/55/2093506_1.jpg",
-"others": {},
-"src": "Chollómetro",
-"sub": "LEGO",
-"seen": "2026-11-27T17:24:17+00:00",
-"added": "2026-11-27"
-},
-{
-"id": "cm-2093696",
-"name": "222° - LEGO Star Wars Estrella de la Muerte 75419",
-"cat": "Juguetes",
-"store": "Amazon",
-"price": 862.99,
-"was": null,
-"min": false,
-"url": "https://www.chollometro.com/ofertas/lego-star-wars-estrella-de-la-muerte-75419-2093696",
-"img": "https://static.chollometro.com/threads/raw/hNtAU/2093696_1/re/300x300/qt/55/2093696_1.jpg",
-"others": {},
-"src": "Chollómetro",
-"sub": "LEGO",
-"seen": "2026-11-27T17:24:17+00:00",
-"added": "2026-11-27"
-},
-{
-"id": "cm-2092569",
-"name": "188° - SCRUFFALUVS Scruff Mascota Perrito, Peluche de 19 cm…",
-"cat": "Juguetes",
-"store": "Amazon",
-"price": 19.99,
-"was": null,
-"min": false,
-"url": "https://www.chollometro.com/ofertas/scruffaluvs-scruff-mascota-perrito-peluche-de-19-cm-incluye-transportador-de-mascotas-2092569",
-"img": "https://static.chollometro.com/threads/raw/TpNeo/2092569_1/re/300x300/qt/55/2092569_1.jpg",
-"others": {},
-"src": "Chollómetro",
-"sub": "Otros",
-"seen": "2026-11-28T01:52:30+00:00",
-"added": "2026-11-28"
 },
 {
 "id": "cm-2095357",
@@ -5904,6 +5852,70 @@
 "added": "2026-12-01"
 },
 {
+"id": "cm-2099841",
+"name": "190° - Estuche escolar de peluche Disney Stitch",
+"cat": "Juguetes",
+"store": "Amazon",
+"price": 9.99,
+"was": null,
+"min": false,
+"url": "https://www.chollometro.com/ofertas/estuche-escolar-de-peluche-disney-stitch-2099841",
+"img": "https://static.chollometro.com/threads/raw/XvV6V/2099841_1/re/300x300/qt/55/2099841_1.jpg",
+"others": {},
+"src": "Chollómetro",
+"sub": "Otros",
+"seen": "2026-12-02T08:46:39+00:00",
+"added": "2026-12-02"
+},
+{
+"id": "cm-2094933",
+"name": "187° - Muñecas Monster High (Draculaura, Clawdeen, Frankie…",
+"cat": "Juguetes",
+"store": "Aldi",
+"price": 9.99,
+"was": null,
+"min": false,
+"url": "https://www.chollometro.com/ofertas/munecas-monster-high-draculaura-clawdeen-frankie-o-cleo-2094933",
+"img": "https://static.chollometro.com/threads/raw/peJmi/2094933_1/re/300x300/qt/55/2094933_1.jpg",
+"others": {},
+"src": "Chollómetro",
+"sub": "Otros",
+"seen": "2026-12-02T08:46:39+00:00",
+"added": "2026-12-02"
+},
+{
+"id": "cm-2099965",
+"name": "200° - Maped - Taller de costura creativo Barbie con máquin…",
+"cat": "Juguetes",
+"store": "Miravia",
+"price": 14.79,
+"was": null,
+"min": false,
+"url": "https://www.chollometro.com/ofertas/maped-taller-de-costura-creativo-barbie-con-maquina-de-coser-segura-y-materiales-para-4-proyectos-de-moda-ideal-para-ninos-2099965",
+"img": "https://static.chollometro.com/threads/raw/Z383b/2099965_1/re/300x300/qt/55/2099965_1.jpg",
+"others": {},
+"src": "Chollómetro",
+"sub": "Otros",
+"seen": "2026-12-02T08:46:39+00:00",
+"added": "2026-12-02"
+},
+{
+"id": "cm-2099889",
+"name": "197° - Devir - Póquer de bichos, Juego de Mesa, Rápido y Di…",
+"cat": "Juguetes",
+"store": "Amazon",
+"price": 12.8,
+"was": null,
+"min": false,
+"url": "https://www.chollometro.com/ofertas/devir-poquer-de-bichos-juego-de-mesa-rapido-y-divertido-de-cartas-2099889",
+"img": "https://static.chollometro.com/threads/raw/uK0nX/2099889_1/re/300x300/qt/55/2099889_1.jpg",
+"others": {},
+"src": "Chollómetro",
+"sub": "Juegos de mesa",
+"seen": "2026-12-02T08:46:39+00:00",
+"added": "2026-12-02"
+},
+{
 "cat": "Deporte",
 "id": "dec-patinete",
 "img": "img/dec-patinete.webp",
@@ -5915,7 +5927,7 @@
 "store": "Decathlon",
 "url": "https://afiliacion.decathlon.es/tracking/clk/8IXbVN4",
 "was": 149.99,
-"seen": "2026-11-30T20:08:38+00:00"
+"seen": "2026-12-02T08:46:39+00:00"
 },
 {
 "id": "ta-cec135704",
@@ -5931,7 +5943,7 @@
 "why": "Arenero que se limpia solo y avisa en el móvil",
 "others": {},
 "prevDay": 199.99,
-"seen": "2026-11-30T20:08:38+00:00"
+"seen": "2026-12-02T08:46:39+00:00"
 },
 {
 "id": "kk-foldee",
@@ -5961,7 +5973,7 @@
 "others": {},
 "was": null,
 "prevDay": 99.9,
-"seen": "2026-11-30T20:08:38+00:00"
+"seen": "2026-12-02T08:46:39+00:00"
 },
 {
 "id": "cm-2082949",
@@ -5980,606 +5992,6 @@
 "prevDay": 366.0
 },
 {
-"id": "cm-2090640",
-"name": "261° - Dragon Ball Películas Clásicas Deluxe Edition (Blu-r…",
-"cat": "Tecnología",
-"store": "El Corte Inglés",
-"price": 85.0,
-"was": null,
-"min": false,
-"url": "https://www.chollometro.com/ofertas/dragon-ball-peliculas-clasicas-deluxe-edition-2090640",
-"img": "https://static.chollometro.com/threads/raw/KCLHH/2090640_1/re/300x300/qt/55/2090640_1.jpg",
-"others": {},
-"src": "Chollómetro",
-"seen": "2026-11-27T17:24:17+00:00",
-"added": "2026-11-27"
-},
-{
-"id": "cm-2093925",
-"name": "383° - POCO X8 Pro 5G Versión Europea 256GB 6.59\" AMOLED 1…",
-"cat": "Móviles",
-"store": "AliExpress",
-"price": 200.43,
-"was": null,
-"min": false,
-"url": "https://www.chollometro.com/ofertas/poco-x8-pro-5g-version-europea-512gb-659-amoled-15k-120hz-6210mah-nfc-ip68-dimensity-8500-ultra-50mp-ois-sin-cargador-2093925",
-"img": "https://static.chollometro.com/threads/raw/b9mNd/2093925_1/re/300x300/qt/55/2093925_1.jpg",
-"others": {},
-"src": "Chollómetro",
-"seen": "2026-11-27T17:24:17+00:00",
-"added": "2026-11-27"
-},
-{
-"id": "cm-2062506",
-"name": "201° - AiQInu Juego de Herramientas de relojería Watch Repa…",
-"cat": "Hogar",
-"store": "Amazon",
-"price": 13.59,
-"was": null,
-"min": false,
-"url": "https://www.chollometro.com/ofertas/aiqinu-juego-de-herramientas-de-relojeria-watch-repair-kit01-2062506",
-"img": "https://static.chollometro.com/threads/raw/Mr73X/2062506_1/re/300x300/qt/55/2062506_1.jpg",
-"others": {},
-"src": "Chollómetro",
-"seen": "2026-11-27T17:24:17+00:00",
-"added": "2026-11-27"
-},
-{
-"id": "cm-2093797",
-"name": "216° - RAY-BAN Meta Gen 2 Skyler - Gafas IA - Negro Brillan…",
-"cat": "Tecnología",
-"store": "Amazon",
-"price": 297.99,
-"was": null,
-"min": false,
-"url": "https://www.chollometro.com/ofertas/ray-ban-meta-gen-2-skyler-gafas-ia-negro-brillante-2093797",
-"img": "https://static.chollometro.com/threads/raw/UmwEO/2093797_1/re/300x300/qt/55/2093797_1.jpg",
-"others": {},
-"src": "Chollómetro",
-"seen": "2026-11-27T17:24:17+00:00",
-"added": "2026-11-27"
-},
-{
-"id": "cm-2093342",
-"name": "205° - Microondas - JOCEL JMO011459, 700 W, 6 potencia, 20…",
-"cat": "Cocina",
-"store": "MediaMarkt",
-"price": 28.9,
-"was": null,
-"min": false,
-"url": "https://www.chollometro.com/ofertas/microondas-jocel-jmo011459-700-w-6-potencia-20-l-blanco-2093342",
-"img": "https://static.chollometro.com/threads/raw/Qof28/2093342_1/re/300x300/qt/55/2093342_1.jpg",
-"others": {},
-"src": "Chollómetro",
-"seen": "2026-11-27T17:24:17+00:00",
-"added": "2026-11-27"
-},
-{
-"id": "cm-2093716",
-"name": "316° - Samsung Galaxy S26 FE | 512GB + Funda + Cargador",
-"cat": "Móviles",
-"store": "Samsung",
-"price": 673.55,
-"was": null,
-"min": false,
-"url": "https://www.chollometro.com/ofertas/samsung-galaxy-s26-fe-512gb-funda-cargador-2093716",
-"img": "https://static.chollometro.com/threads/raw/ox2Vu/2093716_1/re/300x300/qt/55/2093716_1.jpg",
-"others": {},
-"src": "Chollómetro",
-"seen": "2026-11-27T17:24:17+00:00",
-"added": "2026-11-27"
-},
-{
-"id": "cm-2093850",
-"name": "267° - Nothing Ear Auriculares inalambricos Bluetooth con I…",
-"cat": "TV y audio",
-"store": "Miravia",
-"price": 46.48,
-"was": null,
-"min": false,
-"url": "https://www.chollometro.com/ofertas/nothing-ear-auriculares-inalambricos-bluetooth-con-integracion-de-chatgpt-audio-hi-res-cancelacion-de-ruido-activa-inteligente-2093850",
-"img": "https://static.chollometro.com/threads/raw/f4tRE/2093850_1/re/300x300/qt/55/2093850_1.jpg",
-"others": {},
-"src": "Chollómetro",
-"seen": "2026-11-27T17:24:17+00:00",
-"added": "2026-11-27"
-},
-{
-"id": "cm-2092602",
-"name": "209° - Smartphone HONOR 600 5G (8GB/256GB, Versión UE) por…",
-"cat": "Móviles",
-"store": "AliExpress",
-"price": 309.0,
-"was": null,
-"min": false,
-"url": "https://www.chollometro.com/ofertas/smartphone-honor-600-5g-8gb256gb-version-ue-por-29067eur-envio-desde-espana-2092602",
-"img": "https://static.chollometro.com/threads/raw/XcS0D/2092602_1/re/300x300/qt/55/2092602_1.jpg",
-"others": {},
-"src": "Chollómetro",
-"seen": "2026-11-27T17:24:17+00:00",
-"added": "2026-11-27"
-},
-{
-"id": "cm-2093856",
-"name": "224° - Evax Fina y Segura Normal Compresas Con Alas 12 Unid…",
-"cat": "Tecnología",
-"store": "Amazon",
-"price": 0.96,
-"was": null,
-"min": false,
-"url": "https://www.chollometro.com/ofertas/evax-fina-y-segura-normal-compresas-con-alas-12-unidades-2093856",
-"img": "https://static.chollometro.com/threads/raw/VIHqn/2093856_1/re/300x300/qt/55/2093856_1.jpg",
-"others": {},
-"src": "Chollómetro",
-"seen": "2026-11-27T17:24:17+00:00",
-"added": "2026-11-27"
-},
-{
-"id": "cm-2093887",
-"name": "221° - Lavavajillas integrable - Balay 3VF5012NP, 12 servic…",
-"cat": "Electrodomésticos",
-"store": "MediaMarkt",
-"price": 306.0,
-"was": null,
-"min": false,
-"url": "https://www.chollometro.com/ofertas/lavavajillas-integrable-balay-3vf5012np-12-servicios-5-programas-598-cm-home-connect-extra-silencio-sin-panelar-2093887",
-"img": "https://static.chollometro.com/threads/raw/ICpI6/2093887_1/re/300x300/qt/55/2093887_1.jpg",
-"others": {},
-"src": "Chollómetro",
-"seen": "2026-11-27T17:24:17+00:00",
-"added": "2026-11-27"
-},
-{
-"id": "cm-2093886",
-"name": "342° - Creatina monohidrato en polvo (200 mesh) 1KG",
-"cat": "Tecnología",
-"store": "HSN",
-"price": 9.99,
-"was": null,
-"min": false,
-"url": "https://www.chollometro.com/ofertas/creatina-monohidrato-en-polvo-200-mesh-1kg-2093886",
-"img": "https://static.chollometro.com/threads/raw/RmaBS/2093886_1/re/300x300/qt/55/2093886_1.jpg",
-"others": {},
-"src": "Chollómetro",
-"seen": "2026-11-27T17:24:17+00:00",
-"added": "2026-11-27"
-},
-{
-"id": "cm-2092523",
-"name": "207° - Los Colegas Del Barrio - Blu-ray",
-"cat": "Tecnología",
-"store": "Fnac",
-"price": 8.39,
-"was": null,
-"min": false,
-"url": "https://www.chollometro.com/ofertas/los-colegas-del-barrio-blu-ray-2092523",
-"img": "https://static.chollometro.com/threads/raw/zhlwP/2092523_1/re/300x300/qt/55/2092523_1.jpg",
-"others": {},
-"src": "Chollómetro",
-"seen": "2026-11-27T17:24:17+00:00",
-"added": "2026-11-27"
-},
-{
-"id": "cm-2082332",
-"name": "322° - TV Neo QLED 65\" - Samsung TQ65QN74HAUXXC, UHD 4K Min…",
-"cat": "TV y audio",
-"store": "MediaMarkt",
-"price": 498.0,
-"was": null,
-"min": false,
-"url": "https://www.chollometro.com/ofertas/tv-neo-qled-65-samsung-tq65qn74hauxxc-uhd-4k-mini-led-nq4-ai-processor-smart-tv-full-ai-negro-2082332",
-"img": "https://static.chollometro.com/threads/raw/UwjFi/2082332_1/re/300x300/qt/55/2082332_1.jpg",
-"others": {},
-"src": "Chollómetro",
-"seen": "2026-11-27T17:24:17+00:00",
-"added": "2026-11-27"
-},
-{
-"id": "cm-2093324",
-"name": "201° - Nirvana - Nirvana (Vinilo)",
-"cat": "Tecnología",
-"store": "Amazon",
-"price": 23.76,
-"was": null,
-"min": false,
-"url": "https://www.chollometro.com/ofertas/nirvana-nirvana-2093324",
-"img": "https://static.chollometro.com/threads/raw/VNt1Z/2093324_1/re/300x300/qt/55/2093324_1.jpg",
-"others": {},
-"src": "Chollómetro",
-"seen": "2026-11-27T17:24:17+00:00",
-"added": "2026-11-27"
-},
-{
-"id": "cm-2090454",
-"name": "200° - Sony SEL50F18F Lente distancia focal fija 50 mm F1.8…",
-"cat": "Tecnología",
-"store": "Amazon",
-"price": 129.0,
-"was": null,
-"min": false,
-"url": "https://www.chollometro.com/ofertas/sony-sel50f18f-lente-distancia-focal-fija-50-mm-f18-para-full-frame-aps-c-2090454",
-"img": "https://static.chollometro.com/threads/raw/iFb25/2090454_1/re/300x300/qt/55/2090454_1.jpg",
-"others": {},
-"src": "Chollómetro",
-"seen": "2026-11-27T17:24:17+00:00",
-"added": "2026-11-27"
-},
-{
-"id": "cm-2093496",
-"name": "282° - Lote de 2 monitores PC gaming 23.8\" AOC 24G50F - Ful…",
-"cat": "Gaming",
-"store": "Cdiscount",
-"price": 119.99,
-"was": null,
-"min": false,
-"url": "https://www.chollometro.com/ofertas/lote-de-2-monitores-pc-gaming-238-aoc-24g50f-full-hd-ips-180hz-05-ms-hdr-compatible-g-sync-2093496",
-"img": "https://static.chollometro.com/threads/raw/FxKam/2093496_1/re/300x300/qt/55/2093496_1.jpg",
-"others": {},
-"src": "Chollómetro",
-"seen": "2026-11-27T17:24:17+00:00",
-"added": "2026-11-27"
-},
-{
-"id": "cm-2093487",
-"name": "231° - Monitor gaming - Philips 34M2C5501A/00, 34 \" WQHD, 1…",
-"cat": "Gaming",
-"store": "MediaMarkt",
-"price": 215.1,
-"was": null,
-"min": false,
-"url": "https://www.chollometro.com/ofertas/monitor-gaming-philips-34m2c5501a00-34-wqhd-180-hz-1-ms-va-altavoces-integrados-curvo-hdr400-2093487",
-"img": "https://static.chollometro.com/threads/raw/twv38/2093487_1/re/300x300/qt/55/2093487_1.jpg",
-"others": {},
-"src": "Chollómetro",
-"seen": "2026-11-27T17:24:17+00:00",
-"added": "2026-11-27"
-},
-{
-"id": "cm-2093489",
-"name": "227° - Robot aspirador Xiaomi Robot Vacuum S40C, 5000 Pa, n…",
-"cat": "Hogar",
-"store": "AliExpress",
-"price": 101.27,
-"was": null,
-"min": false,
-"url": "https://www.chollometro.com/ofertas/robot-aspirador-xiaomi-robot-vacuum-s40c-5000-pa-navegacion-laser-lds-y-fregado-blanco-2093489",
-"img": "https://static.chollometro.com/threads/raw/jqkk4/2093489_1/re/300x300/qt/55/2093489_1.jpg",
-"others": {},
-"src": "Chollómetro",
-"seen": "2026-11-27T17:24:17+00:00",
-"added": "2026-11-27"
-},
-{
-"id": "cm-2093518",
-"name": "200° - All in one - Acer Aspire C27-2G, 27\" Full-HD, AMD Ry…",
-"cat": "Tecnología",
-"store": "MediaMarkt",
-"price": 674.1,
-"was": null,
-"min": false,
-"url": "https://www.chollometro.com/ofertas/all-in-one-acer-aspire-c27-2g-27-full-hd-amd-ryzen-7-5825u-16gb-ram-512-gb-ssd-radeon-onboard-graphics-windows-11-home-negro-2093518",
-"img": "https://static.chollometro.com/threads/raw/bu585/2093518_1/re/300x300/qt/55/2093518_1.jpg",
-"others": {},
-"src": "Chollómetro",
-"seen": "2026-11-27T17:24:17+00:00",
-"added": "2026-11-27"
-},
-{
-"id": "cm-2093545",
-"name": "199° - Secador de pelo Philips Aqua",
-"cat": "Cuidado personal",
-"store": "MediaMarkt",
-"price": 152.52,
-"was": null,
-"min": false,
-"url": "https://www.chollometro.com/ofertas/secador-de-pelo-philips-aqua-2093545",
-"img": "https://static.chollometro.com/threads/raw/Bq6U2/2093545_1/re/300x300/qt/55/2093545_1.jpg",
-"others": {},
-"src": "Chollómetro",
-"seen": "2026-11-27T17:24:17+00:00",
-"added": "2026-11-27"
-},
-{
-"id": "cm-2093548",
-"name": "222° - Styler Philips Aqua",
-"cat": "Tecnología",
-"store": "MediaMarkt",
-"price": 179.6,
-"was": null,
-"min": false,
-"url": "https://www.chollometro.com/ofertas/styler-philips-aqua-2093548",
-"img": "https://static.chollometro.com/threads/raw/hhGDF/2093548_1/re/300x300/qt/55/2093548_1.jpg",
-"others": {},
-"src": "Chollómetro",
-"seen": "2026-11-27T17:24:17+00:00",
-"added": "2026-11-27"
-},
-{
-"id": "cm-2093608",
-"name": "196° - 6 Panettones o Pandoros + 1 Panettone Gratis",
-"cat": "Tecnología",
-"store": "El Corte Inglés",
-"price": 35.85,
-"was": null,
-"min": false,
-"url": "https://www.chollometro.com/ofertas/6-panettones-o-pandoros-1-panettone-gratis-2093608",
-"img": "https://static.chollometro.com/threads/raw/SreVE/2093608_1/re/300x300/qt/55/2093608_1.jpg",
-"others": {},
-"src": "Chollómetro",
-"seen": "2026-11-27T17:24:17+00:00",
-"added": "2026-11-27"
-},
-{
-"id": "cm-2092091",
-"name": "210° - Relax para 2: acceso a circuito acuático de Playa de…",
-"cat": "Tecnología",
-"store": "Smartbox",
-"price": 41.17,
-"was": null,
-"min": false,
-"url": "https://www.chollometro.com/ofertas/relax-para-2-acceso-a-circuito-acuatico-de-playa-de-foz-hotel-spa-4-foz-lugo-2092091",
-"img": "https://static.chollometro.com/threads/raw/TJeu6/2092091_1/re/300x300/qt/55/2092091_1.jpg",
-"others": {},
-"src": "Chollómetro",
-"seen": "2026-11-27T17:24:17+00:00",
-"added": "2026-11-27"
-},
-{
-"id": "cm-2093642",
-"name": "220° - Tomb Raider IV-V-VI Remastered Starring Lara Croft S…",
-"cat": "Gaming",
-"store": "Fnac",
-"price": 16.95,
-"was": null,
-"min": false,
-"url": "https://www.chollometro.com/ofertas/tomb-raider-iv-v-vi-remastered-starring-lara-croft-switch-2093642",
-"img": "https://static.chollometro.com/threads/raw/CMQ2B/2093642_1/re/300x300/qt/55/2093642_1.jpg",
-"others": {},
-"src": "Chollómetro",
-"seen": "2026-11-27T17:24:17+00:00",
-"added": "2026-11-27"
-},
-{
-"id": "cm-2093689",
-"name": "249° - Mando Gamesir Nova Lite Inalámbrico Stellar White St…",
-"cat": "Gaming",
-"store": "PcComponentes",
-"price": 19.99,
-"was": null,
-"min": false,
-"url": "https://www.chollometro.com/ofertas/mando-gamesir-nova-lite-inalambrico-stellar-white-sticks-hall-effect-turbo-20-hz-2093689",
-"img": "https://static.chollometro.com/threads/raw/FbJR7/2093689_1/re/300x300/qt/55/2093689_1.jpg",
-"others": {},
-"src": "Chollómetro",
-"seen": "2026-11-27T17:24:17+00:00",
-"added": "2026-11-27"
-},
-{
-"id": "cm-2092829",
-"name": "221° - Frigorífico americano Electrolux Serie 8000 No Frost…",
-"cat": "Electrodomésticos",
-"store": "Electrolux",
-"price": 624.75,
-"was": null,
-"min": false,
-"url": "https://www.chollometro.com/ofertas/frigorifico-americano-electrolux-serie-8000-no-frost-por-81633-eur-en-su-outlet-oficial-2092829",
-"img": "https://static.chollometro.com/threads/raw/fUTbt/2092829_1/re/300x300/qt/55/2092829_1.jpg",
-"others": {},
-"src": "Chollómetro",
-"seen": "2026-11-27T17:24:17+00:00",
-"added": "2026-11-27"
-},
-{
-"id": "cm-2093717",
-"name": "183° - Beast of Reincarnation PS5",
-"cat": "Gaming",
-"store": "Amazon",
-"price": 39.99,
-"was": null,
-"min": false,
-"url": "https://www.chollometro.com/ofertas/beast-of-reincarnation-ps5-2093717",
-"img": "https://static.chollometro.com/threads/raw/Z25pq/2093717_1/re/300x300/qt/55/2093717_1.jpg",
-"others": {},
-"src": "Chollómetro",
-"seen": "2026-11-27T17:24:17+00:00",
-"added": "2026-11-27"
-},
-{
-"id": "cm-2093773",
-"name": "243° - CANDY, Microondas integrable con grill, 20L, Digital…",
-"cat": "Cocina",
-"store": "Amazon",
-"price": 94.99,
-"was": null,
-"min": false,
-"url": "https://www.chollometro.com/ofertas/candy-microondas-integrable-con-grill-20l-digital-8-programas-automaticos-plato-giratorio-245cmpotencia-grill-1000-wmicroondas800w-2093773",
-"img": "https://static.chollometro.com/threads/raw/x3fDK/2093773_1/re/300x300/qt/55/2093773_1.jpg",
-"others": {},
-"src": "Chollómetro",
-"seen": "2026-11-27T17:24:17+00:00",
-"added": "2026-11-27"
-},
-{
-"id": "cm-2094430",
-"name": "187° - MICHELIN PILOT SPORT 5 225/40 R18 92Y",
-"cat": "Tecnología",
-"store": "Rodi",
-"price": 90.33,
-"was": null,
-"min": false,
-"url": "https://www.chollometro.com/ofertas/michelin-pilot-sport-5-22540-r18-92y-2094430",
-"img": "https://static.chollometro.com/threads/raw/ezf2i/2094430_1/re/300x300/qt/55/2094430_1.jpg",
-"others": {},
-"src": "Chollómetro",
-"seen": "2026-11-28T01:52:30+00:00",
-"added": "2026-11-28"
-},
-{
-"id": "cm-2094293",
-"name": "181° - CALVIN KLEIN CK Be Eau de Toilette unisex | Perfume…",
-"cat": "Cuidado personal",
-"store": "Amazon",
-"price": 14.15,
-"was": null,
-"min": false,
-"url": "https://www.chollometro.com/ofertas/calvin-klein-ck-be-eau-de-toilette-unisex-perfume-unisex-con-notas-de-bergamota-lavanda-especias-blancas-y-sandalo-fragancia-duradera-2094293",
-"img": "https://static.chollometro.com/threads/raw/yTA74/2094293_1/re/300x300/qt/55/2094293_1.jpg",
-"others": {},
-"src": "Chollómetro",
-"seen": "2026-11-28T01:52:30+00:00",
-"added": "2026-11-28"
-},
-{
-"id": "cm-2094387",
-"name": "181° - Audibax PR-52 Black Pareja Altavoces 100W Stereo con…",
-"cat": "Tecnología",
-"store": "Amazon",
-"price": 33.93,
-"was": null,
-"min": false,
-"url": "https://www.chollometro.com/ofertas/audibax-pr-52-black-pareja-altavoces-100w-stereo-con-soporte-2094387",
-"img": "https://static.chollometro.com/threads/raw/z2GT5/2094387_1/re/300x300/qt/55/2094387_1.jpg",
-"others": {},
-"src": "Chollómetro",
-"seen": "2026-11-28T01:52:30+00:00",
-"added": "2026-11-28"
-},
-{
-"id": "cm-2094445",
-"name": "188° - Calvin Klein Bandolera CONTRAST CK LV04F1220G Crosso…",
-"cat": "Moda",
-"store": "Amazon",
-"price": 31.95,
-"was": null,
-"min": false,
-"url": "https://www.chollometro.com/ofertas/calvin-klein-bandolera-contrast-ck-lv04f1220g-26x45cm-2094445",
-"img": "https://static.chollometro.com/threads/raw/ZuL0S/2094445_1/re/300x300/qt/55/2094445_1.jpg",
-"others": {},
-"src": "Chollómetro",
-"seen": "2026-11-28T01:52:30+00:00",
-"added": "2026-11-28"
-},
-{
-"id": "cm-2048550",
-"name": "196° - Baseus EnerFill Cargador Inalámbrico 3 en 1 con Enfr…",
-"cat": "Tecnología",
-"store": "Amazon",
-"price": 29.99,
-"was": null,
-"min": false,
-"url": "https://www.chollometro.com/ofertas/baseus-enerfill-cargador-inalambrico-3-en-1-con-enfriamiento-tec-2048550",
-"img": "https://static.chollometro.com/threads/raw/rxDw9/2048550_1/re/300x300/qt/55/2048550_1.jpg",
-"others": {},
-"src": "Chollómetro",
-"seen": "2026-11-28T01:52:30+00:00",
-"added": "2026-11-28"
-},
-{
-"id": "cm-2094455",
-"name": "272° - by Amazon Guantes Desechables de Nitrilo Azules, sin…",
-"cat": "Tecnología",
-"store": "Amazon",
-"price": 2.77,
-"was": null,
-"min": false,
-"url": "https://www.chollometro.com/ofertas/by-amazon-guantes-desechables-de-nitrilo-azules-sin-polvo-sin-latex-talla-sm-o-xl-paquete-de-100-2094455",
-"img": "https://static.chollometro.com/threads/raw/pu96L/2094455_1/re/300x300/qt/55/2094455_1.jpg",
-"others": {},
-"src": "Chollómetro",
-"seen": "2026-11-28T01:52:30+00:00",
-"added": "2026-11-28"
-},
-{
-"id": "cm-2092758",
-"name": "208° - Cutefun Book Nook Kit – Casita de Madera con Luz LED",
-"cat": "Tecnología",
-"store": "Amazon",
-"price": 21.99,
-"was": null,
-"min": false,
-"url": "https://www.chollometro.com/ofertas/cutefun-book-nook-kit-casita-de-madera-con-luz-led-2092758",
-"img": "https://static.chollometro.com/threads/raw/XZNL3/2092758_1/re/300x300/qt/55/2092758_1.jpg",
-"others": {},
-"src": "Chollómetro",
-"seen": "2026-11-28T01:52:30+00:00",
-"added": "2026-11-28"
-},
-{
-"id": "cm-2094069",
-"name": "222° - Fender Pure Vintage '64 Pastillas Telecaster Alnico…",
-"cat": "Tecnología",
-"store": "Amazon",
-"price": 104.99,
-"was": null,
-"min": false,
-"url": "https://www.chollometro.com/ofertas/fender-pure-vintage-64-pastillas-telecaster-alnico-5-set-2-sonido-telecaster-de-1964-fiel-a-la-epoca-2094069",
-"img": "https://static.chollometro.com/threads/raw/c43yJ/2094069_1/re/300x300/qt/55/2094069_1.jpg",
-"others": {},
-"src": "Chollómetro",
-"seen": "2026-11-28T01:52:30+00:00",
-"added": "2026-11-28"
-},
-{
-"id": "cm-2093900",
-"name": "195° - El Rey León [España] [Blu-ray]",
-"cat": "Tecnología",
-"store": "Amazon",
-"price": 7.75,
-"was": null,
-"min": false,
-"url": "https://www.chollometro.com/ofertas/el-rey-leon-espana-blu-ray-2093900",
-"img": "https://static.chollometro.com/threads/raw/a1IIT/2093900_1/re/300x300/qt/55/2093900_1.jpg",
-"others": {},
-"src": "Chollómetro",
-"seen": "2026-11-28T01:52:30+00:00",
-"added": "2026-11-28"
-},
-{
-"id": "cm-2094017",
-"name": "198° - Harry Potter Y el Cáliz de Fuego [DVD] con slipcover",
-"cat": "Tecnología",
-"store": "Amazon",
-"price": 4.95,
-"was": null,
-"min": false,
-"url": "https://www.chollometro.com/ofertas/harry-potter-y-el-caliz-de-fuego-dvd-con-slipcover-2094017",
-"img": "https://static.chollometro.com/threads/raw/drxUt/2094017_1/re/300x300/qt/55/2094017_1.jpg",
-"others": {},
-"src": "Chollómetro",
-"seen": "2026-11-28T01:52:30+00:00",
-"added": "2026-11-28"
-},
-{
-"id": "cm-2094099",
-"name": "202° - Argo - Blu Ray - Warner Bros",
-"cat": "Tecnología",
-"store": "Amazon",
-"price": 6.95,
-"was": null,
-"min": false,
-"url": "https://www.chollometro.com/ofertas/argo-blu-ray-warner-bros-2094099",
-"img": "https://static.chollometro.com/threads/raw/GumMQ/2094099_1/re/300x300/qt/55/2094099_1.jpg",
-"others": {},
-"src": "Chollómetro",
-"seen": "2026-11-28T01:52:30+00:00",
-"added": "2026-11-28"
-},
-{
-"id": "cm-2094178",
-"name": "195° - Camiseta gimnasia manga corta 100% algodón Bebés Dom…",
-"cat": "Moda",
-"store": "Decathlon",
-"price": 0.69,
-"was": null,
-"min": false,
-"url": "https://www.chollometro.com/ofertas/camiseta-gimnasia-manga-corta-100-algodon-bebes-domyos-100-rosa-2094178",
-"img": "https://static.chollometro.com/threads/raw/jjllk/2094178_1/re/300x300/qt/55/2094178_1.jpg",
-"others": {},
-"src": "Chollómetro",
-"seen": "2026-11-28T01:52:30+00:00",
-"added": "2026-11-28"
-},
-{
 "id": "cm-2094243",
 "name": "236° - Calabacin 1 Kg, origen España",
 "cat": "Tecnología",
@@ -6592,246 +6004,6 @@
 "others": {},
 "src": "Chollómetro",
 "seen": "2026-11-30T04:07:48+00:00",
-"added": "2026-11-28"
-},
-{
-"id": "cm-2094291",
-"name": "211° - Warcraft (Ed. 2025) (4K UHD + Blu-ray)",
-"cat": "Tecnología",
-"store": "Amazon",
-"price": 13.19,
-"was": null,
-"min": false,
-"url": "https://www.chollometro.com/ofertas/warcraft-ed-2025-4k-uhd-blu-ray-2094291",
-"img": "https://static.chollometro.com/threads/raw/mAiJR/2094291_1/re/300x300/qt/55/2094291_1.jpg",
-"others": {},
-"src": "Chollómetro",
-"seen": "2026-11-28T01:52:30+00:00",
-"added": "2026-11-28"
-},
-{
-"id": "cm-2094332",
-"name": "187° - Arnidol - Gel Stick, Efecto Frío con Árnica y Harpag…",
-"cat": "Tecnología",
-"store": "Amazon",
-"price": 4.97,
-"was": null,
-"min": false,
-"url": "https://www.chollometro.com/ofertas/arnidol-gel-stick-efecto-frio-con-arnica-y-harpagofito-15-g-2094332",
-"img": "https://static.chollometro.com/threads/raw/VvcKy/2094332_1/re/300x300/qt/55/2094332_1.jpg",
-"others": {},
-"src": "Chollómetro",
-"seen": "2026-11-28T01:52:30+00:00",
-"added": "2026-11-28"
-},
-{
-"id": "cm-2094399",
-"name": "226° - Bruce Lee Edición Coleccionista [Blu-Ray]",
-"cat": "Tecnología",
-"store": "Amazon",
-"price": 45.0,
-"was": null,
-"min": false,
-"url": "https://www.chollometro.com/ofertas/bruce-lee-edicion-coleccionista-blu-ray-2094399",
-"img": "https://static.chollometro.com/threads/raw/A88DP/2094399_1/re/300x300/qt/55/2094399_1.jpg",
-"others": {},
-"src": "Chollómetro",
-"seen": "2026-11-28T01:52:30+00:00",
-"added": "2026-11-28"
-},
-{
-"id": "cm-2094422",
-"name": "302° - Horizon Forbidden West PS5 - Edición Estándar",
-"cat": "Gaming",
-"store": "Amazon",
-"price": 24.99,
-"was": null,
-"min": false,
-"url": "https://www.chollometro.com/ofertas/horizon-forbidden-west-ps5-edicion-estandar-2094422",
-"img": "https://static.chollometro.com/threads/raw/hoIKY/2094422_1/re/300x300/qt/55/2094422_1.jpg",
-"others": {},
-"src": "Chollómetro",
-"seen": "2026-11-28T01:52:30+00:00",
-"added": "2026-11-28"
-},
-{
-"id": "cm-2094345",
-"name": "243° - Alien 1: El Octavo Pasajero (Blu-ray)",
-"cat": "Tecnología",
-"store": "Amazon",
-"price": 7.75,
-"was": null,
-"min": false,
-"url": "https://www.chollometro.com/ofertas/alien-1-el-octavo-pasajero-blu-ray-2094345",
-"img": "https://static.chollometro.com/threads/raw/HxlZ5/2094345_1/re/300x300/qt/55/2094345_1.jpg",
-"others": {},
-"src": "Chollómetro",
-"seen": "2026-11-28T01:52:30+00:00",
-"added": "2026-11-28"
-},
-{
-"id": "cm-2083186",
-"name": "216° - Echo Show 5 (Última generación",
-"cat": "Tecnología",
-"store": "Amazon",
-"price": 64.99,
-"was": null,
-"min": false,
-"url": "https://www.chollometro.com/ofertas/echo-show-5-ultima-generacion-2083186",
-"img": "https://static.chollometro.com/threads/raw/aSD45/2083186_1/re/300x300/qt/55/2083186_1.jpg",
-"others": {},
-"src": "Chollómetro",
-"seen": "2026-11-28T01:52:30+00:00",
-"added": "2026-11-28"
-},
-{
-"id": "cm-2085944",
-"name": "212° - Cricut Explore 5 paquete Ultimate + contenido digital",
-"cat": "Tecnología",
-"store": "Amazon",
-"price": 299.99,
-"was": null,
-"min": false,
-"url": "https://www.chollometro.com/ofertas/cricut-explore-5-paquete-ultimate-contenido-digital-2085944",
-"img": "https://static.chollometro.com/threads/raw/On8jC/2085944_1/re/300x300/qt/55/2085944_1.jpg",
-"others": {},
-"src": "Chollómetro",
-"seen": "2026-11-28T01:52:30+00:00",
-"added": "2026-11-28"
-},
-{
-"id": "cm-2086273",
-"name": "181° - Cecotec Microondas Digital 800 W, Capacidad 25 L",
-"cat": "Cocina",
-"store": "Amazon",
-"price": 77.91,
-"was": null,
-"min": false,
-"url": "https://www.chollometro.com/ofertas/cecotec-microondas-digital-800-w-capacidad-25-l-2086273",
-"img": "https://static.chollometro.com/threads/raw/8X7jx/2086273_1/re/300x300/qt/55/2086273_1.jpg",
-"others": {},
-"src": "Chollómetro",
-"seen": "2026-11-28T01:52:30+00:00",
-"added": "2026-11-28"
-},
-{
-"id": "cm-2088802",
-"name": "231° - ROLL ROAD Flex Maleta De Cabina Rígida, 55cm, Champa…",
-"cat": "Tecnología",
-"store": "Amazon",
-"price": 26.96,
-"was": null,
-"min": false,
-"url": "https://www.chollometro.com/ofertas/roll-road-flex-maleta-de-cabina-rigida-55cm-champagne-38x54x20-cms-2088802",
-"img": "https://static.chollometro.com/threads/raw/7I2n2/2088802_1/re/300x300/qt/55/2088802_1.jpg",
-"others": {},
-"src": "Chollómetro",
-"seen": "2026-11-28T01:52:30+00:00",
-"added": "2026-11-28"
-},
-{
-"id": "cm-2093937",
-"name": "207° - Gorra Ajustable de Mujer New Era 9FORTY New York Yan…",
-"cat": "Moda",
-"store": "Amazon",
-"price": 10.39,
-"was": null,
-"min": false,
-"url": "https://www.chollometro.com/ofertas/gorra-ajustable-de-mujer-new-era-9forty-new-york-yankees-tech-jersey-camuflaje-2093937",
-"img": "https://static.chollometro.com/threads/raw/3UvqB/2093937_1/re/300x300/qt/55/2093937_1.jpg",
-"others": {},
-"src": "Chollómetro",
-"seen": "2026-11-28T01:52:30+00:00",
-"added": "2026-11-28"
-},
-{
-"id": "cm-2091686",
-"name": "211° - Tommy Jeans Tjw - Botas Chelsea de suela suave para…",
-"cat": "Moda",
-"store": "Amazon",
-"price": 64.12,
-"was": null,
-"min": false,
-"url": "https://www.chollometro.com/ofertas/tommy-jeans-tjw-botas-chelsea-de-suela-suave-para-mujer-2091686",
-"img": "https://static.chollometro.com/threads/raw/Mw8xV/2091686_1/re/300x300/qt/55/2091686_1.jpg",
-"others": {},
-"src": "Chollómetro",
-"seen": "2026-11-28T01:52:30+00:00",
-"added": "2026-11-28"
-},
-{
-"id": "cm-2092074",
-"name": "181° - Sensilis - Glow Stick, Barra Solar Facial SPF50 Glow…",
-"cat": "Tecnología",
-"store": "Amazon",
-"price": 4.74,
-"was": null,
-"min": false,
-"url": "https://www.chollometro.com/ofertas/sensilis-glow-stick-barra-solar-facial-spf50-glow-10-g-spf50-uva-uvb-efecto-glow-luminosidad-inmediata-previene-manchas-2092074",
-"img": "https://static.chollometro.com/threads/raw/HkH0y/2092074_1/re/300x300/qt/55/2092074_1.jpg",
-"others": {},
-"src": "Chollómetro",
-"seen": "2026-11-28T01:52:30+00:00",
-"added": "2026-11-28"
-},
-{
-"id": "cm-2094408",
-"name": "305° - Assassin's creed black flag resynced",
-"cat": "Tecnología",
-"store": "Instant Gaming",
-"price": 19.99,
-"was": null,
-"min": false,
-"url": "https://www.chollometro.com/ofertas/assassins-creed-black-flag-resynced-2094408",
-"img": "https://static.chollometro.com/threads/raw/yL8dK/2094408_1/re/300x300/qt/55/2094408_1.jpg",
-"others": {},
-"src": "Chollómetro",
-"seen": "2026-11-28T01:52:30+00:00",
-"added": "2026-11-28"
-},
-{
-"id": "cm-2094330",
-"name": "195° - Barra de Sonido - LG S95AR.OBSPTO, Bluetooth, 810W…",
-"cat": "TV y audio",
-"store": "LG",
-"price": 378.59,
-"was": null,
-"min": false,
-"url": "https://www.chollometro.com/ofertas/barra-de-sonido-lg-s95arobspto-bluetooth-810w-915-canales-con-subwoofer-67859eur-300eur-cashback-37859eur-2094330",
-"img": "https://static.chollometro.com/threads/raw/nqtk9/2094330_1/re/300x300/qt/55/2094330_1.jpg",
-"others": {},
-"src": "Chollómetro",
-"seen": "2026-11-28T01:52:30+00:00",
-"added": "2026-11-28"
-},
-{
-"id": "cm-2094320",
-"name": "245° - Star Wars Titan Series - STORMTROOPER Soldado de Asa…",
-"cat": "Tecnología",
-"store": "Amazon",
-"price": 9.91,
-"was": null,
-"min": false,
-"url": "https://www.chollometro.com/ofertas/star-wars-titan-series-stormtrooper-soldado-de-asalto-figura-de-accion-de-30-cm-y-accesorio-2094320",
-"img": "https://static.chollometro.com/threads/raw/d0jTh/2094320_1/re/300x300/qt/55/2094320_1.jpg",
-"others": {},
-"src": "Chollómetro",
-"seen": "2026-11-28T01:52:30+00:00",
-"added": "2026-11-28"
-},
-{
-"id": "cm-2067673",
-"name": "216° - Calefactor compacto 2.000 W WORKZONE",
-"cat": "Electrodomésticos",
-"store": "Aldi",
-"price": 19.99,
-"was": null,
-"min": false,
-"url": "https://www.chollometro.com/ofertas/calefactor-compacto-2000-w-workzone-2067673",
-"img": "https://static.chollometro.com/threads/raw/zf3pf/2067673_1/re/300x300/qt/55/2067673_1.jpg",
-"others": {},
-"src": "Chollómetro",
-"seen": "2026-11-28T01:52:30+00:00",
 "added": "2026-11-28"
 },
 {
@@ -9848,6 +9020,351 @@
 "src": "Chollómetro",
 "seen": "2026-12-01T09:51:28+00:00",
 "added": "2026-12-01"
+},
+{
+"id": "cm-2099612",
+"name": "181° - Cafetera superautomática De'Longhi Magnifica S ECAM2…",
+"cat": "Cocina",
+"store": "Miravia",
+"price": 231.9,
+"was": null,
+"min": false,
+"url": "https://www.chollometro.com/ofertas/cafetera-superautomatica-delonghi-magnifica-s-ecam21117b-15-bares-1450w-y-molinillo-integrado-2099612",
+"img": "https://static.chollometro.com/threads/raw/DYf8R/2099612_1/re/300x300/qt/55/2099612_1.jpg",
+"others": {},
+"src": "Chollómetro",
+"seen": "2026-12-02T08:46:39+00:00",
+"added": "2026-12-02"
+},
+{
+"id": "cm-2100018",
+"name": "164° - Don't Starve, Cultist Simulator, Northgard (Android…",
+"cat": "Tecnología",
+"store": "App Store (iOS)",
+"price": 0.99,
+"was": null,
+"min": false,
+"url": "https://www.chollometro.com/ofertas/dont-starve-cultist-simulator-northgard-android-ios-2100018",
+"img": "https://static.chollometro.com/threads/raw/p8KAg/2100018_1/re/300x300/qt/55/2100018_1.jpg",
+"others": {},
+"src": "Chollómetro",
+"seen": "2026-12-02T08:46:39+00:00",
+"added": "2026-12-02"
+},
+{
+"id": "cm-2100058",
+"name": "182° - Mochila adidas Unisex adulto Apwr",
+"cat": "Moda",
+"store": "Amazon",
+"price": 22.99,
+"was": null,
+"min": false,
+"url": "https://www.chollometro.com/ofertas/mochila-adidas-unisex-adulto-apwr-2100058",
+"img": "https://static.chollometro.com/threads/raw/C00A3/2100058_1/re/300x300/qt/55/2100058_1.jpg",
+"others": {},
+"src": "Chollómetro",
+"seen": "2026-12-02T08:46:39+00:00",
+"added": "2026-12-02"
+},
+{
+"id": "cm-2100101",
+"name": "191° - PS5 Star Overdrive | incluye Banda Sonora Digital, M…",
+"cat": "Gaming",
+"store": "Amazon",
+"price": 19.99,
+"was": null,
+"min": false,
+"url": "https://www.chollometro.com/ofertas/ps5-star-overdrive-incluye-banda-sonora-digital-manga-digital-y-extras-digitales-2100101",
+"img": "https://static.chollometro.com/threads/raw/9WSRd/2100101_1/re/300x300/qt/55/2100101_1.jpg",
+"others": {},
+"src": "Chollómetro",
+"seen": "2026-12-02T08:46:39+00:00",
+"added": "2026-12-02"
+},
+{
+"id": "cm-2100119",
+"name": "210° - Munich Dynamix 07",
+"cat": "Tecnología",
+"store": "Privalia",
+"price": 29.99,
+"was": null,
+"min": false,
+"url": "https://www.chollometro.com/ofertas/munich-dynamix-07-2100119",
+"img": "https://static.chollometro.com/threads/raw/BsE2J/2100119_1/re/300x300/qt/55/2100119_1.jpg",
+"others": {},
+"src": "Chollómetro",
+"seen": "2026-12-02T08:46:39+00:00",
+"added": "2026-12-02"
+},
+{
+"id": "cm-2099985",
+"name": "181° - COMPEED Anti-Blister Stick fricción, Tratamiento Pie…",
+"cat": "Tecnología",
+"store": "Amazon",
+"price": 4.2,
+"was": null,
+"min": false,
+"url": "https://www.chollometro.com/ofertas/compeed-anti-blister-stick-friccion-tratamiento-pies-barra-8-ml-2099985",
+"img": "https://static.chollometro.com/threads/raw/NOwp9/2099985_1/re/300x300/qt/55/2099985_1.jpg",
+"others": {},
+"src": "Chollómetro",
+"seen": "2026-12-02T08:46:39+00:00",
+"added": "2026-12-02"
+},
+{
+"id": "cm-2099613",
+"name": "181° - The North Face Saguru Puffer Plumón 800 ProDown Homb…",
+"cat": "Tecnología",
+"store": "JD Sports",
+"price": 140.0,
+"was": null,
+"min": false,
+"url": "https://www.chollometro.com/ofertas/the-north-face-saguru-puffer-plumon-800-prodown-hombre-beige-brillante-todas-las-tallas-y-negro-brillante-tallas-l-y-xl-2099613",
+"img": "https://static.chollometro.com/threads/raw/YkC0L/2099613_1/re/300x300/qt/55/2099613_1.jpg",
+"others": {},
+"src": "Chollómetro",
+"seen": "2026-12-02T08:46:39+00:00",
+"added": "2026-12-02"
+},
+{
+"id": "cm-2099898",
+"name": "183° - Mr. Wonderful Set de 3 Lápices, 3 Gomas y Sacapuntas…",
+"cat": "Tecnología",
+"store": "Amazon",
+"price": 3.98,
+"was": null,
+"min": false,
+"url": "https://www.chollometro.com/ofertas/mr-wonderful-set-de-3-lapices-3-gomas-y-sacapuntas-wonder-comic-2099898",
+"img": "https://static.chollometro.com/threads/raw/TvAvi/2099898_1/re/300x300/qt/55/2099898_1.jpg",
+"others": {},
+"src": "Chollómetro",
+"seen": "2026-12-02T08:46:39+00:00",
+"added": "2026-12-02"
+},
+{
+"id": "cm-2099805",
+"name": "203° - Bikini triangular logo 4g",
+"cat": "Tecnología",
+"store": "Guess",
+"price": 48.5,
+"was": null,
+"min": false,
+"url": "https://www.chollometro.com/ofertas/bikini-triangular-logo-4g-2099805",
+"img": "https://static.chollometro.com/threads/raw/kYIRq/2099805_1/re/300x300/qt/55/2099805_1.jpg",
+"others": {},
+"src": "Chollómetro",
+"seen": "2026-12-02T08:46:39+00:00",
+"added": "2026-12-02"
+},
+{
+"id": "cm-2100065",
+"name": "206° - TP-Link Archer AX18 - Router WiFi 6 AX1500 Doble Ban…",
+"cat": "Tecnología",
+"store": "Amazon",
+"price": 39.99,
+"was": null,
+"min": false,
+"url": "https://www.chollometro.com/ofertas/tp-link-archer-ax18-router-wifi-6-ax1500-doble-banda-4-puertos-ge-2100065",
+"img": "https://static.chollometro.com/threads/raw/nWNh5/2100065_1/re/300x300/qt/55/2100065_1.jpg",
+"others": {},
+"src": "Chollómetro",
+"seen": "2026-12-02T08:46:39+00:00",
+"added": "2026-12-02"
+},
+{
+"id": "cm-2100070",
+"name": "192° - Casco de moto SCORPION EXO R1 EVO II \"Air Valere\"…",
+"cat": "Tecnología",
+"store": "Motos Flandro",
+"price": 224.1,
+"was": null,
+"min": false,
+"url": "https://www.chollometro.com/ofertas/casco-de-moto-scorpion-exo-r1-evo-ii-air-valere-fibra-ultra-tct-ece2206-2-pantallas-pinlock-tallas-s-m-y-l-2100070",
+"img": "https://static.chollometro.com/threads/raw/RsQbD/2100070_1/re/300x300/qt/55/2100070_1.jpg",
+"others": {},
+"src": "Chollómetro",
+"seen": "2026-12-02T08:46:39+00:00",
+"added": "2026-12-02"
+},
+{
+"id": "cm-2099825",
+"name": "186° - Auriculares con Cancelación de ruido Activa ANC",
+"cat": "TV y audio",
+"store": "Action",
+"price": 14.95,
+"was": null,
+"min": false,
+"url": "https://www.chollometro.com/ofertas/auriculares-con-cancelacion-de-ruido-activa-anc-2099825",
+"img": "https://static.chollometro.com/threads/raw/p2Yn4/2099825_1/re/300x300/qt/55/2099825_1.jpg",
+"others": {},
+"src": "Chollómetro",
+"seen": "2026-12-02T08:46:39+00:00",
+"added": "2026-12-02"
+},
+{
+"id": "cm-2099832",
+"name": "218° - IBILI - Set de 4 Tapers, Libre de BPA, 24,8 X 14,4 X…",
+"cat": "Tecnología",
+"store": "Amazon",
+"price": 10.99,
+"was": null,
+"min": false,
+"url": "https://www.chollometro.com/ofertas/ibili-set-de-4-tapers-libre-de-bpa-248-x-144-x-33-cm-2099832",
+"img": "https://static.chollometro.com/threads/raw/vQlLS/2099832_1/re/300x300/qt/55/2099832_1.jpg",
+"others": {},
+"src": "Chollómetro",
+"seen": "2026-12-02T08:46:39+00:00",
+"added": "2026-12-02"
+},
+{
+"id": "cm-2099945",
+"name": "193° - Playstation PS5 House Of The Dead 2: Remake-Infect E…",
+"cat": "Gaming",
+"store": "tradeinn",
+"price": 16.99,
+"was": null,
+"min": false,
+"url": "https://www.chollometro.com/ofertas/playstation-ps5-house-of-the-dead-2-remake-infect-edition-2099945",
+"img": "https://static.chollometro.com/threads/raw/m5rGG/2099945_1/re/300x300/qt/55/2099945_1.jpg",
+"others": {},
+"src": "Chollómetro",
+"seen": "2026-12-02T08:46:39+00:00",
+"added": "2026-12-02"
+},
+{
+"id": "cm-2099967",
+"name": "216° - Recopilatorio videojuegos ps5 y unos pocos de ps4 (m…",
+"cat": "Gaming",
+"store": "Game",
+"price": 9.99,
+"was": null,
+"min": false,
+"url": "https://www.chollometro.com/ofertas/recopilatorio-videojuegos-ps5-y-unos-pocos-de-ps4-mirar-lista-en-descripcion-2099967",
+"img": "https://static.chollometro.com/threads/raw/EdPwj/2099967_1/re/300x300/qt/55/2099967_1.jpg",
+"others": {},
+"src": "Chollómetro",
+"seen": "2026-12-02T08:46:39+00:00",
+"added": "2026-12-02"
+},
+{
+"id": "cm-2100200",
+"name": "236° - Chaqueta de moto REV'IT Sprint H20 | Impermeable | F…",
+"cat": "Moda",
+"store": "FC Moto",
+"price": 65.99,
+"was": null,
+"min": false,
+"url": "https://www.chollometro.com/ofertas/chaqueta-de-moto-revit-sprint-h20-impermeable-forro-termico-extraible-tallas-de-s-a-2xl-2100200",
+"img": "https://static.chollometro.com/threads/raw/NqhWZ/2100200_1/re/300x300/qt/55/2100200_1.jpg",
+"others": {},
+"src": "Chollómetro",
+"seen": "2026-12-02T08:46:39+00:00",
+"added": "2026-12-02"
+},
+{
+"id": "cm-2099819",
+"name": "209° - [PS5] Call of Duty: Black Ops 7 (formato físico) — (…",
+"cat": "Gaming",
+"store": "Amazon",
+"price": 29.22,
+"was": null,
+"min": false,
+"url": "https://www.chollometro.com/ofertas/ps5-call-of-duty-black-ops-7-formato-fisico-vendedor-externo-envio-gratis-con-prime-o-desde-35-eur-2099819",
+"img": "https://static.chollometro.com/threads/raw/yT1dq/2099819_1/re/300x300/qt/55/2099819_1.jpg",
+"others": {},
+"src": "Chollómetro",
+"seen": "2026-12-02T08:46:39+00:00",
+"added": "2026-12-02"
+},
+{
+"id": "cm-2099871",
+"name": "195° - Disney Sorcerer's Arena Alianzas Epicas",
+"cat": "Tecnología",
+"store": "¿Jugamos una?",
+"price": 9.99,
+"was": null,
+"min": false,
+"url": "https://www.chollometro.com/ofertas/disney-sorcerers-arena-alianzas-epicas-2099871",
+"img": "https://static.chollometro.com/threads/raw/f5Iyp/2099871_1/re/300x300/qt/55/2099871_1.jpg",
+"others": {},
+"src": "Chollómetro",
+"seen": "2026-12-02T08:46:39+00:00",
+"added": "2026-12-02"
+},
+{
+"id": "cm-2099868",
+"name": "207° - Instituto Español Poseidon Sport Eau de Toilette par…",
+"cat": "Cuidado personal",
+"store": "Amazon",
+"price": 9.89,
+"was": null,
+"min": false,
+"url": "https://www.chollometro.com/ofertas/instituto-espanol-poseidon-sport-eau-de-toilette-para-hombre-150-ml-2099868",
+"img": "https://static.chollometro.com/threads/raw/ayiur/2099868_1/re/300x300/qt/55/2099868_1.jpg",
+"others": {},
+"src": "Chollómetro",
+"seen": "2026-12-02T08:46:39+00:00",
+"added": "2026-12-02"
+},
+{
+"id": "cm-2099879",
+"name": "195° - Philips Sonicare Serie 2100 - Cepillo dental sónico…",
+"cat": "Tecnología",
+"store": "Amazon",
+"price": 22.99,
+"was": null,
+"min": false,
+"url": "https://www.chollometro.com/ofertas/philips-sonicare-serie-2100-cepillo-dental-sonico-con-2-niveles-de-intensidad-funcion-easystart-smartimer-autonomia-de-14-dias-2099879",
+"img": "https://static.chollometro.com/threads/raw/Yy4QH/2099879_1/re/300x300/qt/55/2099879_1.jpg",
+"others": {},
+"src": "Chollómetro",
+"seen": "2026-12-02T08:46:39+00:00",
+"added": "2026-12-02"
+},
+{
+"id": "cm-2099883",
+"name": "185° - Anycubic Kobra 2 Neo Impresora 3D",
+"cat": "Tecnología",
+"store": "PcComponentes",
+"price": 149.0,
+"was": null,
+"min": false,
+"url": "https://www.chollometro.com/ofertas/anycubic-kobra-2-neo-impresora-3d-2099883",
+"img": "https://static.chollometro.com/threads/raw/HDUhf/2099883_1/re/300x300/qt/55/2099883_1.jpg",
+"others": {},
+"src": "Chollómetro",
+"seen": "2026-12-02T08:46:39+00:00",
+"added": "2026-12-02"
+},
+{
+"id": "cm-2099089",
+"name": "183° - GXTrust Dynamus Mesa Escritorio Gaming 120 x 60 cm…",
+"cat": "Gaming",
+"store": "Amazon",
+"price": 74.99,
+"was": null,
+"min": false,
+"url": "https://www.chollometro.com/ofertas/gxtrust-dynamus-mesa-escritorio-gaming-120-x-60-cm-negro-2099089",
+"img": "https://static.chollometro.com/threads/raw/D2ORV/2099089_1/re/300x300/qt/55/2099089_1.jpg",
+"others": {},
+"src": "Chollómetro",
+"seen": "2026-12-02T08:46:39+00:00",
+"added": "2026-12-02"
+},
+{
+"id": "cm-2099875",
+"name": "195° - Tefal Ice Force - Cuchillo Rebanador 20 cm, Acero In…",
+"cat": "Cocina",
+"store": "Amazon",
+"price": 12.0,
+"was": null,
+"min": false,
+"url": "https://www.chollometro.com/ofertas/tefal-ice-force-cuchillo-rebanador-20-cm-acero-inoxidable-2099875",
+"img": "https://static.chollometro.com/threads/raw/VrwqW/2099875_1/re/300x300/qt/55/2099875_1.jpg",
+"others": {},
+"src": "Chollómetro",
+"seen": "2026-12-02T08:46:39+00:00",
+"added": "2026-12-02"
 }
 ]
 }
